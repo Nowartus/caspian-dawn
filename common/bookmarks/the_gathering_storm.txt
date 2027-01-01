@@ -1,0 +1,111 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_STORM_NAME"
+		desc = "GATHERING_STORM_DESC"
+		date = 1936.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "AZR"
+		default = yes
+
+		"AZR" = {
+			history = "AZR_GATHERING_STORM_DESC"
+			ideology = democratic
+			ideas = {
+				AZR_Political_Crisis
+				AZR_bureaucratic_corruption
+				AZR_terrorist_insurgency
+			}
+			focuses = {
+				AZR_establish_provisional_government
+				AZR_mil_national_army_reform
+				AZR_foreign_intel_directorate
+			}
+		}
+
+		"ARM" = {
+			history = "ARM_GATHERING_STORM_DESC"
+			ideology = communism
+			ideas = {
+				ARM_soviet_support
+			}
+			focuses = {
+				ARM_independence_secured
+				ARM_legacy_of_the_transcaucasian_ssr
+				ARM_they_will_pay
+			}
+		}
+
+		"GEO" = {
+			history = "GEO_GATHERING_STORM_DESC"
+			ideology = democratic
+			ideas = {
+				GEO_fragile_coalition
+			}
+			focuses = {
+				GEO_defend_the_republic
+				GEO_industrial_modernization
+				GEO_caucasian_diplomacy
+			}
+		}
+
+		"PER" = {
+			history = "PER_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		"TUR" = {
+			history = "TUR_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		"SOV" = {
+			history = "SOV_GATHERING_STORM_DESC"
+			ideology = communism
+			ideas = {
+				trotskyite_plot
+			}
+			focuses = {
+			}
+		}
+
+		"GER" = {
+			history = "GER_GATHERING_STORM_DESC"
+			ideology = fascism
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		"ABK" = {
+			minor = yes
+			history = "ABK_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				ABK_black_sea_coastal_autonomy
+				ABK_soviet_protection
+			}
+			focuses = {
+				ABK_the_sukhumi_council
+				ABK_armed_neutrality_apsny
+				ABK_fortify_the_enguri_line
+			}
+		}
+
+		"---" = {
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+
+		effect = {
+			randomize_weather = 22345
+		}
+	}
+}

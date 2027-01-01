@@ -4213,6 +4213,7 @@ focus_tree = {
 
 		available = {
 			NOT = { has_idea = AZR_political_crisis_unformed_cabinet }
+			NOT = { has_idea = AZR_bureaucratic_corruption }
 		}
 
 		ai_will_do = { factor = 10 }
@@ -4453,7 +4454,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_security_tabriz_zanjan
-		icon = GFX_azr_intel_sec_tbz
+		icon = GFX_goal_generic_defence
 		x = 102
 		y = 4
 		cost = 5
@@ -4507,7 +4508,7 @@ focus_tree = {
 	# FINAL COMBINED FOCUS
 	focus = {
 		id = AZR_greater_azerbaijan_unified
-		icon = GFX_azr_intel_unif_guney
+		icon = GFX_azr_intel_sec_tbz
 		x = 99
 		y = 6
 		cost = 5
@@ -4532,7 +4533,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_mil_national_army_reform
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_azr_mil_quru_emblem
 		x = 115
 		y = 0
 		cost = 5
@@ -4586,7 +4587,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_mil_tufan_artillery_corps
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_azr_mil_tufan_artillery
 		x = 115
 		y = 1
 		cost = 5
@@ -4618,7 +4619,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_mil_bozqurd_armored_corps
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_azr_mil_zirehli_emblem
 		x = 119
 		y = 1
 		cost = 5
@@ -4704,7 +4705,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_mil_doctrine_superior_firepower
-		icon = GFX_goal_generic_army_artillery
+		icon = GFX_azr_mil_artileriya_emblem
 		x = 114
 		y = 2
 		cost = 7
@@ -4757,7 +4758,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_mil_cavanshir_mechanized_brigades
-		icon = GFX_azr_heavy_motor
+		icon = GFX_azr_mil_cavanshir_mech
 		x = 118
 		y = 2
 		cost = 7
@@ -5030,7 +5031,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_mil_aslanov_armored_school
-		icon = GFX_azr_ayna_tank
+		icon = GFX_azr_mil_aslanov_tank
 		x = 119
 		y = 4
 		cost = 7
@@ -5143,7 +5144,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_air_hhq_establishment
-		icon = GFX_goal_generic_build_airforce
+		icon = GFX_azr_air_hhq_emblem
 		x = 130
 		y = 0
 		cost = 5
@@ -5175,7 +5176,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_air_qartal_fighter_program
-		icon = GFX_goal_generic_air_fighter
+		icon = GFX_azr_air_qartal_jet
 		x = 127
 		y = 1
 		cost = 5
@@ -5262,7 +5263,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_air_ferrux_qayibov_academy
-		icon = GFX_azr_saf_goy_qanadi
+		icon = GFX_azr_air_qayibov_academy
 		x = 126
 		y = 2
 		cost = 7
@@ -5546,7 +5547,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_nav_caspian_flotilla_expansion
-		icon = GFX_goal_generic_build_navy
+		icon = GFX_azr_nav_caspian_flotilla
 		x = 144
 		y = 0
 		cost = 5
@@ -5588,7 +5589,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_nav_baku_shipbuilding_yards
-		icon = GFX_goal_generic_construct_naval_dockyard
+		icon = GFX_azr_nav_hdq_emblem
 		x = 144
 		y = 1
 		cost = 5
@@ -5646,7 +5647,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_nav_oil_tanker_convoys
-		icon = GFX_goal_generic_oil_refinery
+		icon = GFX_azr_nav_oil_convoys
 		x = 140
 		y = 2
 		cost = 7
@@ -5823,7 +5824,7 @@ focus_tree = {
 
 	focus = {
 		id = AZR_nav_pride_of_the_caspian
-		icon = GFX_goal_generic_navy_battleship
+		icon = GFX_azr_nav_pride_caspian
 		x = 148
 		y = 3
 		cost = 7

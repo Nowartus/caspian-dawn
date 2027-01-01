@@ -536,4 +536,69 @@ spriteTypes = {
 		name = "GFX_azr_intel_unif_guney"
 		texturefile = "gfx/interface/goals/azr_intel_unif_guney.dds"
 	}
+
+	spriteType = {
+		name = "GFX_azr_mil_zirehli_emblem"
+		texturefile = "gfx/interface/goals/azr_mil_zirehli_emblem.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_mil_aslanov_tank"
+		texturefile = "gfx/interface/goals/azr_mil_aslanov_tank.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_mil_tufan_artillery"
+		texturefile = "gfx/interface/goals/azr_mil_tufan_artillery.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_mil_cavanshir_mech"
+		texturefile = "gfx/interface/goals/azr_mil_cavanshir_mech.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_mil_artileriya_emblem"
+		texturefile = "gfx/interface/goals/azr_mil_artileriya_emblem.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_nav_caspian_flotilla"
+		texturefile = "gfx/interface/goals/azr_nav_caspian_flotilla.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_nav_oil_convoys"
+		texturefile = "gfx/interface/goals/azr_nav_oil_convoys.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_nav_pride_caspian"
+		texturefile = "gfx/interface/goals/azr_nav_pride_caspian.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_air_qartal_jet"
+		texturefile = "gfx/interface/goals/azr_air_qartal_jet.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_air_qayibov_academy"
+		texturefile = "gfx/interface/goals/azr_air_qayibov_academy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_nav_hdq_emblem"
+		texturefile = "gfx/interface/goals/azr_nav_hdq_emblem.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_air_hhq_emblem"
+		texturefile = "gfx/interface/goals/azr_air_hhq_emblem.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_mil_quru_emblem"
+		texturefile = "gfx/interface/goals/azr_mil_quru_emblem.dds"
+	}
 }
