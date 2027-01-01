@@ -6,6 +6,7 @@
 
 *Rewrite the fate of the Caucasus — from Baku and Tabriz to Yerevan, Tbilisi, Sukhumi, and Makhachkala.*
 
+[![Steam Workshop](https://img.shields.io/badge/Steam%20Workshop-Caspian%20Dawn-1b2838?style=for-the-badge&logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3833735132)
 [![HoI4 Version](https://img.shields.io/badge/HoI4-1.20.*-blue?style=for-the-badge&logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3809580289)
 [![Base Mod](https://img.shields.io/badge/Required-Magna%20Europa%3A%20Reforged-orange?style=for-the-badge)](https://steamcommunity.com/sharedfiles/filedetails/?id=3809580289)
 [![Focuses](https://img.shields.io/badge/AZR%20Focuses-241-green?style=for-the-badge)](common/national_focus/azerbaijan.txt)
@@ -91,6 +92,11 @@ This submod delivers deep historical flavor, real-life leaders and advisors with
 
 ## 📥 Installation
 
+### Option 1: Steam Workshop (Recommended)
+1. Subscribe to **[Magna Europa: Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=3809580289)** and **[Caspian Dawn](https://steamcommunity.com/sharedfiles/filedetails/?id=3833735132)**.
+2. Enable both mods in the **same playset** in the Hearts of Iron IV launcher and launch the game (`1.20.*`).
+
+### Option 2: Manual / GitHub
 1. Subscribe to and enable **[Magna Europa: Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=3809580289)** in the Hearts of Iron IV launcher.
 2. Clone or download this repository into:
    ```text
