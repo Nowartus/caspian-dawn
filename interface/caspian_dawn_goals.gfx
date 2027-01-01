@@ -1,0 +1,539 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_armenia_foot_azr"
+		texturefile = "gfx/interface/goals/armenia_foot_azr.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_anti_comitern"
+		texturefile = "gfx/interface/goals/azr_anti_comitern.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_ayna_sultanova"
+		texturefile = "gfx/interface/goals/ayna_sultanova_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_ayna_tank"
+		texturefile = "gfx/interface/goals/azr_ayna_tank.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_azerbaijan_ideology"
+		texturefile = "gfx/interface/goals/azr_azerbaijan_ideology.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_azneft_fields"
+		texturefile = "gfx/interface/goals/azr_azneft_fields.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_baku_facility"
+		texturefile = "gfx/interface/goals/azr_baku_facility.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_ban_communism"
+		texturefile = "gfx/interface/goals/azr_ban_communism.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_committe_industry"
+		texturefile = "gfx/interface/goals/azr_commitee_industry.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_communist_anatolia"
+		texturefile = "gfx/interface/goals/azr_communist_anatolia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_communist_east"
+		texturefile = "gfx/interface/goals/azr_communist_east.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_communist_increase"
+		texturefile = "gfx/interface/goals/azr_communist_increase.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_deal_money"
+		texturefile = "gfx/interface/goals/azr_deal_money.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_death_armenia"
+		texturefile = "gfx/interface/goals/azr_death_armenia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_defense_fund"
+		texturefile = "gfx/interface/goals/azr_defense_fund.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_flag_facist"
+		texturefile = "gfx/interface/goals/azr_flag_facist.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_folk_facist"
+		texturefile = "gfx/interface/goals/azr_folk_facist.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_friendship_nazi"
+		texturefile = "gfx/interface/goals/azr_friendship_nazi.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_ganja_metallurgy"
+		texturefile = "gfx/interface/goals/azr_ganja_metallurgy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_gerb_transcaucasia"
+		texturefile = "gfx/interface/goals/azr_gerb_transcaucasia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_heavy_motor"
+		texturefile = "gfx/interface/goals/azr_heavy_motor.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_military_deal"
+		texturefile = "gfx/interface/goals/azr_military_deal.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_Mir_Jafar_bag"
+		texturefile = "gfx/interface/goals/azr_Mir_Jafar_bag.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_sumgayit_industry"
+		texturefile = "gfx/interface/goals/azr_sumgayit_industry.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_tank_east"
+		texturefile = "gfx/interface/goals/azr_tank_east.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_tank_international"
+		texturefile = "gfx/interface/goals/azr_tank_international.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_training_tank"
+		texturefile = "gfx/interface/goals/azr_training_tank.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_turan_facist"
+		texturefile = "gfx/interface/goals/azr_turan_facist.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_azr_afganistan_counquer"
+		texturefile = "gfx/interface/goals/azr_afganistan_counquer.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_agree_armenia"
+		texturefile = "gfx/interface/goals/azr_agree_armenia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_agree_georgia"
+		texturefile = "gfx/interface/goals/azr_agree_georgia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_anatolia"
+		texturefile = "gfx/interface/goals/azr_anatolia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_anti_bear"
+		texturefile = "gfx/interface/goals/azr_anti_bear.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_armenia"
+		texturefile = "gfx/interface/goals/azr_armenia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_armenian_issue_solve"
+		texturefile = "gfx/interface/goals/armenian_issue_solve.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_asia"
+		texturefile = "gfx/interface/goals/azr_asia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_ban_communism"
+		texturefile = "gfx/interface/goals/azr_ban_communism.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_character"
+		texturefile = "gfx/interface/goals/azr_character.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_china"
+		texturefile = "gfx/interface/goals/azr_china.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_deal_nazis"
+		texturefile = "gfx/interface/goals/azr_deal_nazis.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_destroy_soviet"
+		texturefile = "gfx/interface/goals/azr_destroy_soviet.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_enver_pasha"
+		texturefile = "gfx/interface/goals/azr_enver_pasha.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_facism_people"
+		texturefile = "gfx/interface/goals/AZR_facism_people.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_father"
+		texturefile = "gfx/interface/goals/azr_father.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_foot_soviet"
+		texturefile = "gfx/interface/goals/azr_foot_soviet.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_foreign_pact"
+		texturefile = "gfx/interface/goals/azr_foreign_pact.png"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_fort_dagestan"
+		texturefile = "gfx/interface/goals/azr_fort_dagestan.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_freedom_azerbaijan"
+		texturefile = "gfx/interface/goals/azr_freedom_azerbaijan.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_homeland_defence"
+		texturefile = "gfx/interface/goals/azr_homeland_defence.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_japan"
+		texturefile = "gfx/interface/goals/azr_japan.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_mountains_boy"
+		texturefile = "gfx/interface/goals/azr_mountains_boy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_non_army"
+		texturefile = "gfx/interface/goals/azr_non_army.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_non_increase"
+		texturefile = "gfx/interface/goals/azr_non_increase.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_non_research"
+		texturefile = "gfx/interface/goals/azr_non_research.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_oil_treatment_turkey"
+		texturefile = "gfx/interface/goals/azr_oil_treatment_turkey.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_old_1918"
+		texturefile = "gfx/interface/goals/azr_old_1918.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_pact_signature"
+		texturefile = "gfx/interface/goals/azr_pact_signature.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_persia"
+		texturefile = "gfx/interface/goals/azr_persia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_research_treatment"
+		texturefile = "gfx/interface/goals/azr_research_treatment.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_revulotion_caucasian"
+		texturefile = "gfx/interface/goals/azr_revulotion_caucasian.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_semeni"
+		texturefile = "gfx/interface/goals/azr_semeni.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_temp_gov"
+		texturefile = "gfx/interface/goals/azr_temp_gov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_toilet"
+		texturefile = "gfx/interface/goals/azr_toilet.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_traditional_customs"
+		texturefile = "gfx/interface/goals/azr_traditional_customs.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_transcaucasia_pact"
+		texturefile = "gfx/interface/goals/azr_transcaucasia_pact.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_turan"
+		texturefile = "gfx/interface/goals/azr_turan.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_turan_faction"
+		texturefile = "gfx/interface/goals/azr_turan_faction.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_turan_fort"
+		texturefile = "gfx/interface/goals/azr_turan_fort.dds"
+	}
+
+	spriteType = {
+		name = "GFX_goal_AZR_turan_infantry"
+		texturefile = "gfx/interface/goals/azr_turan_infantry.dds"
+	}
+
+
+	spriteType = {
+		name = "GFX_azr_saf_ahli_beyt_guard"
+		texturefile = "gfx/interface/goals/azr_saf_ahli_beyt_guard.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_akademiya_harb"
+		texturefile = "gfx/interface/goals/azr_saf_akademiya_harb.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_baghdad_reclaimed"
+		texturefile = "gfx/interface/goals/azr_saf_baghdad_reclaimed.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_caspian_1722"
+		texturefile = "gfx/interface/goals/azr_saf_caspian_1722.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_chaldiran_reckoning"
+		texturefile = "gfx/interface/goals/azr_saf_chaldiran_reckoning.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_darvish_supply"
+		texturefile = "gfx/interface/goals/azr_saf_darvish_supply.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_fedai_arms"
+		texturefile = "gfx/interface/goals/azr_saf_fedai_arms.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_form_empire"
+		texturefile = "gfx/interface/goals/azr_saf_form_empire.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_goy_qanadi"
+		texturefile = "gfx/interface/goals/azr_saf_goy_qanadi.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_hormuz_1622"
+		texturefile = "gfx/interface/goals/azr_saf_hormuz_1622.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_ideological_balance"
+		texturefile = "gfx/interface/goals/azr_saf_ideological_balance.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_jihaaaaddd"
+		texturefile = "gfx/interface/goals/azr_saf_jihaaaaddd.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_kandahar_1709"
+		texturefile = "gfx/interface/goals/azr_saf_kandahar_1709.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_march_restoration"
+		texturefile = "gfx/interface/goals/azr_saf_march_restoration.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_najd_annexation"
+		texturefile = "gfx/interface/goals/azr_saf_najd_annexation.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_nezir_draft"
+		texturefile = "gfx/interface/goals/azr_saf_nezir_draft.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_path_legalism"
+		texturefile = "gfx/interface/goals/azr_saf_path_legalism.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_path_mysticism"
+		texturefile = "gfx/interface/goals/azr_saf_path_mysticism.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_pax_legis"
+		texturefile = "gfx/interface/goals/azr_saf_pax_legis.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_pax_safavida"
+		texturefile = "gfx/interface/goals/azr_saf_pax_safavida.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_persian_unrest"
+		texturefile = "gfx/interface/goals/azr_saf_persian_unrest.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_qizilbash_horizons"
+		texturefile = "gfx/interface/goals/azr_saf_qizilbash_horizons.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_qizilbash_works"
+		texturefile = "gfx/interface/goals/azr_saf_qizilbash_works.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_qizilbashlar"
+		texturefile = "gfx/interface/goals/azr_saf_qizilbashlar.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_radar_sharq"
+		texturefile = "gfx/interface/goals/azr_saf_radar_sharq.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_raja_hindustan"
+		texturefile = "gfx/interface/goals/azr_saf_raja_hindustan.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_ras_al_khaimah"
+		texturefile = "gfx/interface/goals/azr_saf_ras_al_khaimah.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_sangar_iman"
+		texturefile = "gfx/interface/goals/azr_saf_sangar_iman.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_shahname_qanun"
+		texturefile = "gfx/interface/goals/azr_saf_shahname_qanun.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_silence_mountain_fangs"
+		texturefile = "gfx/interface/goals/azr_saf_silence_mountain_fangs.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_tariqat_order"
+		texturefile = "gfx/interface/goals/azr_saf_tariqat_order.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_triumph_ittihad"
+		texturefile = "gfx/interface/goals/azr_saf_triumph_ittihad.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_xorasan_forts"
+		texturefile = "gfx/interface/goals/azr_saf_xorasan_forts.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_yemen_crusade"
+		texturefile = "gfx/interface/goals/azr_saf_yemen_crusade.dds"
+	}
+	spriteType = {
+		name = "GFX_azr_saf_zireh_qizilbash"
+		texturefile = "gfx/interface/goals/azr_saf_zireh_qizilbash.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_directorate"
+		texturefile = "gfx/interface/goals/azr_intel_directorate.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_yerevan_cells"
+		texturefile = "gfx/interface/goals/azr_intel_yerevan_cells.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_awakening_swc"
+		texturefile = "gfx/interface/goals/azr_intel_awakening_swc.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_arms_swc"
+		texturefile = "gfx/interface/goals/azr_intel_arms_swc.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_securing_wt"
+		texturefile = "gfx/interface/goals/azr_intel_securing_wt.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_unif_hist"
+		texturefile = "gfx/interface/goals/azr_intel_unif_hist.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_procl_tbz"
+		texturefile = "gfx/interface/goals/azr_intel_procl_tbz.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_aras_bridge"
+		texturefile = "gfx/interface/goals/azr_intel_aras_bridge.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_sec_tbz"
+		texturefile = "gfx/interface/goals/azr_intel_sec_tbz.dds"
+	}
+
+	spriteType = {
+		name = "GFX_azr_intel_unif_guney"
+		texturefile = "gfx/interface/goals/azr_intel_unif_guney.dds"
+	}
+}

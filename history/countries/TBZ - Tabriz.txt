@@ -1,0 +1,117 @@
+capital = 1040
+
+set_research_slots = 3
+set_stability = 0.65
+set_war_support = 0.75
+set_convoys = 15
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1
+	tech_trucks = 1
+	tech_engineers = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+}
+
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = { iw_small_airframe = 1 }
+	else = {
+		set_technology = { early_fighter = 1 }
+	}
+}
+
+if = {
+	limit = { NOT = { has_dlc = "No Step Back" } }
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+	}
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+}
+
+division_template = {
+	name = "Fedai Piyada Diviziyasi"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		recon = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Qizilbas Dag-Atli Briqadasi"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Tebriz Milli Qvardiyasi"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.12.12"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic = 70
+	communism = 18
+	neutrality = 10
+	fascism = 2
+}
+
+recruit_character = TBZ_Seyid_Jafar_Pishavari
+promote_character = TBZ_Seyid_Jafar_Pishavari
+recruit_character = TBZ_Jafar_Kavian
+recruit_character = TBZ_Ghulam_Yahya_Daneshian
+recruit_character = TBZ_Mahmud_Panahian
+recruit_character = TBZ_Firudin_Ibrahimi
+recruit_character = TBZ_Mohammad_Biriya

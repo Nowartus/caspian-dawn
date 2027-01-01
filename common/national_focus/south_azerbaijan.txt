@@ -1,0 +1,696 @@
+focus_tree = {
+	id = TBZ_focus_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 30
+			tag = TBZ
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 900 }
+
+	# =========================================================================
+	# 1. 21 AZER & MILLI HOKUMET (PISHAVARI DEMOCRATIC REFORMS - 9 FOCUSES)
+	# =========================================================================
+
+	focus = {
+		id = TBZ_proclaim_national_assembly
+		icon = GFX_azr_intel_procl_tbz
+		x = 4
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+			add_ideas = TBZ_milli_meclis_spirit
+		}
+	}
+
+	focus = {
+		id = TBZ_azerbaijani_language_act
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = TBZ_proclaim_national_assembly }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			add_political_power = 75
+			add_war_support = 0.10
+			add_popularity = { ideology = democratic popularity = 0.10 }
+		}
+	}
+
+	focus = {
+		id = TBZ_land_to_the_peasants
+		icon = GFX_goal_generic_consumer_goods
+		x = 6
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_proclaim_national_assembly }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			add_manpower = 20000
+			add_stability = 0.05
+			1040 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_radio_tabriz_and_free_press
+		icon = GFX_goal_generic_propaganda
+		x = 1
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = TBZ_azerbaijani_language_act }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 65
+			add_stability = 0.05
+			if = {
+				limit = { has_war_with = PER }
+				PER = { add_stability = -0.05 }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_tabriz_university
+		icon = GFX_focus_research
+		x = 3
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = TBZ_azerbaijani_language_act }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = TBZ_womens_suffrage_and_courts
+		icon = GFX_goal_support_democracy
+		x = 5
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = TBZ_land_to_the_peasants }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_manpower = 15000
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = TBZ_firqa_municipal_councils
+		icon = GFX_goal_generic_improve_relations
+		x = 7
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_land_to_the_peasants }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			1025 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			1107 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_constitutional_charter
+		icon = GFX_goal_generic_forceful_treaty
+		x = 3
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = TBZ_radio_tabriz_and_free_press }
+		prerequisite = { focus = TBZ_tabriz_university }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.10
+		}
+	}
+
+	focus = {
+		id = TBZ_consolidate_democracy
+		icon = GFX_azr_intel_sec_tbz
+		x = 5
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = TBZ_constitutional_charter }
+		prerequisite = { focus = TBZ_womens_suffrage_and_courts }
+		prerequisite = { focus = TBZ_firqa_municipal_councils }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 120
+			add_stability = 0.10
+			add_war_support = 0.10
+		}
+	}
+
+	# =========================================================================
+	# 2. FEDAI ORDUSU & LIBERATION WAR (9 FOCUSES)
+	# =========================================================================
+
+	focus = {
+		id = TBZ_form_fedaian_army
+		icon = GFX_azr_intel_aras_bridge
+		x = 13
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_WAR_SUPPORT }
+		ai_will_do = { factor = 30 }
+		completion_reward = {
+			army_experience = 35
+			add_war_support = 0.10
+			add_ideas = TBZ_fedaian_high_command_spirit
+			if = {
+				limit = { controls_state = 1040 }
+				1040 = {
+					create_unit = {
+						division = "name = \"Tebriz Bas Fedai Diviziyasi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+						owner = TBZ
+						prioritize_location = 9030
+						count = 2
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_emergency_mobilization
+		icon = GFX_goal_generic_small_arms
+		x = 11
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_MILITARY_EQUIPMENT }
+		prerequisite = { focus = TBZ_form_fedaian_army }
+		ai_will_do = { factor = 25 }
+		completion_reward = {
+			add_manpower = 30000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 }
+			add_equipment_to_stockpile = { type = support_equipment amount = 150 }
+		}
+	}
+
+	focus = {
+		id = TBZ_fortify_zanjan_line
+		icon = GFX_goal_generic_construct_military
+		x = 15
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_form_fedaian_army }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			if = {
+				limit = { controls_state = 1107 }
+				1107 = {
+					add_building_construction = { type = bunker level = 3 province = 18895 instant_build = yes }
+				}
+			}
+			if = {
+				limit = { controls_state = 1025 }
+				1025 = {
+					add_building_construction = { type = bunker level = 2 province = 15366 instant_build = yes }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_northern_officers_school
+		icon = GFX_goal_generic_army_doctrines
+		x = 10
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = TBZ_emergency_mobilization }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			army_experience = 40
+			add_doctrine_cost_reduction = {
+				name = TBZ_land_doctrine_bonus
+				cost_reduction = 0.50
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_qaradagh_mountain_cavalry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 13
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = TBZ_emergency_mobilization focus = TBZ_fortify_zanjan_line }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = TBZ_mountaineer_bonus
+				bonus = 1.0
+				uses = 1
+				category = mountaineers_tech
+			}
+			if = {
+				limit = { controls_state = 1040 }
+				1040 = {
+					create_unit = {
+						division = "name = \"Qaradag Xususi Dag-Atli Alayi\" division_template = \"Qizilbas Dag-Atli Briqadasi\" start_experience_factor = 0.50 start_equipment_factor = 1.0"
+						owner = TBZ
+						prioritize_location = 9030
+						count = 2
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_artillery_workshops
+		icon = GFX_goal_generic_army_artillery
+		x = 16
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY_EQUIPMENT FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_fortify_zanjan_line }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 100 }
+			add_tech_bonus = {
+				name = TBZ_artillery_bonus
+				bonus = 1.0
+				uses = 1
+				category = artillery
+			}
+			1040 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_peoples_air_wing
+		icon = GFX_goal_generic_build_airforce
+		x = 11
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = TBZ_northern_officers_school }
+		prerequisite = { focus = TBZ_qaradagh_mountain_cavalry }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 35
+			1040 = {
+				add_building_construction = { type = air_base level = 2 instant_build = yes }
+			}
+			add_tech_bonus = {
+				name = TBZ_air_bonus
+				bonus = 1.0
+				uses = 1
+				category = air_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_light_armor_battalion
+		icon = GFX_goal_generic_army_tanks
+		x = 15
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = TBZ_artillery_workshops }
+		prerequisite = { focus = TBZ_qaradagh_mountain_cavalry }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = motorized_equipment amount = 250 }
+			add_tech_bonus = {
+				name = TBZ_armor_bonus
+				bonus = 1.0
+				uses = 1
+				category = armor
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_modern_national_army
+		icon = GFX_goal_generic_military_sphere
+		x = 13
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = TBZ_peoples_air_wing }
+		prerequisite = { focus = TBZ_light_armor_battalion }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			army_experience = 50
+			add_war_support = 0.10
+			add_tech_bonus = {
+				name = TBZ_inf_weapons_bonus
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+
+	# =========================================================================
+	# 3. TABRIZ-ARDABIL INDUSTRIAL REVOLUTION (8 FOCUSES)
+	# =========================================================================
+
+	focus = {
+		id = TBZ_national_economic_plan
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 22
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			add_ideas = TBZ_tabriz_industrial_revival
+			1040 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_expand_tabriz_factories
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 20
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_national_economic_plan }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			1040 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_ardabil_agriculture
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 24
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_national_economic_plan }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			1025 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_zanjan_mining_trust
+		icon = GFX_goal_generic_production2
+		x = 19
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_expand_tabriz_factories }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			1107 = {
+				add_resource = { type = steel amount = 16 }
+				add_resource = { type = tungsten amount = 8 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_parsabad_railways
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 22
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_expand_tabriz_factories focus = TBZ_ardabil_agriculture }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			1040 = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			1025 = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			2919 = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = TBZ_urmia_electrification
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 25
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_ardabil_agriculture }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = TBZ_elec_bonus
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+			1040 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_industrial_research_center
+		icon = GFX_focus_research
+		x = 21
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = TBZ_zanjan_mining_trust }
+		prerequisite = { focus = TBZ_parsabad_railways }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = TBZ_ind_bonus
+				bonus = 1.0
+				uses = 2
+				category = industry
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_economic_self_reliance
+		icon = GFX_goal_generic_oil_refinery
+		x = 23
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = TBZ_industrial_research_center }
+		prerequisite = { focus = TBZ_urmia_electrification }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			1040 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			2919 = {
+				add_resource = { type = oil amount = 14 }
+			}
+		}
+	}
+
+	# =========================================================================
+	# 4. DIPLOMACY & GREATER GUNEY UNIFICATION (8 FOCUSES)
+	# =========================================================================
+
+	focus = {
+		id = TBZ_reach_out_to_baku
+		icon = GFX_azr_intel_directorate
+		x = 31
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 25 }
+		completion_reward = {
+			add_political_power = 75
+			if = {
+				limit = { country_exists = AZR }
+				add_opinion_modifier = { target = AZR modifier = large_increase }
+				AZR = { add_opinion_modifier = { target = TBZ modifier = large_increase } }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_aras_cooperation_pact
+		icon = GFX_goal_generic_military_deal
+		x = 29
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY_EQUIPMENT }
+		prerequisite = { focus = TBZ_reach_out_to_baku }
+		ai_will_do = { factor = 25 }
+		completion_reward = {
+			army_experience = 25
+			add_war_support = 0.05
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1200 }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 60 }
+		}
+	}
+
+	focus = {
+		id = TBZ_appeal_to_democratic_world
+		icon = GFX_goal_support_democracy
+		x = 33
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = TBZ_reach_out_to_baku }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = TBZ_secure_khoy_salmas
+		icon = GFX_goal_generic_demand_territory
+		x = 28
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = TBZ_aras_cooperation_pact }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			2546 = { add_core_of = TBZ }
+			2547 = { add_core_of = TBZ }
+			if = {
+				limit = { controls_state = 1040 }
+				1040 = {
+					create_unit = {
+						division = "name = \"Xoy-Salmas Azadliq Briqadasi\" division_template = \"Tebriz Milli Qvardiyasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+						owner = TBZ
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_demand_west_azerbaijan
+		icon = GFX_goal_generic_forceful_treaty
+		x = 31
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = TBZ_aras_cooperation_pact focus = TBZ_appeal_to_democratic_world }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			1024 = { add_core_of = TBZ }
+			2355 = { add_core_of = TBZ }
+		}
+	}
+
+	focus = {
+		id = TBZ_talesh_and_bukan_integration
+		icon = GFX_goal_generic_national_unity
+		x = 34
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = TBZ_appeal_to_democratic_world }
+		ai_will_do = { factor = 15 }
+		completion_reward = {
+			2354 = { add_core_of = TBZ }
+			1170 = { add_core_of = TBZ }
+		}
+	}
+
+	focus = {
+		id = TBZ_treaty_of_brotherhood
+		icon = GFX_goal_generic_major_alliance
+		x = 31
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = TBZ_secure_khoy_salmas }
+		prerequisite = { focus = TBZ_demand_west_azerbaijan }
+		prerequisite = { focus = TBZ_talesh_and_bukan_integration }
+		available = {
+			controls_state = 1040
+			controls_state = 1025
+			controls_state = 1107
+			controls_state = 2919
+		}
+		ai_will_do = { factor = 30 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+			if = {
+				limit = {
+					has_war_with = PER
+					OR = {
+						PER = { surrender_progress > 0.18 }
+						controls_state = 1125
+						controls_state = 1069
+					}
+					country_exists = AZR
+				}
+				AZR = { country_event = { id = azr_guney.8 } }
+			}
+		}
+	}
+
+	focus = {
+		id = TBZ_one_azerbaijan_destiny
+		icon = GFX_azr_intel_unif_guney
+		x = 31
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = TBZ_treaty_of_brotherhood }
+		ai_will_do = { factor = 30 }
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.10
+			add_war_support = 0.10
+			add_manpower = 35000
+		}
+	}
+}

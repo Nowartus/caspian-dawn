@@ -1,0 +1,15 @@
+add_namespace = azr_intel
+
+# SWC Uprising notification
+country_event = {
+	id = azr_intel.1
+	title = azr_intel.1.t
+	desc = azr_intel.1.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_intel.1.a
+	}
+}

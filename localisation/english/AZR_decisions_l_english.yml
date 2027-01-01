@@ -1,0 +1,32 @@
+﻿l_english:
+ # =========================================================================
+ # WAR PREPARATION DECISIONS
+ # =========================================================================
+ AZR_war_preparation_category:0 "Preparation for War"
+ AZR_war_preparation_category_desc:0 "Emergency mobilization measures to prepare our nation's industry and armed forces for the coming conflicts."
+ AZR_accelerate_war_industry:0 "Accelerate War Industry"
+ AZR_accelerate_war_industry_desc:0 "Streamline our factories and military logistics to prepare for total war."
+ AZR_air_force_readiness_drill:0 "Air Force Readiness Drill"
+ AZR_panzer_division_maneuvers:0 "Panzer Division Maneuvers"
+ AZR_infantry_combat_training:0 "Infantry Combat Training"
+ AZR_patriotic_rally:0 "Patriotic Rally for War Support"
+
+ # =========================================================================
+ # DEMOCRATIC ECONOMIC INVESTMENT DECISIONS
+ # =========================================================================
+ AZR_economic_investment_category:0 "Investment in Azerbaijan's Economy"
+ AZR_economic_investment_category_desc:0 "Channel domestic resources and foreign democratic capital into modernizing Azerbaijan's railways, oil industry, and manufacturing base."
+ AZR_dec_public_works_railway:0 "Launch Public Works and Railway Expansion"
+ AZR_dec_public_works_railway_desc:0 "Upgrading rail lines, bridges, and regional roads across Azerbaijan will speed up domestic transport, lower logistics costs, and connect industrial hubs with raw material zones."
+ AZR_dec_state_munitions_foundries:0 "Establish State Munitions and Artillery Foundries"
+ AZR_dec_state_munitions_foundries_desc:0 "Building dedicated artillery and munitions plants will reduce our reliance on foreign weapons shipments and ensure our armed forces have a steady supply of shells and small arms."
+ AZR_dec_modernize_baku_oil:0 "Modernize Baku Oil Derricks and Refining Complexes"
+ AZR_dec_modernize_baku_oil_desc:0 "Investing in modern drilling rigs and refining units in Baku and the Absheron Peninsula will boost oil extraction and turn crude resources into higher-value industrial output."
+ AZR_dec_technical_schools_engineering:0 "Fund Technical Schools and Industrial Engineering"
+ AZR_dec_technical_schools_engineering_desc:0 "A modernizing economy needs skilled engineers, machinists, and technicians. Opening technical institutes will raise workforce competence and accelerate industrial adoption."
+ AZR_dec_invite_usa_investors:0 "Invite American Oil and Industrial Magnates"
+ AZR_dec_invite_usa_investors_desc:0 "Approach American industrialists and oil executives with concession terms in Baku. If Washington backs the venture, American capital and engineering will construct new civilian plants and oil processing facilities."
+ AZR_dec_invite_eng_investors:0 "Negotiate British Industrial and Technical Backing"
+ AZR_dec_invite_eng_investors_desc:0 "Open talks with British firms and Whitehall over long-term industrial cooperation. A favorable response from London will bring new factories, upgraded infrastructure, and arms workshops to Azerbaijan."
+ AZR_dec_invite_fra_investors:0 "Courting French Capital and Engineering"
+ AZR_dec_invite_fra_investors_desc:0 "Invite French investors and engineering syndicates to participate in Azerbaijan's economic revival. If Paris agrees, French funding will help build civilian factories and modernize local infrastructure."

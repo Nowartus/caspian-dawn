@@ -1,0 +1,294 @@
+ideas = {
+	country = {
+
+		# =====================================================================
+		# SAFAVID RESTORATION & CORE SPIRITS
+		# =====================================================================
+
+		AZR_the_red_caps = {
+			picture = azr_saf_red_caps
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				army_attack_factor = 0.05
+				neutrality_drift = 0.10
+			}
+		}
+
+		AZR_vanguard_of_the_shah = {
+			picture = azr_saf_vanguard_shah
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = PER
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.30
+			}
+		}
+
+		AZR_rebuilt_safavid_dynasty = {
+			picture = azr_saf_rebuilt_dynasty
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.15
+				political_power_gain = 0.15
+				war_support_factor = 0.10
+			}
+		}
+
+		AZR_persian_unrest = {
+			picture = azr_saf_persian_unrest
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				political_power_gain = -0.10
+				resistance_target = 0.15
+				compliance_gain = -0.15
+			}
+		}
+
+		AZR_industrial_quality_idea = {
+			picture = generic_research_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_factory_max_efficiency_factor = -0.20
+			}
+		}
+
+		AZR_industrial_quantity_idea = {
+			picture = man_five_year_plan_industry
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.15
+				production_factory_max_efficiency_factor = 0.20
+			}
+		}
+
+		# =====================================================================
+		# LEGALISM PATH — PROGRESSIVE "DUNYAVI SAFAVIDS"
+		# =====================================================================
+
+		AZR_dunyavi_safavids_1 = {
+			picture = azr_saf_dunyavi
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+				stability_factor = 0.05
+				political_power_gain = 0.05
+			}
+		}
+
+		AZR_dunyavi_safavids_2 = {
+			picture = azr_saf_dunyavi
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+				stability_factor = 0.10
+				political_power_gain = 0.15
+			}
+		}
+
+		AZR_dunyavi_safavids_3 = {
+			picture = azr_saf_dunyavi
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.10
+				stability_factor = 0.10
+				political_power_gain = 0.15
+				air_defence_factor = 0.05
+				production_speed_radar_station_factor = 0.15
+			}
+		}
+
+		AZR_dunyavi_safavids_4 = {
+			picture = azr_saf_dunyavi
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.15
+				stability_factor = 0.10
+				political_power_gain = 0.15
+				air_defence_factor = 0.05
+				production_speed_radar_station_factor = 0.15
+				army_org_factor = 0.05
+				army_attack_factor = 0.05
+				army_armor_attack_factor = 0.05
+				air_attack_factor = 0.10
+			}
+		}
+
+		AZR_dunyavi_safavids_5 = {
+			picture = azr_saf_dunyavi
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.25
+				stability_factor = 0.20
+				political_power_gain = 0.20
+				air_defence_factor = 0.05
+				production_speed_radar_station_factor = 0.15
+				army_org_factor = 0.05
+				army_attack_factor = 0.05
+				army_armor_attack_factor = 0.05
+				air_attack_factor = 0.10
+			}
+		}
+
+		AZR_saf_anti_air_idea = {
+			picture = generic_fortify_city
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_anti_air_building_factor = 0.15
+			}
+		}
+
+		AZR_saf_armor_facility_idea = {
+			picture = generic_acquire_tanks
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.10
+				ground_attack_factor = 0.08
+			}
+		}
+
+		AZR_saf_air_facility_idea = {
+			picture = generic_air_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				air_superiority_efficiency = 0.12
+				air_attack_factor = 0.10
+				ground_attack_factor = 0.08
+			}
+		}
+
+		# =====================================================================
+		# MYSTICISM PATH — PROGRESSIVE "AHL AL-BAYT-I IMAMS"
+		# =====================================================================
+
+		AZR_ahl_al_bayt_imams_1 = {
+			picture = azr_saf_ahl_al_bayt
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.10
+				recruitable_population_factor = 0.015
+				army_org_regain = 0.05
+			}
+		}
+
+		AZR_ahl_al_bayt_imams_2 = {
+			picture = azr_saf_ahl_al_bayt
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.10
+				recruitable_population_factor = 0.015
+				army_org_factor = 0.08
+				army_org_regain = 0.13
+				max_dig_in_factor = 0.15
+				dig_in_speed_factor = 0.15
+				army_infantry_defence_factor = 0.08
+			}
+		}
+
+		AZR_ahl_al_bayt_imams_3 = {
+			picture = azr_saf_ahl_al_bayt
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.20
+				recruitable_population_factor = 0.04
+				weekly_manpower = 1500
+				army_org_factor = 0.15
+				army_org_regain = 0.20
+				max_dig_in_factor = 0.15
+				dig_in_speed_factor = 0.15
+				army_infantry_attack_factor = 0.10
+				army_infantry_defence_factor = 0.18
+			}
+		}
+
+		AZR_ahl_al_bayt_imams_4 = {
+			picture = azr_saf_ahl_al_bayt
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.40
+				recruitable_population_factor = 0.04
+				weekly_manpower = 3500
+				army_org_factor = 0.25
+				army_org_regain = 0.30
+				max_dig_in_factor = 0.25
+				dig_in_speed_factor = 0.15
+				army_infantry_attack_factor = 0.25
+				army_infantry_defence_factor = 0.25
+				justify_war_goal_time = -0.30
+			}
+		}
+
+		AZR_fedai_arms_idea = {
+			picture = generic_infantry_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+			}
+		}
+
+		AZR_darvish_supply_idea = {
+			picture = generic_license_production
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			equipment_bonus = {
+				support_equipment = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				train_equipment = {
+					build_cost_ic = -0.20
+					instant = yes
+				}
+			}
+		}
+	}
+}

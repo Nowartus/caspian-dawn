@@ -1,0 +1,96 @@
+##### Abkhazia (ABK) 1936 Order of Battle #####
+
+division_template = {
+	name = "Abkhazian Rifle Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Apsny Mountain Guard"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		recon = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1st Sukhumi Guard Division"
+		location = 14812
+		division_template = "Apsny Mountain Guard"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2nd Gagra Mountain Division"
+		location = 17962
+		division_template = "Apsny Mountain Guard"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3rd Gudauta Rifle Division"
+		location = 18379
+		division_template = "Abkhazian Rifle Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4th Ochamchire Rifle Division"
+		location = 2293
+		division_template = "Abkhazian Rifle Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5th Enguri Frontier Division"
+		location = 4181
+		division_template = "Apsny Mountain Guard"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6th Bzyb Reserve Division"
+		location = 5089
+		division_template = "Abkhazian Rifle Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+}
+
+instant_effect = {
+	add_equipment_to_stockpile = {
+		type = infantry_equipment_1
+		amount = 8000
+		producer = SOV
+	}
+	add_equipment_to_stockpile = {
+		type = artillery_equipment_1
+		amount = 400
+		producer = SOV
+	}
+	add_equipment_to_stockpile = {
+		type = support_equipment_1
+		amount = 500
+		producer = SOV
+	}
+}

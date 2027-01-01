@@ -1,0 +1,7 @@
+﻿intelligence_agency = {
+	picture = GFX_intelligence_agency_logo_azr
+	names = { "Difai" }
+
+	default = { tag = AZR }
+	available = { original_tag = AZR }
+}

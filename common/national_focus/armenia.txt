@@ -1,0 +1,2957 @@
+focus_tree = {
+	id = armenia_focus
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ARM
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+
+	initial_show_position = {
+		focus = ARM_martyrdom
+	}
+
+	continuous_focus_position = {
+		x = 1800
+		y = 1500
+	}
+
+	focus = {
+		id = ARM_independence_secured
+		icon = GFX_goal_generic_military_sphere
+		x = 5.2
+		y = 0
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 75
+			add_war_support = 0.05
+
+			hidden_effect = {
+				capital_scope = {
+					remove_core_of = SOV
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_martyrdom
+		icon = GFX_goal_generic_demand_territory
+		x = 4
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		prerequisite = {
+			focus = ARM_independence_secured
+		}
+
+		mutually_exclusive = {
+			focus = ARM_primacy_over_foreign_policy
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_stability = 0.2
+			add_war_support = 0.3
+		}
+	}
+
+	focus = {
+		id = ARM_primacy_over_foreign_policy
+		icon = GFX_goal_generic_major_alliance
+		x = 6.5
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_independence_secured
+		}
+
+		mutually_exclusive = {
+			focus = ARM_martyrdom
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 250
+		}
+	}
+
+	focus = {
+		id = ARM_reevaluate_armenian_economy
+		icon = GFX_goal_generic_position_armies
+		x = 14.7
+		y = 0
+		cost = 5
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = 50
+			capital_scope = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+
+			set_technology = {
+				basic_train = 1
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_focus_on_industrialization
+		icon = GFX_focus_generic_modernize_industry
+		x = 1.2
+		y = 1
+		cost = 8
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_reevaluate_armenian_economy
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_negotiate_trade_with_neighbours
+		icon = GFX_goal_generic_trade
+		x = -1
+		y = 1
+		cost = 8
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = yes
+
+		prerequisite = {
+			focus = ARM_reevaluate_armenian_economy
+		}
+
+		completion_reward = {
+			add_ideas = free_trade
+			TUR = {
+				add_opinion_modifier = {
+					target = ARM
+					modifier = medium_increase
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_secure_western_investments
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = -4
+		y = 2.4
+		cost = 10
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_negotiate_trade_with_neighbours
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_end_homelessness
+		icon = GFX_goal_generic_construction2
+		x = -3
+		y = 3.4
+		cost = 5
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_secure_western_investments
+		}
+
+		prerequisite = {
+			focus = ARM_prospect_for_resources
+		}
+
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 5
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_secure_oil_trade
+		icon = GFX_goal_generic_oil_refinery
+		x = -0.6
+		y = 2.3
+		cost = 10
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_negotiate_trade_with_neighbours
+		}
+
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = oil
+					amount = 23
+				}
+			}
+
+			SAU = {
+				add_opinion_modifier = {
+					target = ARM
+					modifier = medium_increase
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_hard_industry
+		icon = GFX_focus_generic_industry_3
+		x = -1.3
+		y = 3.5
+		cost = 10
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_secure_oil_trade
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_mass_armament
+		icon = GFX_goal_panzerwaffe
+		x = -0.5
+		y = 4.75
+		cost = 5
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_hard_industry
+		}
+
+		prerequisite = {
+			focus = ARM_end_homelessness
+		}
+
+		prerequisite = {
+			focus = ARM_decrease_poverty
+		}
+
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_oil_from_baku
+		icon = GFX_goal_generic_major_alliance
+		x = 1.2
+		y = 3.5
+		cost = 10
+
+		available = {
+			AZR = {
+				exists = yes
+			}
+		}
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_secure_oil_trade
+		}
+
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = oil
+					amount = 36
+				}
+			}
+
+			ARM = {
+				add_opinion_modifier = {
+					target = AZR
+					modifier = medium_increase
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_prospect_for_resources
+		icon = GFX_focus_generic_steel
+		x = -2.3
+		y = 2
+		cost = 5
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_negotiate_trade_with_neighbours
+		}
+
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 13
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_expanding_the_military_complex
+		icon = GFX_goal_generic_construct_mil_factory
+
+		x = 2.2
+		y = 2.1
+		cost = 10
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_focus_on_industrialization
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_decrease_poverty
+		icon = GFX_goal_generic_consumer_goods
+
+		x = 3
+		y = 3.1
+		cost = 10
+
+		relative_position_id = ARM_reevaluate_armenian_economy
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = ARM_expanding_the_military_complex
+		}
+
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_they_will_pay
+		icon = GFX_goal_generic_secret_weapon
+		x = 3
+		y = 2
+		cost = 10
+
+		mutually_exclusive = {
+			focus = ARM_legacy_of_the_transcaucasian_ssr
+		}
+
+		mutually_exclusive = {
+			focus = ARM_let_the_past_be_the_past
+		}
+
+		prerequisite = {
+			focus = ARM_martyrdom
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+			add_war_support = 0.2
+		}
+	}
+
+	focus = {
+		id = ARM_fuel_revanchism
+		icon = GFX_goal_support_fascism
+		x = 3
+		y = 3.3
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_they_will_pay
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = ARM_armenian_revanchism
+			hidden_effect = {
+				add_timed_idea = {
+					idea = fascist_influence
+					days = 200
+				}
+			}
+
+			add_war_support = 0.3
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.02
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_raise_fascist_militias
+		icon = GFX_focus_generic_military_mission
+		x = 4.2
+		y = 4.5
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_fuel_revanchism
+		}
+
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_manpower = 25000
+
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Armenian Fascist Militia\" division_template = \"Armenian Rifle\" start_experience_factor = 0.5 start_equipment_factor = 1"
+
+					owner = ROOT
+				}
+
+				create_unit = {
+					division = "name = \"Armenian Fascist Militia\" division_template = \"Armenian Rifle\" start_experience_factor = 0.5 start_equipment_factor = 1"
+
+					owner = ROOT
+				}
+			}
+
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_expand_steel_production
+		icon = GFX_focus_generic_steel
+		x = 5
+		y = 6.4
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_communist_takeover
+			focus = ARM_nationalist_takeover
+			focus = ARM_increased_trade_with_our_neighbours
+		}
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 24
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_expand_education
+		icon = GFX_focus_research
+		x = 5
+		y = 7.4
+		cost = 8
+
+		prerequisite = {
+			focus = ARM_expand_steel_production
+		}
+
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = ARM_ask_for_german_aid
+		icon = GFX_focus_chi_mission_to_germany
+		x = 2
+		y = 4.5
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_fuel_revanchism
+		}
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 1500
+			}
+
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_nationalist_takeover
+		icon = GFX_focus_generic_fascist_propaganda
+		x = 3
+		y = 5.5
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_raise_fascist_militias
+			focus = ARM_ask_for_german_aid
+		}
+		available = {
+			fascism > 0.5
+		}
+
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_war_support = 0.3
+
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.25
+			}
+
+			hidden_effect = {
+				set_cosmetic_tag = ARM_FAC
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_military_expansion
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 1
+		y = 6.9
+		cost = 8
+
+		prerequisite = {
+			focus = ARM_nationalist_takeover
+		}
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_claim_western_armenia
+		icon = GFX_goal_generic_political_pressure
+		x = 3
+		y = 6.7
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_nationalist_takeover
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_owned_by = TUR
+					OR = {
+						is_core_of = WAM
+						is_core_of = ARM
+					}
+				}
+				add_claim_by = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_contact_kurdish_resistance_groups
+		icon = GFX_goal_generic_dangerous_deal
+		x = 3
+		y = 7.7
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_claim_western_armenia
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 150
+			add_opinion_modifier = {
+				target = KUR
+				modifier = large_increase
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_avenge_the_fallen
+		icon = GFX_focus_generic_attack_turkey
+		x = 3
+		y = 9
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_contact_kurdish_resistance_groups
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			hidden_effect = {
+				ROM = {
+					diplomatic_relation = { country = TUR relation = guarantee active = no }
+				}
+
+				GER = {
+					diplomatic_relation = { country = TUR relation = guarantee active = no }
+				}
+
+				ENG = {
+					diplomatic_relation = { country = TUR relation = guarantee active = no }
+				}
+			}
+
+			custom_effect_tooltip = ARM_avenge_the_fallen_tt
+
+			hidden_effect = {
+				country_event = { id = ARM_event.1 hours = 48 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_reach_out_to_the_greeks
+		icon = GFX_focus_generic_befriend_greece
+		x = 2
+		y = 10
+		cost = 3
+
+		available = {
+			has_war_with = TUR
+		}
+
+		prerequisite = {
+			focus = ARM_avenge_the_fallen
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			GRE = {
+				country_event = { id = ARM_event.2 random_hours = 20 days = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_treaty_of_van
+		icon = GFX_focus_generic_treaty
+		x = 3
+		y = 11.5
+		cost = 2
+
+		available = {
+			has_war = no
+		}
+
+		prerequisite = {
+			focus = ARM_avenge_the_fallen
+		}
+
+		prerequisite = {
+			focus = ARM_reach_out_to_the_greeks
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			country_event = ARM_event.3
+		}
+	}
+
+	focus = {
+		id = ARM_payback
+		icon = GFX_focus_generic_strike_at_democracy2
+		x = 2
+		y = 12.5
+		cost = 5
+
+		mutually_exclusive = {
+			focus = ARM_deport_the_turks
+		}
+
+		available = {
+			has_war = no
+		}
+
+		prerequisite = {
+			focus = ARM_treaty_of_van
+		}
+
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			1039 = {
+				add_manpower = -142672
+			}
+
+			958 = {
+				add_manpower = -359796
+			}
+
+			973 = {
+				add_manpower = -154634
+			}
+
+			953 = {
+				add_manpower = -203648
+			}
+
+			custom_effect_tooltip = ARM_greeks_follow_lead_tt
+			hidden_effect = {
+				932 = {
+					add_manpower = -450000
+				}
+
+				945 = {
+					add_manpower = -427106
+				}
+
+				1032 = {
+					add_manpower = -594560
+				}
+
+				1932 = {
+					add_manpower = -154634
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_deport_the_turks
+		icon = GFX_goal_tfv_saf_anti_colonialist_crusade
+		x = 4
+		y = 12.5
+		cost = 5
+
+		mutually_exclusive = {
+			focus = ARM_payback
+		}
+
+		available = {
+			has_war = no
+		}
+
+		prerequisite = {
+			focus = ARM_treaty_of_van
+		}
+
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			1039 = {
+				add_manpower = -142672
+			}
+
+			958 = {
+				add_manpower = -359796
+			}
+
+			973 = {
+				add_manpower = -154634
+			}
+
+			953 = {
+				add_manpower = -203648
+			}
+
+			custom_effect_tooltip = ARM_greeks_follow_lead_tt
+			hidden_effect = {
+				932 = {
+					add_manpower = -450000
+				}
+
+				945 = {
+					add_manpower = -427106
+				}
+
+				1032 = {
+					add_manpower = -594560
+				}
+
+				1932 = {
+					add_manpower = -154634
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_repopulate_the_lands
+		icon = GFX_focus_generic_population_growth
+		x = 3
+		y = 13.7
+		cost = 8
+
+		available = {
+			has_war = no
+		}
+
+		prerequisite = {
+			focus = ARM_payback
+			focus = ARM_deport_the_turks
+		}
+
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			1039 = {
+				add_manpower = 142672
+			}
+
+			958 = {
+				add_manpower = 359796
+			}
+
+			973 = {
+				add_manpower = 154634
+			}
+
+			953 = {
+				add_manpower = 203648
+			}
+
+			custom_effect_tooltip = ARM_greeks_repopulate_tt
+			hidden_effect = {
+				932 = {
+					add_manpower = 450000
+				}
+
+				945 = {
+					add_manpower = 427106
+				}
+
+				1032 = {
+					add_manpower = 594560
+				}
+
+				1932 = {
+					add_manpower = 154634
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_declare_greater_armenia
+		icon = GFX_focus_generic_military_dictatorship
+		x = 3
+		y = 15
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_repopulate_the_lands
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_cosmetic_tag = ARM_GAM
+			add_war_support = 0.35
+			add_stability = 0.3
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.25
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_attack_the_false_turks
+		icon = GFX_goal_generic_major_war
+		x = 1.6
+		y = 16
+		cost = 5
+
+		available = {
+			AZR = {
+				exists = yes
+			}
+		}
+
+		prerequisite = {
+			focus = ARM_declare_greater_armenia
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {
+				target = AZR
+				type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_united_armenia_concept
+		icon = GFX_goal_generic_demand_territory
+		x = 1.6
+		y = 17
+		cost = 10
+
+		available = {
+			has_war = no
+			controls_state = 2292
+		}
+
+		prerequisite = {
+			focus = ARM_attack_the_false_turks
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = AZR }
+				add_core_of = ARM
+			}
+
+			hidden_effect = {
+				AZR = { every_unit_leader = { set_nationality = ROOT } }
+			}
+
+			2292 = {
+				set_state_name = "Adrbejan"
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_georgian_ultimatum
+		icon = GFX_goal_generic_political_pressure
+		x = 4.6
+		y = 16
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_declare_greater_armenia
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			GEO = {
+				country_event = { id = ARM_event.4 random_hours = 12 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_carve_up_iran
+		icon = GFX_goal_generic_territory_or_war
+		x = 3.2
+		y = 17.5
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_attack_the_false_turks
+		}
+
+		prerequisite = {
+			focus = ARM_georgian_ultimatum
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			PER = {
+				country_event = { id = ARM_event.5 random_hours = 20 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_armenian_turkish_war
+		icon = GFX_focus_generic_attack_turkey
+		x = 27.6
+		y = 0
+		cost = 0
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		allow_branch = { has_completed_focus = ARM_avenge_the_fallen }
+
+		available = {
+			always = no
+		}
+
+		bypass = {
+			has_war_with = TUR
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = ARM_call_to_the_people
+		icon = GFX_focus_generic_support_the_left_right
+		x = 1
+		y = 1
+		cost = 2
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		relative_position_id = ARM_armenian_turkish_war
+
+		available = {
+			has_war_with = TUR
+		}
+
+		prerequisite = {
+			focus = ARM_armenian_turkish_war
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = ARM_call_to_arms
+				days = 200
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_raise_militias
+		icon = GFX_focus_generic_manpower
+		x = 0
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available = {
+			has_war_with = TUR
+		}
+
+		relative_position_id = ARM_armenian_turkish_war
+
+		prerequisite = {
+			focus = ARM_call_to_the_people
+			focus = ARM_anti_turkish_propaganda
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Infantry Batallion\" division_template = \"Armenian Rifle\" start_experience_factor = 0.5 start_equipment_factor = 1"
+
+					owner = ROOT
+				}
+
+				create_unit = {
+					division = "name = \"Infantry Batallion\" division_template = \"Armenian Rifle\" start_experience_factor = 0.5 start_equipment_factor = 1"
+
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_anti_turkish_propaganda
+		icon = GFX_goal_generic_more_territorial_claims
+		x = -1
+		y = 1
+		cost = 2
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		relative_position_id = ARM_armenian_turkish_war
+
+		available = {
+			has_war_with = TUR
+		}
+
+		prerequisite = {
+			focus = ARM_armenian_turkish_war
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = ARM_anti_turkish_propaganda
+				days = 150
+			}
+
+			hidden_effect = {
+				GRE = {
+					add_timed_idea = {
+						idea = ARM_anti_turkish_propaganda
+						days = 165
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_weapon_smuggling
+		icon = GFX_goal_generic_small_arms
+		x = -3
+		y = 2
+		cost = 5
+
+		available = {
+			has_war_with = TUR
+		}
+
+		relative_position_id = ARM_armenian_turkish_war
+
+		prerequisite = {
+			focus = ARM_anti_turkish_propaganda
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 1000
+			}
+
+			TUR = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = -1000
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_local_arms_workshops
+		icon = GFX_goal_generic_construct_mil_factory
+		x = -1.5
+		y = 2.5
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available = {
+			has_war_with = TUR
+		}
+
+		relative_position_id = ARM_armenian_turkish_war
+
+		prerequisite = {
+			focus = ARM_anti_turkish_propaganda
+			focus = ARM_call_to_the_people
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_legacy_of_the_transcaucasian_ssr
+		icon = GFX_focus_generic_join_comintern
+		x = 5.38
+		y = 2
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_martyrdom
+			focus = ARM_primacy_over_foreign_policy
+		}
+
+		mutually_exclusive = {
+			focus = ARM_they_will_pay
+		}
+
+		mutually_exclusive = {
+			focus = ARM_let_the_past_be_the_past
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_popularity = {
+				ideology = communism
+				popularity = 0.02
+			}
+
+			add_timed_idea = {
+				idea = communist_influence
+				days = 125
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_seek_russian_investments
+		icon = GFX_goal_generic_soviet_construction
+		x = 5.38
+		y = 3.3
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_legacy_of_the_transcaucasian_ssr
+		}
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_claim_azerbaijan
+		icon = GFX_goal_generic_political_pressure
+		x = 6
+		y = 4.3
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_seek_russian_investments
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = AZR }
+				add_claim_by = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_claim_georgia
+		icon = GFX_goal_generic_political_pressure
+		x = 8
+		y = 4.3
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_seek_russian_investments
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = GEO
+						is_core_of = ABK
+					}
+				}
+				add_claim_by = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_communist_takeover
+		icon = GFX_goal_support_communism
+		x = 6.8
+		y = 5.5
+		cost = 10
+
+		available = {
+			communism > 0.44
+		}
+
+		prerequisite = {
+			focus = ARM_claim_azerbaijan
+		}
+
+		prerequisite = {
+			focus = ARM_claim_georgia
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_politics = {
+				ruling_party = communism
+				elections_allowed = no
+			}
+
+			add_popularity = {
+				ideology = communism
+				popularity = 0.2
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_reunite_the_caucasus
+		icon = GFX_goal_generic_national_unity
+		x = 7.4
+		y = 7
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_communist_takeover
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = AZR
+						is_core_of = GEO
+						is_core_of = ABK
+					}
+				}
+				add_core_of = ARM
+			}
+
+			set_cosmetic_tag = ARM_TSC
+		}
+	}
+
+	focus = {
+		id = ARM_uniting_the_people
+		icon = GFX_goal_generic_major_war
+		x = 6.8
+		y = 8.4
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_reunite_the_caucasus
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {
+				target = AZR
+				type = annex_everything
+			}
+
+			create_wargoal = {
+				target = GEO
+				type = annex_everything
+			}
+
+			if = {
+				limit = { country_exists = ABK }
+				create_wargoal = {
+					target = ABK
+					type = annex_everything
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_soviet_loyality
+		icon = GFX_focus_generic_soviet_politics
+		x = 5.7
+		y = 10
+		cost = 10
+
+		available = {
+			controls_state = 2290
+			controls_state = 2292
+			controls_state = 841
+		}
+
+		mutually_exclusive = {
+			focus = ARM_independence_at_all_cost
+		}
+
+		prerequisite = {
+			focus = ARM_uniting_the_people
+		}
+
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			SOV = {
+				puppet = ARM
+				set_autonomy = {
+					target = ARM
+					autonomy_state = autonomy_integrated_puppet
+				}
+			}
+
+			hidden_effect = {
+				set_capital = {
+					state = 2290
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_preemptive_strike_on_turkey
+		icon = GFX_focus_generic_attack_turkey
+		x = 5.8
+		y = 13
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_soviet_loyality
+			focus = ARM_aim_for_pancaucasian_unity
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_owned_by = TUR
+					is_core_of = WAM
+				}
+				add_core_of = ARM
+			}
+
+			create_wargoal = {
+				target = TUR
+				type = take_core_state
+			}
+
+			hidden_effect = {
+				ROM = {
+					diplomatic_relation = { country = TUR relation = guarantee active = no }
+				}
+
+				GER = {
+					diplomatic_relation = { country = TUR relation = guarantee active = no }
+				}
+
+				ENG = {
+					diplomatic_relation = { country = TUR relation = guarantee active = no }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_request_southern_azerbaijan
+		icon = GFX_goal_generic_political_pressure
+		x = 6.8
+		y = 11
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_independence_at_all_cost
+			focus = ARM_soviet_loyality
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			PER = {
+				country_event = { id = ARM_event.22 days = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_independence_at_all_cost
+		icon = GFX_goal_generic_defence
+		x = 7.7
+		y = 10
+		cost = 5
+
+		available = {
+			controls_state = 2290
+			controls_state = 2292
+			controls_state = 841
+		}
+
+		prerequisite = {
+			focus = ARM_uniting_the_people
+		}
+
+		mutually_exclusive = {
+			focus = ARM_soviet_loyality
+		}
+
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_rule = {
+				can_create_factions = yes
+			}
+			create_faction = "Caucasian Pact"
+			add_war_support = 0.2
+			add_political_power = 150
+		}
+	}
+
+	focus = {
+		id = ARM_aim_for_pancaucasian_unity
+		icon = GFX_goal_generic_demand_territory
+		x = 7.7
+		y = 12
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_independence_at_all_cost
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_faction_name = "Pan-Caucasian Front"
+
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = DAG
+						is_core_of = CIN
+						is_core_of = NOA
+						is_core_of = KBK
+						is_core_of = KUB
+						is_core_of = KAL
+					}
+				}
+				add_claim_by = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_unite_with_the_north
+		icon = GFX_goal_generic_territory_or_war
+		x = 7.7
+		y = 13.2
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_aim_for_pancaucasian_unity
+		}
+
+		available = {
+			DAG = {
+				exists = yes
+			}
+			CIN = {
+				exists = yes
+			}
+			NOA = {
+				exists = yes
+			}
+			KBK = {
+				exists = yes
+			}
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			DAG = {
+				country_event = { id = ARM_event.7 random_hours = 20 }
+			}
+
+			CIN = {
+				country_event = { id = ARM_event.9 random_hours = 20 }
+			}
+
+			NOA = {
+				country_event = { id = ARM_event.11 random_hours = 20 }
+			}
+
+			KBK = {
+				country_event = { id = ARM_event.13 random_hours = 20 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_ratify_the_pan_caucasian_front
+		icon = GFX_goal_generic_alliance
+		x = 7.7
+		y = 14.2
+		cost = 3
+
+		prerequisite = {
+			focus = ARM_unite_with_the_north
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 85
+		}
+	}
+
+	focus = {
+		id = ARM_claims_on_stalingrad
+		icon = GFX_focus_attack_soviet
+		x = 7.7
+		y = 15.4
+		cost = 6
+
+		prerequisite = {
+			focus = ARM_ratify_the_pan_caucasian_front
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			457 = {
+				add_claim_by = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_invite_kuban_cossacks
+		icon = GFX_goal_molotov_ribbentrop_pact
+		x = 5.7
+		y = 15.2
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_ratify_the_pan_caucasian_front
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			KUB = {
+				country_event = { id = ARM_event.19 hours = 12 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_invite_the_cossack_host
+		icon = GFX_focus_POL_cossack_king
+		x = 9.7
+		y = 15.2
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_ratify_the_pan_caucasian_front
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			DON = {
+				country_event = { id = ARM_event.20 hours = 12 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_invite_kalmykia
+		icon = GFX_goal_generic_major_alliance
+		x = 8.8
+		y = 16.2
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_invite_the_cossack_host
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			KAL = {
+				country_event = { id = ARM_event.21 hours = 12 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_invite_crimea
+		icon = GFX_goal_tripartite_pact
+		x = 6.7
+		y = 16.2
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_invite_kuban_cossacks
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			CRI = {
+				country_event = { id = ARM_event.100 hours = 12 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_propose_pan_caucasian_integration
+		icon = GFX_focus_SOV_transcaucasian_republic
+		x = 7.8
+		y = 17.2
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_invite_crimea
+		}
+
+		prerequisite = {
+			focus = ARM_invite_kalmykia
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			KUB = {
+				country_event = { id = ARM_event.23 days = 1 }
+			}
+
+			DON = {
+				country_event = { id = ARM_event.24 days = 1 }
+			}
+
+			CRI = {
+				country_event = { id = ARM_event.25 days = 1 }
+			}
+
+			KAL = {
+				country_event = { id = ARM_event.26 days = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_proclaim_pan_caucasian_union
+		icon = GFX_goal_generic_national_unity
+		x = 7.8
+		y = 18.5
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_propose_pan_caucasian_integration
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_cosmetic_tag = ARM_PSC
+			every_other_country = {
+				limit = {
+					is_puppet_of = ARM
+				}
+
+				ARM = {
+					annex_country = {
+						target = prev
+						transfer_troops = yes
+					}
+				}
+			}
+
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = DAG
+						is_core_of = CIN
+						is_core_of = NOA
+						is_core_of = KBK
+						is_core_of = KUB
+						is_core_of = DON
+						is_core_of = KAL
+						is_core_of = CRI
+						state = 457
+					}
+				}
+				add_core_of = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_strike_socialism_country
+		icon = GFX_focus_attack_soviet
+		x = 7.8
+		y = 19.8
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_proclaim_pan_caucasian_union
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {
+				target = SOV
+				type = puppet_wargoal_focus
+			}
+			add_timed_idea = {
+				idea = ARM_unite_the_caucasus
+				days = 165
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_establish_a_russian_puppet
+		icon = GFX_goal_generic_forceful_treaty
+		x = 9
+		y = 20.8
+		cost = 5
+
+		available = {
+			has_war = no
+			controls_state = 229
+		}
+
+		mutually_exclusive = {
+			focus = ARM_a_new_union
+		}
+
+		prerequisite = {
+			focus = ARM_strike_socialism_country
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			hidden_effect = {
+				annex_country = {
+					target = SOV
+				}
+			}
+
+			hidden_effect = {
+				release = SOV
+			}
+
+			ARM = {
+				set_autonomy = {
+					target = SOV
+					autonomy_state = autonomy_integrated_puppet
+				}
+			}
+
+			457 = {
+				transfer_state_to = ARM
+				add_core_of = ARM
+			}
+
+			set_faction_name = "Comintern"
+			SOV = {
+				retire_country_leader = yes
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_a_new_union
+		icon = GFX_focus_SOV_the_supreme_soviet
+		x = 6.7
+		y = 20.8
+		cost = 10
+
+		mutually_exclusive = {
+			focus = ARM_establish_a_russian_puppet
+		}
+
+		available = {
+			always = no
+			controls_state = 229
+		}
+
+		prerequisite = {
+			focus = ARM_strike_socialism_country
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			custom_effect_tooltip = ARM_focus_locked_tt
+			set_cosmetic_tag = ARM_SOV
+			set_faction_name = "Comintern"
+		}
+	}
+
+	focus = {
+		id = ARM_siberian_conquest
+		icon = GFX_goal_generic_major_war
+		x = 7.8
+		y = 21.7
+		cost = 3
+
+		prerequisite = {
+			focus = ARM_establish_a_russian_puppet
+			focus = ARM_a_new_union
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = ARM_bring_the_tartars_under_the_fold
+		icon = GFX_goal_demand_sudetenland
+		x = 5.9
+		y = 22.6
+		cost = 4
+
+		prerequisite = {
+			focus = ARM_siberian_conquest
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = MEL }
+				create_wargoal = {
+					target = MEL
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = CHU }
+				create_wargoal = {
+					target = CHU
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = TAT }
+				create_wargoal = {
+					target = TAT
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = BSK }
+				create_wargoal = {
+					target = BSK
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = UDM }
+				create_wargoal = {
+					target = UDM
+					type = annex_everything
+				}
+			}
+
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = MEL
+						is_core_of = CHU
+						is_core_of = TAT
+						is_core_of = BSK
+						is_core_of = UDM
+					}
+				}
+				add_core_of = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_north_siberian_subjugation
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 7.8
+		y = 22.6
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_siberian_conquest
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = KOM }
+				create_wargoal = {
+					target = KOM
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = NEN }
+				create_wargoal = {
+					target = NEN
+					type = annex_everything
+				}
+			}
+
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = KOM
+						is_core_of = NEN
+					}
+				}
+				add_core_of = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_retake_karelia
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 7.8
+		y = 23.6
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_north_siberian_subjugation
+			focus = ARM_bring_the_tartars_under_the_fold
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = KAR }
+				create_wargoal = {
+					target = KAR
+					type = annex_everything
+				}
+			}
+
+			every_state = {
+				limit = { is_core_of = KAR }
+				add_core_of = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_retake_the_far_east
+		icon = GFX_goal_generic_small_arms
+		x = 7.8
+		y = 24.6
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_retake_karelia
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 100
+			add_war_support = 0.05
+
+			every_state = {
+				limit = { is_core_of = VGE }
+				add_core_of = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_reconquer_central_asia
+		icon = GFX_goal_generic_military_sphere
+		x = 9.8
+		y = 21.7
+		cost = 6
+
+		prerequisite = {
+			focus = ARM_establish_a_russian_puppet
+			focus = ARM_a_new_union
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = KAZ }
+				create_wargoal = {
+					target = KAZ
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = KKP }
+				create_wargoal = {
+					target = KKP
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = UZB }
+				create_wargoal = {
+					target = UZB
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = VGE }
+				create_wargoal = {
+					target = VGE
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = KHI }
+				create_wargoal = {
+					target = KHI
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = TMS }
+				create_wargoal = {
+					target = TMS
+					type = annex_everything
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_conquer_the_western_breakaways
+		icon = GFX_focus_generic_strike_at_democracy1
+		x = 4.9
+		y = 21.7
+		cost = 6
+
+		prerequisite = {
+			focus = ARM_establish_a_russian_puppet
+			focus = ARM_a_new_union
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = UKR }
+				create_wargoal = {
+					target = UKR
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = BLR }
+				create_wargoal = {
+					target = BLR
+					type = annex_everything
+				}
+			}
+
+			if = {
+				limit = { country_exists = MOL }
+				create_wargoal = {
+					target = MOL
+					type = annex_everything
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_conquer_finland
+		icon = GFX_focus_generic_attack_finland
+		x = 7
+		y = 25.5
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_retake_the_far_east
+		}
+
+		prerequisite = {
+			focus = ARM_conquer_the_western_breakaways
+		}
+
+		prerequisite = {
+			focus = ARM_reconquer_central_asia
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {
+				target = FIN
+				type = puppet_wargoal_focus
+			}
+
+			every_state = {
+				limit = {
+					is_owned_by = FIN
+					is_core_of = KAR
+				}
+				add_core_of = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_annex_the_baltics
+		icon = GFX_focus_SOV_baltic_security
+		x = 9
+		y = 25.5
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_retake_the_far_east
+		}
+
+		prerequisite = {
+			focus = ARM_conquer_the_western_breakaways
+		}
+
+		prerequisite = {
+			focus = ARM_reconquer_central_asia
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {
+				target = LIT
+				type = annex_everything
+			}
+
+			create_wargoal = {
+				target = LAT
+				type = annex_everything
+			}
+
+			create_wargoal = {
+				target = EST
+				type = annex_everything
+			}
+
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = LIT
+						is_core_of = LAT
+						is_core_of = EST
+					}
+				}
+				add_core_of = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_annex_tannu_tuva
+		icon = GFX_focus_generic_treaty
+		x = 7.9
+		y = 26.2
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_conquer_finland
+		}
+
+		prerequisite = {
+			focus = ARM_annex_the_baltics
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = ARM_let_the_past_be_the_past
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8.3
+		y = 2
+		cost = 10
+
+		available = {
+			AZR = {
+				exists = yes
+			}
+		}
+
+		mutually_exclusive = {
+			focus = ARM_legacy_of_the_transcaucasian_ssr
+		}
+
+		mutually_exclusive = {
+			focus = ARM_they_will_pay
+		}
+
+		prerequisite = {
+			focus = ARM_primacy_over_foreign_policy
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_war_support = -0.2
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = ARM_seek_reconcilation_with_azerbaijan
+		icon = GFX_goal_generic_major_alliance
+		x = 9.7
+		y = 3.2
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_let_the_past_be_the_past
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			AZR = {
+				add_opinion_modifier = {
+					target = ARM
+					modifier = large_increase
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_our_enemy_is_our_friend
+		icon = GFX_goal_generic_demand_territory
+		x = 10.7
+		y = 4.2
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_seek_reconcilation_with_azerbaijan
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ARM = {
+				add_opinion_modifier = {
+					target = TUR
+					modifier = medium_increase
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_propose_industrial_cooperation
+		icon = GFX_goal_generic_construction
+		x = 9.7
+		y = 5.2
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_our_enemy_is_our_friend
+		}
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			2292 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+
+			capital_scope = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_invest_into_azerbaijan
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 9.3
+		y = 6.7
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_propose_industrial_cooperation
+		}
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			2292 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+
+			AZR = {
+				add_opinion_modifier = {
+					target = ARM
+					modifier = large_increase
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_increased_trade_with_our_neighbours
+		icon = GFX_goal_generic_trade
+		x = 11.4
+		y = 5.9
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_our_enemy_is_our_friend
+		}
+
+		search_filters = { FOCUS_FILTER_INTERNATIONAL_TRADE }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ARM = {
+				add_opinion_modifier = {
+					target = AZR
+					modifier = mexico_german_resource_exchange
+				}
+				add_opinion_modifier = {
+					target = TUR
+					modifier = mexico_german_resource_exchange
+				}
+				add_opinion_modifier = {
+					target = PER
+					modifier = mexico_german_resource_exchange
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_propose_union_with_azerbaijan
+		icon = GFX_goal_generic_national_unity
+		x = 9.7
+		y = 7.9
+		cost = 10
+
+		available = {
+			AZR = {
+				exists = yes
+			}
+		}
+
+		prerequisite = {
+			focus = ARM_invest_into_azerbaijan
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_cosmetic_tag = ARM_AZB
+
+			hidden_effect = {
+				add_ideas = ARM_ethnic_clashes
+			}
+
+			every_state = {
+				limit = { is_core_of = AZR }
+				add_core_of = ARM
+			}
+
+			AZR = {
+				country_event = { id = ARM_event.15 hours = 20 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_armezaijani_identity
+		icon = GFX_focus_generic_population_growth
+		x = 9.7
+		y = 8.9
+		cost = 5
+
+		available = {
+			controls_state = 2292
+		}
+
+		prerequisite = {
+			focus = ARM_propose_union_with_azerbaijan
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_ethnic_clashes
+				add_idea = ARM_ethnic_clashes_2
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_embrace_both_cultures
+		icon = GFX_goal_anschluss
+		x = 10.7
+		y = 9.9
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_armezaijani_identity
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_ethnic_clashes_2
+				add_idea = ARM_ethnic_clashes_3
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_political_unity
+		icon = GFX_goal_tripartite_pact
+		x = 10.7
+		y = 10.9
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_embrace_both_cultures
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_ethnic_clashes_3
+				add_idea = ARM_ethnic_clashes_4
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_united_in_spirit
+		icon = GFX_focus_hol_united_netherlands
+		x = 11.7
+		y = 11.9
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_political_unity
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_ideas = ARM_ethnic_clashes_4
+		}
+	}
+
+	focus = {
+		id = ARM_the_azerbaijani_diaspora
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 11.7
+		y = 12.9
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_united_in_spirit
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			PER = {
+				country_event = { id = ARM_event.17 random_hours = 16 }
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_join_the_allies
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 13
+		y = 13.9
+		cost = 5
+
+		prerequisite = {
+			focus = ARM_the_azerbaijani_diaspora
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ENG = {
+				add_to_faction = ARM
+			}
+		}
+	}
+
+	focus = {
+		id = ARM_attack_the_turkish_menace
+		icon = GFX_focus_generic_attack_turkey
+		x = 11.3
+		y = 13.9
+		cost = 10
+
+		prerequisite = {
+			focus = ARM_the_azerbaijani_diaspora
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {
+				target = TUR
+				type = annex_everything
+			}
+		}
+	}
+}

@@ -1,0 +1,67 @@
+defined_text = {
+	name = GetGuneyPhaseText
+	text = {
+		trigger = {
+			country_exists = TBZ
+			TBZ = { NOT = { has_war_with = PER } }
+		}
+		localization_key = AZR_GUNEY_PHASE_VICTORY
+	}
+	text = {
+		trigger = {
+			country_exists = TBZ
+			TBZ = { has_war_with = PER }
+		}
+		localization_key = AZR_GUNEY_PHASE_WAR
+	}
+	text = {
+		trigger = {
+			check_variable = { AZR_guney_unrest > 79 }
+		}
+		localization_key = AZR_GUNEY_PHASE_READY
+	}
+	text = {
+		localization_key = AZR_GUNEY_PHASE_UNDERGROUND
+	}
+}
+
+defined_text = {
+	name = GetGuneyArmoryTier
+	text = {
+		trigger = { check_variable = { AZR_guney_arms_level > 2 } }
+		localization_key = AZR_GUNEY_ARMORY_LVL_3
+	}
+	text = {
+		trigger = { check_variable = { AZR_guney_arms_level > 1 } }
+		localization_key = AZR_GUNEY_ARMORY_LVL_2
+	}
+	text = {
+		trigger = { check_variable = { AZR_guney_arms_level > 0 } }
+		localization_key = AZR_GUNEY_ARMORY_LVL_1
+	}
+	text = {
+		localization_key = AZR_GUNEY_ARMORY_LVL_0
+	}
+}
+
+defined_text = {
+	name = GetGuneyUrmiaStatus
+	text = {
+		trigger = { has_country_flag = AZR_guney_urmia_cell_ready }
+		localization_key = AZR_GUNEY_CELL_READY
+	}
+	text = {
+		localization_key = AZR_GUNEY_CELL_LOCKED
+	}
+}
+
+defined_text = {
+	name = GetGuneyTaleshStatus
+	text = {
+		trigger = { has_country_flag = AZR_guney_talesh_cell_ready }
+		localization_key = AZR_GUNEY_CELL_READY
+	}
+	text = {
+		localization_key = AZR_GUNEY_CELL_LOCKED
+	}
+}

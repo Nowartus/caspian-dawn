@@ -1,0 +1,25 @@
+AZR_guney_uprising_category = {
+	priority = 95
+	icon = border_conflicts
+	scripted_gui = AZR_guney_uprising_decision_ui
+	visible_when_empty = yes
+
+	allowed = {
+		original_tag = AZR
+	}
+
+	visible = {
+		has_government = communism
+		OR = {
+			has_completed_focus = AZR_Direct_Dictate_Moscow
+			has_completed_focus = AZR_Integration_Transcaucasian_NKVD
+			has_completed_focus = AZR_All_Union_Mobilization_Baku_Oil
+			has_country_leader = { character = AZR_Mirjafar_Bagirov }
+		}
+		NOT = { has_country_flag = AZR_guney_fully_unified }
+		OR = {
+			country_exists = PER
+			country_exists = TBZ
+		}
+	}
+}

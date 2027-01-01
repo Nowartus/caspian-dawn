@@ -1,0 +1,354 @@
+ideas = {
+	country = {
+		# ==========================================
+		# ARMY BRANCH SPIRITS
+		# ==========================================
+
+		AZR_national_army_spirit_1 = {
+			picture = generic_infantry_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				training_time_factor = -0.10
+			}
+		}
+
+		AZR_national_army_spirit_firepower = {
+			picture = generic_artillery_regiments
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				army_artillery_attack_factor = 0.10
+				army_defence_factor = 0.05
+				max_dig_in = 3
+			}
+		}
+
+		AZR_national_army_spirit_firepower_2 = {
+			picture = generic_artillery_regiments
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				army_artillery_attack_factor = 0.15
+				army_defence_factor = 0.08
+				max_dig_in = 5
+				army_core_defence_factor = 0.05
+			}
+		}
+
+		AZR_national_army_spirit_mobile = {
+			picture = generic_acquire_tanks
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				army_speed_factor = 0.08
+				army_armor_attack_factor = 0.08
+				planning_speed = 0.15
+			}
+		}
+
+		AZR_national_army_spirit_mobile_2 = {
+			picture = generic_acquire_tanks
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				army_speed_factor = 0.12
+				army_armor_attack_factor = 0.12
+				breakthrough_factor = 0.08
+				planning_speed = 0.20
+			}
+		}
+
+		AZR_caucasian_mountaineers_idea = {
+			picture = generic_infantry_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.10
+				special_forces_attack_factor = 0.10
+				special_forces_defence_factor = 0.10
+				acclimatization_cold_climate_gain_factor = 0.15
+			}
+		}
+
+		AZR_elite_caucasian_commandos_idea = {
+			picture = generic_manpower_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.15
+				special_forces_attack_factor = 0.15
+				special_forces_defence_factor = 0.15
+				army_org_factor = 0.05
+				acclimatization_cold_climate_gain_factor = 0.20
+			}
+		}
+
+		AZR_caucasian_supply_corps_idea = {
+			picture = generic_production_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.10
+				attrition = -0.10
+				winter_attrition_factor = -0.15
+			}
+		}
+
+		AZR_baku_military_academy_idea = {
+			picture = generic_army_war_college
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = 0.15
+				max_planning = 0.10
+				army_leader_cost_factor = -0.25
+			}
+		}
+
+		AZR_armored_vanguard_idea = {
+			picture = generic_acquire_tanks
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_armor_attack_factor = 0.10
+				army_armor_defence_factor = 0.10
+				motorized_attack_factor = 0.08
+			}
+		}
+
+		AZR_national_defense_industry_idea = {
+			picture = generic_production_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_factory_efficiency_gain_factor = 0.10
+				conscription = 0.015
+			}
+		}
+
+		AZR_shield_of_the_caucasus_idea = {
+			picture = generic_morale_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				army_defence_factor = 0.08
+				army_org_factor = 0.08
+				army_core_defence_factor = 0.10
+			}
+		}
+
+		# ==========================================
+		# AIR FORCE BRANCH SPIRITS
+		# ==========================================
+
+		AZR_hhq_air_spirit_1 = {
+			picture = generic_air_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.10
+				air_accidents_factor = -0.10
+			}
+		}
+
+		AZR_hhq_air_spirit_sup = {
+			picture = generic_air_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.15
+				air_superiority_efficiency = 0.12
+				air_intercept_efficiency = 0.12
+				air_agility_factor = 0.08
+			}
+		}
+
+		AZR_hhq_air_spirit_cas = {
+			picture = generic_air_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.15
+				air_cas_present_factor = 0.15
+				ground_attack_factor = 0.12
+				air_cas_efficiency = 0.10
+			}
+		}
+
+		AZR_qayibov_pilot_school_idea = {
+			picture = generic_air_research
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				air_ace_generation_chance_factor = 0.25
+				air_accidents_factor = -0.25
+				air_mission_xp_gain_factor = 0.20
+			}
+		}
+
+		AZR_caspian_air_defense_idea = {
+			picture = generic_air_research
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				static_anti_air_hit_chance_factor = 0.20
+				air_home_defence_factor = 0.10
+				production_speed_anti_air_building_factor = 0.25
+			}
+		}
+
+		AZR_caucasian_wings_idea = {
+			picture = generic_air_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				air_range_factor = 0.15
+				air_mission_efficiency = 0.10
+				air_fuel_consumption_factor = -0.10
+			}
+		}
+
+		AZR_masters_of_skies_idea = {
+			picture = generic_air_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				air_attack_factor = 0.10
+				air_defence_factor = 0.10
+				air_range_factor = 0.15
+				air_fuel_consumption_factor = -0.15
+			}
+		}
+
+		# ==========================================
+		# NAVY BRANCH SPIRITS
+		# ==========================================
+
+		AZR_hdq_navy_spirit_1 = {
+			picture = generic_navy_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_navy_factor = 0.15
+				industrial_capacity_dockyard = 0.10
+			}
+		}
+
+		AZR_hdq_navy_spirit_sub = {
+			picture = generic_coastal_navy
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_navy_factor = 0.15
+				industrial_capacity_dockyard = 0.10
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_detection_factor = 0.10
+				convoy_raiding_efficiency_factor = 0.15
+			}
+		}
+
+		AZR_hdq_navy_spirit_fib = {
+			picture = generic_navy_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_navy_factor = 0.15
+				industrial_capacity_dockyard = 0.10
+				navy_capital_ship_attack_factor = 0.10
+				navy_screen_defence_factor = 0.12
+				naval_coordination = 0.10
+			}
+		}
+
+		AZR_caspian_oil_convoys_idea = {
+			picture = generic_coastal_navy
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				convoy_escort_efficiency = 0.15
+				navy_fuel_consumption_factor = -0.15
+				naval_supply_consumption_factor = -0.10
+			}
+		}
+
+		AZR_baku_naval_academy_idea = {
+			picture = generic_navy_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_navy_factor = 0.25
+				naval_morale_factor = 0.10
+				positioning = 0.10
+			}
+		}
+
+		AZR_caspian_marines_idea = {
+			picture = generic_coastal_navy
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				amphibious_invasion = 0.20
+				invasion_preparation = -0.25
+				naval_invasion_capacity = 10
+			}
+		}
+
+		AZR_open_seas_doctrine_idea = {
+			picture = generic_navy_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				navy_max_range_factor = 0.25
+				naval_speed_factor = 0.10
+				naval_retreat_speed = 0.15
+			}
+		}
+
+		AZR_caspian_thalassocracy_idea = {
+			picture = generic_navy_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.20
+				naval_hit_chance = 0.10
+				navy_org_factor = 0.10
+				naval_damage_factor = 0.10
+			}
+		}
+	}
+}

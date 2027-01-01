@@ -1,0 +1,71 @@
+ARM_INF_01 = {
+	name = "Infantry Divisions"
+
+	for_countries = { ARM }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "%d. Armenian Rifle Division"
+
+	ordered = {
+		1 = { "%dst Armenian Rifle Division" }
+		2 = { "%dnd Armenian Rifle Division" }
+		3 = { "%drd Armenian Rifle Division" }
+		4 = { "%dth Armenian Rifle Division" }
+		5 = { "%dth Armenian Rifle Division" }
+		6 = { "%dth Armenian Rifle Division" }
+		7 = { "%dth Armenian Rifle Division" }
+		8 = { "%dth Armenian Rifle Division" }
+		9 = { "%dth Armenian Rifle Division" }
+		10 = { "%dth Armenian Rifle Division" }
+		11 = { "%dth Armenian Rifle Division" }
+		12 = { "%dth Armenian Rifle Division" }
+	}
+}
+
+ARM_MNT_01 = {
+	name = "Mountain Divisions"
+
+	for_countries = { ARM }
+
+	can_use = { always = yes }
+
+	division_types = { "mountaineers" }
+
+	fallback_name = "%d. Armenian Mountaineers"
+
+	ordered = {
+		1 = { "%dst Armenian Mountaineers" }
+		2 = { "%dnd Armenian Mountaineers" }
+		3 = { "%drd Armenian Mountaineers" }
+		4 = { "%dth Armenian Mountaineers" }
+		5 = { "%dth Armenian Mountaineers" }
+		6 = { "%dth Armenian Mountaineers" }
+		7 = { "%dth Armenian Mountaineers" }
+		8 = { "%dth Armenian Mountaineers" }
+		9 = { "%dth Armenian Mountaineers" }
+		10 = { "%dth Armenian Mountaineers" }
+	}
+}
+
+ARM_CAV_01 = {
+	name = "Cavalry Divisions"
+
+	for_countries = { ARM }
+
+	can_use = { always = yes }
+
+	division_types = { "cavalry" }
+
+	fallback_name = "%d. Armenian Cavalry Division"
+
+	ordered = {
+		1 = { "%dst Armenian Cavalry Division" }
+		2 = { "%dnd Armenian Cavalry Division" }
+		3 = { "%drd Armenian Cavalry Division" }
+		4 = { "%dth Armenian Cavalry Division" }
+		5 = { "%dth Armenian Cavalry Division" }
+	}
+}

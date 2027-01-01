@@ -1,0 +1,89 @@
+AZR_dashnak_border_category = {
+
+	AZR_dashnak_border_tension_mission = {
+		icon = generic_ignite_civil_war
+		allowed = {
+			original_tag = AZR
+		}
+		available = {
+			NOT = { has_idea = AZR_terrorist_insurgency }
+		}
+		activation = {
+			has_idea = AZR_terrorist_insurgency
+			country_exists = ARM
+			NOT = { has_war_with = ARM }
+			NOT = { has_border_war = yes }
+			OR = {
+				AND = {
+					controls_state = 1023
+					ARM = { controls_state = 1014 }
+				}
+				AND = {
+					controls_state = 997
+					ARM = { controls_state = 1019 }
+				}
+				AND = {
+					controls_state = 936
+					ARM = { controls_state = 961 }
+				}
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { has_idea = AZR_terrorist_insurgency }
+				NOT = { country_exists = ARM }
+				has_war_with = ARM
+			}
+		}
+		days_mission_timeout = 45
+		is_good = no
+		fire_only_once = no
+
+		timeout_effect = {
+			random_list = {
+				34 = {
+					if = {
+						limit = { controls_state = 1023 ARM = { controls_state = 1014 } }
+						country_event = { id = azr_dashnak.1 }
+					}
+					else_if = {
+						limit = { controls_state = 997 ARM = { controls_state = 1019 } }
+						country_event = { id = azr_dashnak.2 }
+					}
+					else_if = {
+						limit = { controls_state = 936 ARM = { controls_state = 961 } }
+						country_event = { id = azr_dashnak.6 }
+					}
+				}
+				33 = {
+					if = {
+						limit = { controls_state = 997 ARM = { controls_state = 1019 } }
+						country_event = { id = azr_dashnak.2 }
+					}
+					else_if = {
+						limit = { controls_state = 936 ARM = { controls_state = 961 } }
+						country_event = { id = azr_dashnak.6 }
+					}
+					else_if = {
+						limit = { controls_state = 1023 ARM = { controls_state = 1014 } }
+						country_event = { id = azr_dashnak.1 }
+					}
+				}
+				33 = {
+					if = {
+						limit = { controls_state = 936 ARM = { controls_state = 961 } }
+						country_event = { id = azr_dashnak.6 }
+					}
+					else_if = {
+						limit = { controls_state = 1023 ARM = { controls_state = 1014 } }
+						country_event = { id = azr_dashnak.1 }
+					}
+					else_if = {
+						limit = { controls_state = 997 ARM = { controls_state = 1019 } }
+						country_event = { id = azr_dashnak.2 }
+					}
+				}
+			}
+		}
+	}
+}

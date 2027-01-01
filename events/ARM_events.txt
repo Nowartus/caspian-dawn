@@ -1,0 +1,1039 @@
+add_namespace = ARM_event
+
+# =========================================================================
+# WAR OF VENGEANCE & TREATY OF VAN
+# =========================================================================
+
+country_event = {
+	id = ARM_event.1
+	title = ARM_event.1.t
+	desc = ARM_event.1.d
+	picture = GFX_report_event_tur_kurds_traditionalists_thwarted
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.1.a
+		ai_chance = { factor = 100 }
+
+		create_wargoal = {
+			target = TUR
+			type = annex_everything
+		}
+
+		custom_effect_tooltip = ARM_kurds_rebel_tt
+		hidden_effect = {
+			TUR = {
+				release = KUR
+			}
+			KUR = {
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+				}
+				create_wargoal = {
+					target = TUR
+					type = annex_everything
+				}
+				division_template = {
+					name = "Kurdish Freedom Fighter"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+				}
+			}
+		}
+
+		every_state = {
+			limit = {
+				is_owned_by = TUR
+				is_core_of = WAM
+			}
+			add_core_of = ARM
+		}
+
+		set_rule = {
+			can_create_factions = yes
+		}
+		create_faction = "Coalition of Vengeance"
+		add_to_faction = KUR
+
+		KUR = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				producer = TUR
+				amount = 3500
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 200
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+			}
+
+			hidden_effect = {
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Kurdish Freedom Fighter\" division_template = \"Kurdish Freedom Fighter\" start_experience_factor = 0.3 start_equipment_factor = 0.9"
+						owner = KUR
+						count = 12
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.2
+	title = ARM_event.2.t
+	desc = ARM_event.2.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.2.a
+		ai_chance = { factor = 100 }
+
+		ARM = {
+			add_to_faction = GRE
+		}
+
+		GRE = {
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Armenian Volunteer Division\" division_template = \"Armenian Rifle\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+					owner = ARM
+				}
+			}
+		}
+
+		2265 = {
+			create_unit = {
+				division = "name = \"Hellenic Volunteer Division\" division_template = \"Merarchia Pezikou\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+				owner = GRE
+			}
+		}
+
+		add_ideas = GRE_awoken_revanchism
+
+		GRE = {
+			declare_war_on = {
+				target = TUR
+				type = annex_everything
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.2.b
+		ai_chance = { factor = 0 }
+
+		add_stability = -0.50
+		add_war_support = -0.40
+	}
+}
+
+country_event = {
+	id = ARM_event.3
+	title = ARM_event.3.t
+	desc = ARM_event.3.d
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.3.a
+		ai_chance = { factor = 100 }
+
+		hidden_effect = {
+			KUR = {
+				remove_wargoal = {
+					target = TUR
+					type = annex_everything
+				}
+			}
+			GRE = {
+				remove_wargoal = {
+					target = TUR
+					type = annex_everything
+				}
+			}
+		}
+
+		every_state = {
+			limit = {
+				is_owned_by = TUR
+				OR = {
+					is_core_of = WAM
+					is_core_of = ARM
+				}
+			}
+			transfer_state_to = ARM
+			add_core_of = ARM
+		}
+
+		every_state = {
+			limit = {
+				is_owned_by = TUR
+				NOT = { is_core_of = WAM }
+				NOT = { is_core_of = ARM }
+				OR = {
+					is_core_of = THR
+					is_core_of = PON
+					state = 932
+					state = 945
+					state = 1032
+					state = 1932
+				}
+			}
+			transfer_state_to = GRE
+			add_core_of = GRE
+		}
+
+		every_state = {
+			limit = {
+				is_owned_by = TUR
+				NOT = { is_core_of = WAM }
+				NOT = { is_core_of = ARM }
+				NOT = { is_core_of = THR }
+				NOT = { is_core_of = PON }
+				is_core_of = KUR
+			}
+			transfer_state_to = KUR
+			add_core_of = KUR
+		}
+
+		hidden_effect = {
+			dismantle_faction = yes
+
+			932 = { set_state_name = "Constantinople" }
+			1032 = { set_state_name = "Smyrna" }
+			1932 = { set_state_name = "Prousa" }
+			958 = { set_state_name = "Trapizon" }
+		}
+
+		create_faction = "Yerevan Pact"
+		hidden_effect = {
+			add_to_faction = KUR
+			add_to_faction = GRE
+
+			TUR = {
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = yes
+				}
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.70
+				}
+			}
+		}
+
+		GRE = {
+			if = {
+				limit = { has_idea = GRE_awoken_revanchism }
+				swap_ideas = {
+					remove_idea = GRE_awoken_revanchism
+					add_idea = GRE_megali_idea_triumphant
+				}
+			}
+			else = {
+				add_ideas = GRE_megali_idea_triumphant
+			}
+		}
+	}
+}
+
+# =========================================================================
+# GREATER ARMENIA ULTIMATUMS (GEORGIA & PERSIA)
+# =========================================================================
+
+country_event = {
+	id = ARM_event.4
+	title = ARM_event.4.t
+	desc = ARM_event.4.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.4.a
+		ai_chance = { factor = 90 }
+
+		ARM = {
+			puppet = GEO
+			if = {
+				limit = { country_exists = ABK }
+				create_wargoal = {
+					target = ABK
+					type = annex_everything
+				}
+			}
+		}
+
+		hidden_effect = {
+			GEO = {
+				set_cosmetic_tag = GEO_ARM
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.4.b
+		ai_chance = { factor = 10 }
+
+		ARM = {
+			create_wargoal = {
+				target = GEO
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.5
+	title = ARM_event.5.t
+	desc = ARM_event.5.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.5.a
+		ai_chance = { factor = 75 }
+
+		ARM = {
+			puppet = PER
+		}
+
+		hidden_effect = {
+			PER = {
+				set_cosmetic_tag = PER_ARM
+			}
+		}
+
+		1024 = { transfer_state_to = ARM add_core_of = ARM }
+		1025 = { transfer_state_to = ARM add_core_of = ARM }
+		1040 = { transfer_state_to = ARM add_core_of = ARM }
+		1069 = { transfer_state_to = ARM add_core_of = ARM }
+		1107 = { transfer_state_to = ARM add_core_of = ARM }
+		2354 = { transfer_state_to = ARM add_core_of = ARM }
+		2355 = { transfer_state_to = ARM add_core_of = ARM }
+		2546 = { transfer_state_to = ARM add_core_of = ARM }
+		2547 = { transfer_state_to = ARM add_core_of = ARM }
+		2919 = { transfer_state_to = ARM add_core_of = ARM }
+	}
+
+	option = {
+		name = ARM_event.5.b
+		ai_chance = { factor = 25 }
+
+		ARM = {
+			country_event = ARM_event.6
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.6
+	title = ARM_event.6.t
+	desc = ARM_event.6.d
+	picture = GFX_report_event_hungary_refused
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.6.a
+		ai_chance = { factor = 100 }
+
+		create_wargoal = {
+			target = PER
+			type = puppet_wargoal_focus
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.22
+	title = ARM_event.22.t
+	desc = ARM_event.22.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.22.a
+		ai_chance = { factor = 75 }
+
+		1024 = { transfer_state_to = ARM add_core_of = ARM }
+		1025 = { transfer_state_to = ARM add_core_of = ARM }
+		1040 = { transfer_state_to = ARM add_core_of = ARM }
+		1107 = { transfer_state_to = ARM add_core_of = ARM }
+		2354 = { transfer_state_to = ARM add_core_of = ARM }
+		2355 = { transfer_state_to = ARM add_core_of = ARM }
+		2546 = { transfer_state_to = ARM add_core_of = ARM }
+		2547 = { transfer_state_to = ARM add_core_of = ARM }
+		2919 = { transfer_state_to = ARM add_core_of = ARM }
+	}
+
+	option = {
+		name = ARM_event.22.b
+		ai_chance = { factor = 25 }
+
+		ARM = {
+			create_wargoal = {
+				target = PER
+				type = take_core_state
+			}
+		}
+	}
+}
+
+# =========================================================================
+# NORTH CAUCASUS INTEGRATION EVENTS
+# =========================================================================
+
+# Dagestan
+country_event = {
+	id = ARM_event.7
+	title = ARM_event.7.t
+	desc = ARM_event.7.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.7.a
+		ai_chance = { factor = 75 }
+
+		ARM = {
+			annex_country = {
+				target = DAG
+				transfer_troops = yes
+			}
+			country_event = ARM_event.8
+		}
+		every_state = {
+			limit = { is_core_of = DAG }
+			add_core_of = ARM
+		}
+	}
+
+	option = {
+		name = ARM_event.7.b
+		ai_chance = { factor = 25 }
+
+		ARM = {
+			create_wargoal = {
+				target = DAG
+				type = annex_everything
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.8
+	title = ARM_event.8.t
+	desc = ARM_event.8.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.8.a
+		ai_chance = { factor = 100 }
+	}
+}
+
+# Chechnya
+country_event = {
+	id = ARM_event.9
+	title = ARM_event.9.t
+	desc = ARM_event.9.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.9.a
+		ai_chance = { factor = 85 }
+
+		ARM = {
+			annex_country = {
+				target = CIN
+				transfer_troops = yes
+			}
+			country_event = ARM_event.10
+		}
+		every_state = {
+			limit = { is_core_of = CIN }
+			add_core_of = ARM
+		}
+	}
+
+	option = {
+		name = ARM_event.9.b
+		ai_chance = { factor = 15 }
+
+		ARM = {
+			create_wargoal = {
+				target = CIN
+				type = annex_everything
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.10
+	title = ARM_event.10.t
+	desc = ARM_event.10.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.10.a
+		ai_chance = { factor = 100 }
+	}
+}
+
+# North Ossetia
+country_event = {
+	id = ARM_event.11
+	title = ARM_event.11.t
+	desc = ARM_event.11.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.11.a
+		ai_chance = { factor = 85 }
+
+		ARM = {
+			annex_country = {
+				target = NOA
+				transfer_troops = yes
+			}
+			country_event = ARM_event.12
+		}
+		every_state = {
+			limit = { is_core_of = NOA }
+			add_core_of = ARM
+		}
+	}
+
+	option = {
+		name = ARM_event.11.b
+		ai_chance = { factor = 15 }
+
+		ARM = {
+			create_wargoal = {
+				target = NOA
+				type = annex_everything
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.12
+	title = ARM_event.12.t
+	desc = ARM_event.12.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.12.a
+		ai_chance = { factor = 100 }
+	}
+}
+
+# Kabardino-Balkaria
+country_event = {
+	id = ARM_event.13
+	title = ARM_event.13.t
+	desc = ARM_event.13.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.13.a
+		ai_chance = { factor = 85 }
+
+		ARM = {
+			annex_country = {
+				target = KBK
+				transfer_troops = yes
+			}
+			country_event = ARM_event.14
+		}
+		every_state = {
+			limit = { is_core_of = KBK }
+			add_core_of = ARM
+		}
+	}
+
+	option = {
+		name = ARM_event.13.b
+		ai_chance = { factor = 15 }
+
+		ARM = {
+			create_wargoal = {
+				target = KBK
+				type = annex_everything
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.14
+	title = ARM_event.14.t
+	desc = ARM_event.14.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.14.a
+		ai_chance = { factor = 100 }
+	}
+}
+
+# =========================================================================
+# RECONCILIATION & ARMENO-AZERBAIJANI UNION EVENTS
+# =========================================================================
+
+country_event = {
+	id = ARM_event.15
+	title = ARM_event.15.t
+	desc = ARM_event.15.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.15.a
+		ai_chance = { factor = 85 }
+
+		AZR = {
+			every_unit_leader = {
+				set_nationality = ARM
+			}
+		}
+		ARM = {
+			annex_country = {
+				target = AZR
+				transfer_troops = yes
+			}
+			if = {
+				limit = { NOT = { has_idea = ARM_ethnic_clashes } }
+				add_ideas = ARM_ethnic_clashes
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.15.b
+		ai_chance = { factor = 15 }
+
+		ARM = {
+			country_event = ARM_event.16
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.16
+	title = ARM_event.16.t
+	desc = ARM_event.16.d
+	picture = GFX_report_event_hungary_refused
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.16.a
+		ai_chance = { factor = 90 }
+
+		create_wargoal = {
+			target = AZR
+			type = annex_everything
+		}
+		hidden_effect = {
+			2265 = {
+				add_core_of = ARM
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.16.b
+		ai_chance = { factor = 10 }
+
+		add_war_support = -0.30
+		add_stability = -0.50
+	}
+}
+
+country_event = {
+	id = ARM_event.17
+	title = ARM_event.17.t
+	desc = ARM_event.17.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.17.a
+		ai_chance = { factor = 85 }
+
+		1024 = { transfer_state_to = ARM add_core_of = ARM }
+		1025 = { transfer_state_to = ARM add_core_of = ARM }
+		1040 = { transfer_state_to = ARM add_core_of = ARM }
+		1107 = { transfer_state_to = ARM add_core_of = ARM }
+		2354 = { transfer_state_to = ARM add_core_of = ARM }
+		2355 = { transfer_state_to = ARM add_core_of = ARM }
+		2546 = { transfer_state_to = ARM add_core_of = ARM }
+		2547 = { transfer_state_to = ARM add_core_of = ARM }
+		2919 = { transfer_state_to = ARM add_core_of = ARM }
+	}
+
+	option = {
+		name = ARM_event.17.b
+		ai_chance = { factor = 15 }
+
+		ARM = {
+			country_event = ARM_event.18
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.18
+	title = ARM_event.18.t
+	desc = ARM_event.18.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.18.a
+		ai_chance = { factor = 100 }
+
+		create_wargoal = {
+			target = PER
+			type = annex_everything
+		}
+	}
+}
+
+# =========================================================================
+# PAN-CAUCASIAN ALLIANCE & INTEGRATION EVENTS
+# =========================================================================
+
+country_event = {
+	id = ARM_event.19
+	title = ARM_event.19.t
+	desc = ARM_event.19.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.19.a
+		ai_chance = { factor = 60 }
+
+		ARM = {
+			add_to_faction = KUB
+		}
+		KUB = {
+			add_ai_strategy = {
+				type = alliance
+				id = ARM
+				value = 200
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.19.b
+		ai_chance = { factor = 40 }
+
+		ARM = {
+			create_wargoal = {
+				target = KUB
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.20
+	title = ARM_event.20.t
+	desc = ARM_event.20.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.20.a
+		ai_chance = { factor = 80 }
+
+		ARM = {
+			add_to_faction = DON
+		}
+		DON = {
+			add_ai_strategy = {
+				type = alliance
+				id = ARM
+				value = 200
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.20.b
+		ai_chance = { factor = 20 }
+
+		ARM = {
+			create_wargoal = {
+				target = DON
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.21
+	title = ARM_event.21.t
+	desc = ARM_event.21.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.21.a
+		ai_chance = { factor = 80 }
+
+		ARM = {
+			add_to_faction = KAL
+		}
+		KAL = {
+			add_ai_strategy = {
+				type = alliance
+				id = ARM
+				value = 200
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.21.b
+		ai_chance = { factor = 20 }
+
+		ARM = {
+			create_wargoal = {
+				target = KAL
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.100
+	title = ARM_event.100.t
+	desc = ARM_event.100.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.100.a
+		ai_chance = { factor = 70 }
+
+		ARM = {
+			add_to_faction = CRI
+		}
+		CRI = {
+			add_ai_strategy = {
+				type = alliance
+				id = ARM
+				value = 200
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.100.b
+		ai_chance = { factor = 30 }
+
+		ARM = {
+			create_wargoal = {
+				target = CRI
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.23
+	title = ARM_event.23.t
+	desc = ARM_event.23.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.23.a
+		ai_chance = { factor = 75 }
+
+		ARM = {
+			set_autonomy = {
+				target = KUB
+				autonomy_state = autonomy_integrated_puppet
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.23.b
+		ai_chance = { factor = 25 }
+
+		KUB = {
+			leave_faction = yes
+		}
+		ARM = {
+			create_wargoal = {
+				target = KUB
+				type = annex_everything
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.24
+	title = ARM_event.24.t
+	desc = ARM_event.24.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.24.a
+		ai_chance = { factor = 75 }
+
+		ARM = {
+			set_autonomy = {
+				target = DON
+				autonomy_state = autonomy_integrated_puppet
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.24.b
+		ai_chance = { factor = 25 }
+
+		DON = {
+			leave_faction = yes
+		}
+		ARM = {
+			create_wargoal = {
+				target = DON
+				type = annex_everything
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.25
+	title = ARM_event.25.t
+	desc = ARM_event.25.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.25.a
+		ai_chance = { factor = 75 }
+
+		ARM = {
+			set_autonomy = {
+				target = CRI
+				autonomy_state = autonomy_integrated_puppet
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.25.b
+		ai_chance = { factor = 25 }
+
+		CRI = {
+			leave_faction = yes
+		}
+		ARM = {
+			create_wargoal = {
+				target = CRI
+				type = annex_everything
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ARM_event.26
+	title = ARM_event.26.t
+	desc = ARM_event.26.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = ARM_event.26.a
+		ai_chance = { factor = 75 }
+
+		ARM = {
+			set_autonomy = {
+				target = KAL
+				autonomy_state = autonomy_integrated_puppet
+			}
+		}
+	}
+
+	option = {
+		name = ARM_event.26.b
+		ai_chance = { factor = 25 }
+
+		KAL = {
+			leave_faction = yes
+		}
+		ARM = {
+			create_wargoal = {
+				target = KAL
+				type = annex_everything
+			}
+		}
+	}
+}

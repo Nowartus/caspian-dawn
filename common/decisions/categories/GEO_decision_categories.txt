@@ -1,0 +1,13 @@
+GEO_abkhazia_question_category = {
+	priority = 7
+	icon = generic_military
+
+	allowed = {
+		original_tag = GEO
+	}
+
+	visible = {
+		country_exists = ABK
+		NOT = { is_in_faction_with = ABK }
+	}
+}

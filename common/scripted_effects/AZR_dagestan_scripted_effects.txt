@@ -1,0 +1,259 @@
+AZR_create_dagestan_government_effect = {
+	DAG = {
+		# 1. Core & transfer base Dagestan PME states
+		1028 = { add_core_of = DAG }
+		2503 = { add_core_of = DAG }
+		2504 = { add_core_of = DAG }
+		2869 = { add_core_of = DAG }
+		763 = { add_core_of = DAG }
+		transfer_state = 1028
+		transfer_state = 2503
+		transfer_state = 2504
+		transfer_state = 2869
+		transfer_state = 763
+
+		# Derbent corridor (bonus cell OR already controlled by AZR)
+		if = {
+			limit = {
+				OR = {
+					AZR = { has_country_flag = AZR_dag_derbent_cell_ready }
+					AZR = { controls_state = 2296 }
+					AZR = { owns_state = 2296 }
+				}
+			}
+			2296 = { add_core_of = DAG }
+			2297 = { add_core_of = DAG }
+			transfer_state = 2296
+			transfer_state = 2297
+		}
+
+		# Avar Highlands (bonus cell OR already controlled by AZR)
+		if = {
+			limit = {
+				OR = {
+					AZR = { has_country_flag = AZR_dag_avar_cell_ready }
+					AZR = { controls_state = 784 }
+					AZR = { owns_state = 784 }
+				}
+			}
+			784 = { add_core_of = DAG }
+			2298 = { add_core_of = DAG }
+			2402 = { add_core_of = DAG }
+			transfer_state = 784
+			transfer_state = 2298
+			transfer_state = 2402
+		}
+
+		# If AZR already peacefully owns/controls any other DAG core states, transfer them too
+		every_state = {
+			limit = {
+				is_core_of = DAG
+				OR = {
+					is_owned_by = AZR
+					is_controlled_by = AZR
+				}
+			}
+			transfer_state_to = DAG
+		}
+
+		set_capital = { state = 1028 }
+
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = yes
+		}
+		set_popularities = {
+			democratic = 68
+			neutrality = 18
+			communism = 10
+			fascism = 4
+		}
+		promote_character = DAG_Heydar_Bammate
+		add_ideas = DAG_mountain_liberation_war
+
+		# 2. Ensure division templates exist
+		if = {
+			limit = { NOT = { has_template = "Dagistan Milli Piyada Diviziyasi" } }
+			division_template = {
+				name = "Dagistan Milli Piyada Diviziyasi"
+				is_locked = no
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					artillery_brigade = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					artillery = { x = 0 y = 1 }
+					recon = { x = 0 y = 2 }
+				}
+			}
+		}
+		if = {
+			limit = { NOT = { has_template = "Samur Dag Atici Briqadasi" } }
+			division_template = {
+				name = "Samur Dag Atici Briqadasi"
+				is_locked = no
+				regiments = {
+					mountaineers = { x = 0 y = 0 }
+					mountaineers = { x = 0 y = 1 }
+					mountaineers = { x = 0 y = 2 }
+					cavalry = { x = 1 y = 0 }
+					cavalry = { x = 1 y = 1 }
+					cavalry = { x = 1 y = 2 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+					artillery = { x = 0 y = 1 }
+				}
+			}
+		}
+
+		# 3. Base manpower & equipment stockpile
+		add_manpower = 40000
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 4000 producer = AZR }
+		add_equipment_to_stockpile = { type = support_equipment amount = 300 producer = AZR }
+		add_equipment_to_stockpile = { type = artillery_equipment amount = 150 producer = AZR }
+
+		# 4. Base liberation army (6 divisions across Makhachkala, Buynaksk/Khasavyurt, Nogay)
+		1028 = {
+			create_unit = {
+				division = "name = \"1-ci Maxacqala Milli Diviziyasi\" division_template = \"Dagistan Milli Piyada Diviziyasi\" start_experience_factor = 0.35 start_equipment_factor = 1.0"
+				owner = DAG
+				prioritize_location = 608
+			}
+			create_unit = {
+				division = "name = \"2-ci Maxacqala Milli Diviziyasi\" division_template = \"Dagistan Milli Piyada Diviziyasi\" start_experience_factor = 0.35 start_equipment_factor = 1.0"
+				owner = DAG
+				prioritize_location = 608
+			}
+			create_unit = {
+				division = "name = \"1-ci Dagistan Dag Briqadasi\" division_template = \"Samur Dag Atici Briqadasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+				owner = DAG
+				prioritize_location = 14725
+			}
+			create_unit = {
+				division = "name = \"2-ci Dagistan Dag Briqadasi\" division_template = \"Samur Dag Atici Briqadasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+				owner = DAG
+				prioritize_location = 14725
+			}
+		}
+		763 = {
+			create_unit = {
+				division = "name = \"Noqay Col Atici Diviziyasi\" division_template = \"Dagistan Milli Piyada Diviziyasi\" start_experience_factor = 0.30 start_equipment_factor = 1.0"
+				owner = DAG
+				prioritize_location = 9252
+			}
+			create_unit = {
+				division = "name = \"Simal Dagistan Suvari Briqadasi\" division_template = \"Samur Dag Atici Briqadasi\" start_experience_factor = 0.35 start_equipment_factor = 1.0"
+				owner = DAG
+				prioritize_location = 9252
+			}
+		}
+
+		# 5. Bonus divisions & arms scaled by AZR_dagestan_arms_level (1..3)
+		if = {
+			limit = { AZR = { check_variable = { AZR_dagestan_arms_level > 0 } } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = AZR }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 60 producer = AZR }
+			1028 = {
+				create_unit = {
+					division = "name = \"3-cu Dagistan Zerbe Diviziyasi\" division_template = \"Dagistan Milli Piyada Diviziyasi\" start_experience_factor = 0.45 start_equipment_factor = 1.0"
+					owner = DAG
+					prioritize_location = 608
+				}
+			}
+		}
+		if = {
+			limit = { AZR = { check_variable = { AZR_dagestan_arms_level > 1 } } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = AZR }
+			add_equipment_to_stockpile = { type = support_equipment amount = 150 producer = AZR }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 80 producer = AZR }
+			1028 = {
+				create_unit = {
+					division = "name = \"Qafqaz Azadliq Briqadasi\" division_template = \"Samur Dag Atici Briqadasi\" start_experience_factor = 0.50 start_equipment_factor = 1.0"
+					owner = DAG
+					prioritize_location = 14725
+				}
+			}
+		}
+		if = {
+			limit = { AZR = { check_variable = { AZR_dagestan_arms_level > 2 } } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2500 producer = AZR }
+			add_equipment_to_stockpile = { type = support_equipment amount = 200 producer = AZR }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 100 producer = AZR }
+			1028 = {
+				create_unit = {
+					division = "name = \"Heyder Bammat Qvardiyasi\" division_template = \"Dagistan Milli Piyada Diviziyasi\" start_experience_factor = 0.55 start_equipment_factor = 1.0"
+					owner = DAG
+					prioritize_location = 608
+				}
+			}
+		}
+
+		# 6. Derbent cell bonus divisions
+		if = {
+			limit = { AZR = { has_country_flag = AZR_dag_derbent_cell_ready } }
+			2296 = {
+				create_unit = {
+					division = "name = \"1-ci Derbend Qvardiya Diviziyasi\" division_template = \"Dagistan Milli Piyada Diviziyasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+					owner = DAG
+					prioritize_location = 18948
+				}
+				create_unit = {
+					division = "name = \"Samur-Derbend Atici Briqadasi\" division_template = \"Samur Dag Atici Briqadasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+					owner = DAG
+					prioritize_location = 18948
+				}
+			}
+		}
+
+		# 7. Avar Highlands cell bonus divisions
+		if = {
+			limit = { AZR = { has_country_flag = AZR_dag_avar_cell_ready } }
+			784 = {
+				create_unit = {
+					division = "name = \"Avar Dag Qartallari\" division_template = \"Samur Dag Atici Briqadasi\" start_experience_factor = 0.45 start_equipment_factor = 1.0"
+					owner = DAG
+					count = 2
+				}
+			}
+		}
+
+		# 8. War with SOV if SOV still exists & Dagestan broke free from Soviet rule
+		if = {
+			limit = {
+				country_exists = SOV
+				NOT = { has_war_with = SOV }
+				NOT = { AZR = { has_country_flag = AZR_dag_peaceful_release } }
+			}
+			declare_war_on = {
+				target = SOV
+				type = annex_everything
+			}
+		}
+	}
+
+	# Give AZR diplomatic & volunteer access to DAG, or bring straight into faction
+	AZR = {
+		set_rule = { can_send_volunteers = yes }
+		give_guarantee = DAG
+		DAG = { give_military_access = AZR }
+		if = {
+			limit = {
+				is_faction_leader = yes
+				OR = {
+					has_war_with = SOV
+					NOT = { DAG = { has_war_with = SOV } }
+				}
+			}
+			add_to_faction = DAG
+		}
+	}
+}

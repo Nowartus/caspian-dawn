@@ -1,0 +1,15 @@
+scripted_gui = {
+	AZR_guney_uprising_decision_ui = {
+		context_type = decision_category
+		window_name = "azr_guney_uprising_decision_ui_window"
+
+		properties = {
+			unrest_bar = {
+				frame = AZR_guney_unrest
+			}
+			alert_bar = {
+				frame = AZR_tehran_alert
+			}
+		}
+	}
+}

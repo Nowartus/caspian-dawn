@@ -1,0 +1,227 @@
+characters = {
+
+	# =========================================================================
+	# COUNTRY LEADERS
+	# =========================================================================
+
+	ARM_Hovhannes_Kajaznuni = {
+		name = ARM_Hovhannes_Kajaznuni
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARM/portrait_ARM_hovhannes_kajaznuni.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { ARM_architect_of_the_first_republic }
+			expire = "1965.1.1.1"
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = ARM_kajaznuni_adv
+			allowed = { original_tag = ARM }
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.05
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	ARM_Khoren_I = {
+		name = ARM_Khoren_I
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARM/portrait_ARM_khoren_i.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { ARM_catholicos_of_all_armenians }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	ARM_Alexander_Khatisian = {
+		name = ARM_Alexander_Khatisian
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARM/portrait_ARM_alexander_khatisian.dds"
+			}
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = ARM_khatisian_adv
+			allowed = { original_tag = ARM }
+			modifier = {
+				consumer_goods_factor = -0.05
+				trade_opinion_factor = 0.20
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	ARM_Aghasi_Khanjian = {
+		name = ARM_Aghasi_Khanjian
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARM/portrait_ARM_aghasi_khanjian.dds"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { ARM_party_industrializer }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	ARM_Grigor_Harutyunyan = {
+		name = ARM_Grigor_Harutyunyan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARM/portrait_ARM_grigor_harutyunyan.dds"
+			}
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = ARM_harutyunyan_adv
+			allowed = { original_tag = ARM }
+			modifier = {
+				production_speed_industrial_complex_factor = 0.10
+				industrial_capacity_factory = 0.05
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	ARM_Drastamat_Kanayan = {
+		name = ARM_Drastamat_Kanayan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARM/portrait_ARM_drastamat_kanayan.dds"
+			}
+			army = {
+				large = "gfx/leaders/ARM/portrait_ARM_drastamat_kanayan.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { ARM_fedayi_commander }
+			expire = "1965.1.1.1"
+		}
+		field_marshal = {
+			traits = { infantry_leader trait_mountaineer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = army_chief
+			idea_token = ARM_kanayan_adv
+			ledger = army
+			allowed = { original_tag = ARM }
+			modifier = {
+				war_support_factor = 0.10
+				army_attack_factor = 0.08
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	# =========================================================================
+	# FIELD MARSHALS & CORPS COMMANDERS
+	# =========================================================================
+
+	ARM_Ivan_Bagramyan = {
+		name = ARM_Ivan_Bagramyan
+		portraits = {
+			army = {
+				large = "gfx/leaders/ARM/portrait_ARM_ivan_bagramyan.dds"
+			}
+		}
+		field_marshal = {
+			traits = { brilliant_strategist offensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = high_command
+			idea_token = ARM_bagramyan_adv
+			ledger = army
+			allowed = { original_tag = ARM }
+			modifier = {
+				planning_speed = 0.15
+				max_planning = 0.10
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	ARM_Garegin_Nzhdeh = {
+		name = ARM_Garegin_Nzhdeh
+		portraits = {
+			army = {
+				large = "gfx/leaders/ARM/portrait_ARM_garegin_nzhdeh.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+			advisor = {
+			slot = high_command
+			idea_token = ARM_nzhdeh_adv
+			ledger = army
+			allowed = { original_tag = ARM }
+			modifier = {
+				army_core_defence_factor = 0.10
+				army_infantry_defence_factor = 0.08
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	ARM_Hamazasp_Babadzhanyan = {
+		name = ARM_Hamazasp_Babadzhanyan
+		portraits = {
+			army = {
+				large = "gfx/leaders/ARM/portrait_ARM_hamazasp_babadzhanyan.dds"
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader armor_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = high_command
+			idea_token = ARM_babadzhanyan_adv
+			ledger = army
+			allowed = { original_tag = ARM }
+			modifier = {
+				army_armor_attack_factor = 0.10
+				army_speed_factor = 0.05
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+}

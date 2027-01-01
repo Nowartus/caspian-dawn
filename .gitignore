@@ -1,0 +1,15 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Temporary & backup files
+*.tmp
+*.bak
+*.log
+
+# Paradox local cache
+*.cache

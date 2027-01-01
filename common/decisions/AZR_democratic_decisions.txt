@@ -1,0 +1,210 @@
+AZR_economic_investment_category = {
+
+	# 1.1 Launch Public Works and Railway Expansion
+	AZR_dec_public_works_railway = {
+		icon = generic_construction
+		allowed = { original_tag = AZR }
+		cost = 50
+		fire_only_once = yes
+		days_remove = 90
+
+		modifier = {
+			consumer_goods_factor = 0.05
+		}
+
+		remove_effect = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_timed_idea = {
+				idea = AZR_public_works_output_buff
+				days = 365
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+
+	# 1.2 Establish State Munitions and Artillery Foundries
+	AZR_dec_state_munitions_foundries = {
+		icon = generic_industry
+		allowed = { original_tag = AZR }
+		cost = 75
+		fire_only_once = yes
+		days_remove = 120
+
+		modifier = {
+			consumer_goods_factor = 0.06
+		}
+
+		remove_effect = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_timed_idea = {
+				idea = AZR_munitions_efficiency_buff
+				days = 365
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+
+	# 1.3 Modernize Baku Oil Derricks and Refining Complexes
+	AZR_dec_modernize_baku_oil = {
+		icon = oil
+		allowed = { original_tag = AZR }
+		cost = 60
+		fire_only_once = yes
+		days_remove = 100
+
+		modifier = {
+			consumer_goods_factor = 0.04
+		}
+
+		remove_effect = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = oil
+					amount = 16
+				}
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+
+	# 1.4 Fund Technical Schools and Industrial Engineering
+	AZR_dec_technical_schools_engineering = {
+		icon = generic_research
+		allowed = { original_tag = AZR }
+		cost = 45
+		fire_only_once = yes
+		days_remove = 80
+
+		modifier = {
+			consumer_goods_factor = 0.03
+		}
+
+		remove_effect = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_timed_idea = {
+				idea = AZR_technical_schools_research_buff
+				days = 365
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+
+	# 2.1 Invite American Oil and Industrial Magnates (USA)
+	AZR_dec_invite_usa_investors = {
+		icon = generic_deal_money
+		allowed = { original_tag = AZR }
+		cost = 60
+		fire_only_once = yes
+		days_remove = 60
+
+		available = {
+			country_exists = USA
+			NOT = { has_war_with = USA }
+		}
+
+		modifier = {
+			consumer_goods_factor = 0.03
+		}
+
+		complete_effect = {
+			USA = {
+				country_event = { id = azr_dem.1 days = 3 }
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+
+	# 2.2 Negotiate British Industrial and Technical Backing (ENG)
+	AZR_dec_invite_eng_investors = {
+		icon = generic_deal_money
+		allowed = { original_tag = AZR }
+		cost = 70
+		fire_only_once = yes
+		days_remove = 75
+
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+		}
+
+		modifier = {
+			consumer_goods_factor = 0.04
+		}
+
+		complete_effect = {
+			ENG = {
+				country_event = { id = azr_dem.4 days = 3 }
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+
+	# 2.3 Courting French Capital and Engineering (FRA)
+	AZR_dec_invite_fra_investors = {
+		icon = generic_deal_money
+		allowed = { original_tag = AZR }
+		cost = 60
+		fire_only_once = yes
+		days_remove = 60
+
+		available = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+		}
+
+		modifier = {
+			consumer_goods_factor = 0.03
+		}
+
+		complete_effect = {
+			FRA = {
+				country_event = { id = azr_dem.7 days = 3 }
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+}

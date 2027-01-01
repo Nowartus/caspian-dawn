@@ -1,0 +1,430 @@
+AZR_dagestan_liberation_category = {
+
+	# =========================================================================
+	# SOVIET NKVD COUNTER-INSURGENCY MISSION
+	# =========================================================================
+	AZR_nkvd_mountain_sweep_mission = {
+		icon = generic_oppression
+		days_mission_timeout = 55
+		is_good = no
+		fire_only_once = no
+
+		activation = {
+			original_tag = AZR
+			has_government = democratic
+			has_country_flag = AZR_dagestan_movement_unlocked
+			NOT = { country_exists = DAG }
+			NOT = { controls_state = 1028 }
+			country_exists = SOV
+			SOV = { owns_state = 1028 }
+			check_variable = { AZR_dagestan_unrest > 14 }
+		}
+
+		available = {
+			has_country_flag = AZR_dag_sweep_foiled
+		}
+
+		cancel_trigger = {
+			OR = {
+				country_exists = DAG
+				controls_state = 1028
+				NOT = { country_exists = SOV }
+				has_country_flag = AZR_dagestan_fully_secured
+			}
+		}
+
+		complete_effect = {
+			clr_country_flag = AZR_dag_sweep_foiled
+			add_political_power = 15
+		}
+
+		timeout_effect = {
+			if = {
+				limit = { check_variable = { AZR_nkvd_alert > 59 } }
+				subtract_from_variable = { AZR_dagestan_unrest = 15 }
+				clamp_variable = { var = AZR_dagestan_unrest min = 0 max = 100 }
+				country_event = { id = azr_dagestan.10 }
+			}
+			else = {
+				subtract_from_variable = { AZR_dagestan_unrest = 8 }
+				clamp_variable = { var = AZR_dagestan_unrest min = 0 max = 100 }
+				country_event = { id = azr_dagestan.10 }
+			}
+		}
+	}
+
+	# =========================================================================
+	# PHASE 1: UNDERGROUND PREPARATION & CELL INFILTRATION
+	# =========================================================================
+
+	AZR_dag_smuggle_mountain_arms = {
+		icon = generic_prepare_civil_war
+		cost = 45
+		days_re_enable = 45
+
+		visible = {
+			NOT = { country_exists = DAG }
+			NOT = { controls_state = 1028 }
+			check_variable = { AZR_dagestan_arms_level < 3 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_DAG_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_dag_op_cooldown }
+			}
+			command_power > 14.9
+			has_equipment = { infantry_equipment > 999 }
+			has_equipment = { support_equipment > 74 }
+			has_equipment = { artillery_equipment > 34 }
+		}
+
+		ai_will_do = { factor = 35 }
+
+		complete_effect = {
+			add_command_power = -15
+			set_country_flag = { flag = AZR_dag_op_cooldown value = 1 days = 25 }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = -1000 }
+			add_equipment_to_stockpile = { type = support_equipment amount = -75 }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = -35 }
+			add_to_variable = { AZR_dagestan_arms_level = 1 }
+			add_to_variable = { AZR_dagestan_unrest = 10 }
+			add_to_variable = { AZR_nkvd_alert = 15 }
+			clamp_variable = { var = AZR_dagestan_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_nkvd_alert min = 0 max = 100 }
+			custom_effect_tooltip = AZR_DAG_ARMORY_UP_TT
+		}
+	}
+
+	AZR_dag_samur_radio_broadcasts = {
+		icon = generic_propaganda
+		cost = 35
+		days_re_enable = 40
+
+		visible = {
+			NOT = { country_exists = DAG }
+			NOT = { controls_state = 1028 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_DAG_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_dag_op_cooldown }
+			}
+		}
+
+		ai_will_do = { factor = 20 }
+
+		complete_effect = {
+			set_country_flag = { flag = AZR_dag_op_cooldown value = 1 days = 20 }
+			add_to_variable = { AZR_dagestan_unrest = 12 }
+			add_to_variable = { AZR_nkvd_alert = 10 }
+			clamp_variable = { var = AZR_dagestan_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_nkvd_alert min = 0 max = 100 }
+		}
+	}
+
+	AZR_dag_organize_bammate_committees = {
+		icon = generic_political_discourse
+		cost = 50
+		days_re_enable = 45
+
+		visible = {
+			NOT = { country_exists = DAG }
+			NOT = { controls_state = 1028 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_DAG_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_dag_op_cooldown }
+			}
+		}
+
+		ai_will_do = { factor = 25 }
+
+		complete_effect = {
+			set_country_flag = { flag = AZR_dag_op_cooldown value = 1 days = 25 }
+			add_to_variable = { AZR_dagestan_unrest = 15 }
+			add_to_variable = { AZR_nkvd_alert = 15 }
+			clamp_variable = { var = AZR_dagestan_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_nkvd_alert min = 0 max = 100 }
+		}
+	}
+
+	AZR_dag_infiltrate_derbent_cell = {
+		icon = generic_decision
+		cost = 50
+		fire_only_once = yes
+
+		visible = {
+			NOT = { country_exists = DAG }
+			NOT = { has_country_flag = AZR_dag_derbent_cell_ready }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_DAG_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_dag_op_cooldown }
+			}
+		}
+
+		ai_will_do = { factor = 30 }
+
+		complete_effect = {
+			set_country_flag = AZR_dag_derbent_cell_ready
+			set_country_flag = { flag = AZR_dag_op_cooldown value = 1 days = 20 }
+			add_to_variable = { AZR_dagestan_unrest = 8 }
+			add_to_variable = { AZR_nkvd_alert = 10 }
+			clamp_variable = { var = AZR_dagestan_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_nkvd_alert min = 0 max = 100 }
+			custom_effect_tooltip = AZR_DAG_DERBENT_CELL_TT
+		}
+	}
+
+	AZR_dag_infiltrate_avar_highlands = {
+		icon = generic_decision
+		cost = 50
+		fire_only_once = yes
+
+		visible = {
+			NOT = { country_exists = DAG }
+			NOT = { has_country_flag = AZR_dag_avar_cell_ready }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_DAG_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_dag_op_cooldown }
+			}
+		}
+
+		ai_will_do = { factor = 30 }
+
+		complete_effect = {
+			set_country_flag = AZR_dag_avar_cell_ready
+			set_country_flag = { flag = AZR_dag_op_cooldown value = 1 days = 20 }
+			add_to_variable = { AZR_dagestan_unrest = 8 }
+			add_to_variable = { AZR_nkvd_alert = 10 }
+			clamp_variable = { var = AZR_dagestan_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_nkvd_alert min = 0 max = 100 }
+			custom_effect_tooltip = AZR_DAG_AVAR_CELL_TT
+		}
+	}
+
+	AZR_dag_bribe_nkvd_border_guards = {
+		icon = generic_intelligence_exchange
+		cost = 35
+		days_re_enable = 50
+
+		visible = {
+			NOT = { country_exists = DAG }
+			NOT = { controls_state = 1028 }
+		}
+
+		available = {
+			check_variable = { AZR_nkvd_alert > 10 }
+		}
+
+		ai_will_do = { factor = 25 }
+
+		complete_effect = {
+			subtract_from_variable = { AZR_nkvd_alert = 25 }
+			clamp_variable = { var = AZR_nkvd_alert min = 0 max = 100 }
+			set_country_flag = AZR_dag_sweep_foiled
+		}
+	}
+
+	# =========================================================================
+	# PHASE 2: PROCLAMATION OF THE DEMOCRATIC REPUBLIC OF DAGESTAN
+	# =========================================================================
+
+	AZR_dag_proclaim_dagestan_government = {
+		icon = generic_form_nation
+		cost = 25
+		fire_only_once = yes
+
+		visible = {
+			NOT = { country_exists = DAG }
+		}
+
+		available = {
+			OR = {
+				controls_state = 1028
+				controls_state = 2296
+				AND = {
+					check_variable = { AZR_dagestan_unrest > 79 }
+					check_variable = { AZR_dagestan_arms_level > 0 }
+				}
+			}
+		}
+
+		ai_will_do = { factor = 100 }
+
+		complete_effect = {
+			if = {
+				limit = {
+					OR = {
+						controls_state = 1028
+						controls_state = 2296
+					}
+					NOT = { SOV = { owns_state = 1028 } }
+				}
+				set_country_flag = AZR_dag_peaceful_release
+			}
+			set_country_flag = AZR_dagestan_proclaimed
+			AZR_create_dagestan_government_effect = yes
+			country_event = { id = azr_dagestan.1 days = 1 }
+		}
+	}
+
+	# =========================================================================
+	# PHASE 3: WARTIME SUPPORT & TRANSCAUCASIAN MOUNTAIN PACT
+	# =========================================================================
+
+	AZR_dag_send_rifle_convoy = {
+		icon = generic_prepare_civil_war
+		cost = 25
+		days_re_enable = 30
+
+		visible = {
+			country_exists = DAG
+			DAG = { has_war_with = SOV }
+		}
+
+		available = {
+			has_equipment = { infantry_equipment > 1499 }
+			has_equipment = { support_equipment > 99 }
+		}
+
+		ai_will_do = { factor = 30 }
+
+		complete_effect = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = -1500 }
+			add_equipment_to_stockpile = { type = support_equipment amount = -100 }
+			DAG = {
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = AZR }
+				add_equipment_to_stockpile = { type = support_equipment amount = 100 producer = AZR }
+			}
+		}
+	}
+
+	AZR_dag_send_artillery_convoy = {
+		icon = generic_artillery
+		cost = 30
+		days_re_enable = 35
+
+		visible = {
+			country_exists = DAG
+			DAG = { has_war_with = SOV }
+		}
+
+		available = {
+			has_equipment = { artillery_equipment > 74 }
+			has_equipment = { anti_tank_equipment > 49 }
+		}
+
+		ai_will_do = { factor = 25 }
+
+		complete_effect = {
+			add_equipment_to_stockpile = { type = artillery_equipment amount = -75 }
+			add_equipment_to_stockpile = { type = anti_tank_equipment amount = -50 }
+			DAG = {
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 75 producer = AZR }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 50 producer = AZR }
+			}
+		}
+	}
+
+	AZR_dag_send_caucasian_volunteers = {
+		icon = generic_military_deal
+		cost = 40
+		days_re_enable = 45
+
+		visible = {
+			country_exists = DAG
+			DAG = { has_war_with = SOV }
+		}
+
+		available = {
+			command_power > 19.9
+			has_manpower > 15000
+		}
+
+		ai_will_do = { factor = 30 }
+
+		complete_effect = {
+			add_command_power = -20
+			add_manpower = -15000
+			DAG = {
+				add_manpower = 15000
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Qafqaz Konulluleri Dag Briqadasi\" division_template = \"Samur Dag Atici Briqadasi\" start_experience_factor = 0.45 start_equipment_factor = 1.0"
+						owner = DAG
+						count = 2
+					}
+				}
+			}
+		}
+	}
+
+	AZR_dag_join_dagestan_war = {
+		icon = generic_ignite_civil_war
+		cost = 50
+		fire_only_once = yes
+
+		visible = {
+			country_exists = DAG
+			DAG = { has_war_with = SOV }
+			NOT = { has_war_with = SOV }
+		}
+
+		ai_will_do = { factor = 10 }
+
+		complete_effect = {
+			if = {
+				limit = { is_faction_leader = yes }
+				add_to_faction = DAG
+			}
+			add_to_war = {
+				targeted_alliance = DAG
+				enemy = SOV
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+
+	AZR_dag_cement_transcaucasian_mountain_pact = {
+		icon = generic_political_discourse
+		cost = 25
+		fire_only_once = yes
+
+		visible = {
+			country_exists = DAG
+			DAG = { NOT = { has_war_with = SOV } }
+		}
+
+		ai_will_do = { factor = 100 }
+
+		complete_effect = {
+			if = {
+				limit = {
+					is_faction_leader = yes
+					DAG = { is_in_faction = no }
+				}
+				add_to_faction = DAG
+			}
+			DAG = {
+				if = {
+					limit = { has_idea = DAG_mountain_liberation_war }
+					remove_ideas = DAG_mountain_liberation_war
+				}
+				add_ideas = DAG_caucasian_brotherhood_idea
+			}
+			add_political_power = 75
+			add_stability = 0.05
+			set_country_flag = AZR_dagestan_fully_secured
+		}
+	}
+}

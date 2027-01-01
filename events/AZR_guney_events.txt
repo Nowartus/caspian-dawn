@@ -1,0 +1,335 @@
+add_namespace = azr_guney
+
+# 1. 21 Azer Uprising Erupts in Tabriz under Seyid Jafar Pishavari!
+country_event = {
+	id = azr_guney.1
+	title = azr_guney.1.t
+	desc = azr_guney.1.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.1.a
+		AZR_spawn_tbz_uprising_army_effect = yes
+	}
+}
+
+# 2. Border Clash: Nakhchivan (1023) vs Jolfa/Tabriz (1040) or Maku/Urmia (1024)
+country_event = {
+	id = azr_guney.2
+	title = azr_guney.2.t
+	desc = azr_guney.2.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.2.a
+		if = {
+			limit = {
+				controls_state = 1023
+				PER = { controls_state = 1040 }
+				NOT = { has_border_war = yes }
+			}
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 1040
+					num_provinces = 2
+				}
+				defender = {
+					state = 1023
+					num_provinces = 2
+					on_win = azr_guney.5
+					on_lose = azr_guney.6
+					on_cancel = azr_guney.7
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				controls_state = 1023
+				PER = { controls_state = 1024 }
+				NOT = { has_border_war = yes }
+			}
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 1024
+					num_provinces = 2
+				}
+				defender = {
+					state = 1023
+					num_provinces = 2
+					on_win = azr_guney.5
+					on_lose = azr_guney.6
+					on_cancel = azr_guney.7
+				}
+			}
+		}
+	}
+}
+
+# 3. Border Clash: Khoda Afarin / Jabrayil (1020) vs East Azerbaijan (1040)
+country_event = {
+	id = azr_guney.3
+	title = azr_guney.3.t
+	desc = azr_guney.3.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.3.a
+		if = {
+			limit = {
+				controls_state = 1020
+				PER = { controls_state = 1040 }
+				NOT = { has_border_war = yes }
+			}
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 1040
+					num_provinces = 2
+				}
+				defender = {
+					state = 1020
+					num_provinces = 2
+					on_win = azr_guney.5
+					on_lose = azr_guney.6
+					on_cancel = azr_guney.7
+				}
+			}
+		}
+	}
+}
+
+# 4. Border Clash: Astara / Lankaran (2291) vs Ardabil (1025) / Talesh (2354)
+country_event = {
+	id = azr_guney.4
+	title = azr_guney.4.t
+	desc = azr_guney.4.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.4.a
+		if = {
+			limit = {
+				controls_state = 2291
+				PER = { controls_state = 1025 }
+				NOT = { has_border_war = yes }
+			}
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 1025
+					num_provinces = 2
+				}
+				defender = {
+					state = 2291
+					num_provinces = 2
+					on_win = azr_guney.5
+					on_lose = azr_guney.6
+					on_cancel = azr_guney.7
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				controls_state = 2291
+				PER = { controls_state = 2354 }
+				NOT = { has_border_war = yes }
+			}
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 2354
+					num_provinces = 2
+				}
+				defender = {
+					state = 2291
+					num_provinces = 2
+					on_win = azr_guney.5
+					on_lose = azr_guney.6
+					on_cancel = azr_guney.7
+				}
+			}
+		}
+	}
+}
+
+# 5. Border Clash WON by Azerbaijan!
+country_event = {
+	id = azr_guney.5
+	title = azr_guney.5.t
+	desc = azr_guney.5.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.5.a
+		army_experience = 20
+		add_to_variable = { AZR_guney_unrest = 8 }
+		subtract_from_variable = { AZR_tehran_alert = 10 }
+		clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+		clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+		if = {
+			limit = { country_exists = PER }
+			PER = { add_stability = -0.02 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = AZR_guney_uprising_fired }
+				check_variable = { AZR_guney_unrest > 79 }
+				check_variable = { AZR_guney_arms_level > 0 }
+			}
+			set_country_flag = AZR_guney_uprising_fired
+			country_event = { id = azr_guney.1 days = 1 }
+		}
+	}
+}
+
+# 6. Border Clash LOST by Azerbaijan!
+country_event = {
+	id = azr_guney.6
+	title = azr_guney.6.t
+	desc = azr_guney.6.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.6.a
+		add_stability = -0.02
+		subtract_from_variable = { AZR_guney_unrest = 10 }
+		add_to_variable = { AZR_tehran_alert = 10 }
+		clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+		clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+	}
+}
+
+# 7. Border Clash Cancelled
+country_event = {
+	id = azr_guney.7
+	title = azr_guney.7.t
+	desc = azr_guney.7.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.7.a
+	}
+}
+
+# 8. Treaty of Zanjan — Tehran Forced to Recognize South Azerbaijan!
+country_event = {
+	id = azr_guney.8
+	title = azr_guney.8.t
+	desc = azr_guney.8.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.8.a
+		if = {
+			limit = {
+				country_exists = TBZ
+				country_exists = PER
+			}
+			every_state = {
+				limit = {
+					OR = {
+						state = 1040
+						state = 1025
+						state = 1107
+						state = 2919
+						AND = {
+							OR = { state = 1024 state = 2546 state = 2547 state = 2354 state = 2355 }
+							is_controlled_by = TBZ
+						}
+					}
+				}
+				add_core_of = TBZ
+				TBZ = { transfer_state = PREV }
+			}
+			TBZ = {
+				white_peace = PER
+				remove_ideas = TBZ_democratic_liberation_war
+			}
+			puppet = TBZ
+			TBZ = {
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = yes
+				}
+				promote_character = TBZ_Seyid_Jafar_Pishavari
+			}
+		}
+		add_political_power = 100
+		add_war_support = 0.05
+	}
+}
+
+# 9. All-Azerbaijan Unification Congress (Baku & Tabriz Unite!)
+country_event = {
+	id = azr_guney.9
+	title = azr_guney.9.t
+	desc = azr_guney.9.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.9.a
+		every_state = {
+			limit = {
+				OR = {
+					is_core_of = TBZ
+					state = 1040
+					state = 1025
+					state = 1107
+					state = 2919
+					state = 1024
+					state = 2546
+					state = 2547
+					state = 2354
+					state = 2355
+				}
+			}
+			add_core_of = AZR
+		}
+		TBZ = {
+			every_unit_leader = {
+				set_nationality = AZR
+			}
+		}
+		annex_country = {
+			target = TBZ
+			transfer_troops = yes
+		}
+		add_political_power = 150
+		add_stability = 0.10
+		add_manpower = 35000
+	}
+}
+
+# 10. Iranian Gendarmerie Martial-Law Raid in Tabriz!
+country_event = {
+	id = azr_guney.10
+	title = azr_guney.10.t
+	desc = azr_guney.10.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_guney.10.a
+	}
+}

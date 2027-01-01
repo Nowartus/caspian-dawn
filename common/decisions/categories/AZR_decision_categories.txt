@@ -1,0 +1,25 @@
+AZR_war_preparation_category = {
+	icon = generic_military
+	picture = GFX_decision_category_generic_military_operation
+
+	allowed = {
+		original_tag = AZR
+	}
+
+	visible = {
+		has_country_flag = AZR_war_preparation_unlocked
+	}
+}
+
+AZR_economic_investment_category = {
+	icon = generic_economy
+	picture = GFX_decision_cat_generic_industry
+
+	allowed = {
+		original_tag = AZR
+	}
+
+	visible = {
+		has_completed_focus = AZR_azerbaijan_rising
+	}
+}

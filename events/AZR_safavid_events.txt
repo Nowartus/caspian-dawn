@@ -1,0 +1,181 @@
+add_namespace = azr_safavid
+
+# =========================================================================
+# 1. THE QIZILBASHLAR MOBILIZATION
+# =========================================================================
+country_event = {
+	id = azr_safavid.1
+	title = azr_safavid.1.t
+	desc = azr_safavid.1.d
+	picture = GFX_report_event_azr_safavid_mobilization
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_safavid.1.a
+		ai_chance = { factor = 100 }
+		add_war_support = 0.05
+		add_political_power = 25
+	}
+}
+
+# =========================================================================
+# 2. THE CROWN'S IDEOLOGICAL CHOICE (LEGALISM VS MYSTICISM)
+# =========================================================================
+country_event = {
+	id = azr_safavid.2
+	title = azr_safavid.2.t
+	desc = azr_safavid.2.d
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_safavid.2.a
+		ai_chance = { factor = 50 }
+		set_country_flag = AZR_chose_legalism_flag
+		add_power_balance_value = {
+			id = AZR_safavid_ideological_balance
+			value = -0.05
+		}
+	}
+
+	option = {
+		name = azr_safavid.2.b
+		ai_chance = { factor = 50 }
+		set_country_flag = AZR_chose_mysticism_flag
+		add_power_balance_value = {
+			id = AZR_safavid_ideological_balance
+			value = 0.05
+		}
+	}
+}
+
+# =========================================================================
+# 3. JIHAAAADDD NEWS EVENT
+# =========================================================================
+news_event = {
+	id = azr_safavid.3
+	title = azr_safavid.3.t
+	desc = azr_safavid.3.d
+	picture = GFX_news_event_azr_safavid_jihad_news
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = azr_safavid.3.a
+		ai_chance = { factor = 100 }
+	}
+}
+
+# =========================================================================
+# 4. HORMUZ 1622 & ENGLISH PACT (TO ENG)
+# =========================================================================
+country_event = {
+	id = azr_safavid.4
+	title = azr_safavid.4.t
+	desc = azr_safavid.4.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_safavid.4.a
+		ai_chance = { factor = 75 }
+		add_opinion_modifier = {
+			target = AZR
+			modifier = medium_increase
+		}
+		AZR = {
+			country_event = { id = azr_safavid.5 days = 1 }
+		}
+	}
+
+	option = {
+		name = azr_safavid.4.b
+		ai_chance = { factor = 25 }
+		add_opinion_modifier = {
+			target = AZR
+			modifier = small_decrease
+		}
+		AZR = {
+			country_event = { id = azr_safavid.6 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = azr_safavid.5
+	title = azr_safavid.5.t
+	desc = azr_safavid.5.d
+	picture = GFX_report_event_generic_factory
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_safavid.5.a
+		ai_chance = { factor = 100 }
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_1
+			amount = 3000
+			producer = ENG
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment_1
+			amount = 250
+			producer = ENG
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment_1
+			amount = 250
+			producer = ENG
+		}
+	}
+}
+
+country_event = {
+	id = azr_safavid.6
+	title = azr_safavid.6.t
+	desc = azr_safavid.6.d
+	picture = GFX_report_event_hungary_refused
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_safavid.6.a
+		ai_chance = { factor = 100 }
+		add_war_support = -0.05
+	}
+}
+
+# =========================================================================
+# 5. PERSIAN STATE MANAGEMENT — REBEL RAID RESULTS
+# =========================================================================
+country_event = {
+	id = azr_safavid.7
+	title = azr_safavid.7.t
+	desc = azr_safavid.7.d
+	picture = GFX_report_event_generic_riot
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_safavid.7.a
+		ai_chance = { factor = 100 }
+	}
+}
+
+country_event = {
+	id = azr_safavid.8
+	title = azr_safavid.8.t
+	desc = azr_safavid.8.d
+	picture = GFX_report_event_generic_riot
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_safavid.8.a
+		ai_chance = { factor = 100 }
+	}
+}

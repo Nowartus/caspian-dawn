@@ -1,0 +1,116 @@
+category = {
+	name = "Voices"
+	soundeffects = {
+		ARM_infantry_idle
+		ARM_infantry_positive_combat
+		ARM_infantry_retreat
+		KRB_infantry_idle
+		KRB_infantry_positive_combat
+		KRB_infantry_retreat
+	}
+}
+
+# =========================================================================
+# SOUND EFFECTS - ARMENIA (ARM & KRB)
+# =========================================================================
+
+soundeffect = {
+	name = "ARM_infantry_idle"
+	sounds = {
+		sound = ARM_idle_001
+		sound = ARM_idle_002
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "ARM_infantry_positive_combat"
+	sounds = {
+		sound = ARM_positive_001
+		sound = ARM_positive_002
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "ARM_infantry_retreat"
+	sounds = {
+		sound = ARM_retreat_001
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "KRB_infantry_idle"
+	sounds = {
+		sound = ARM_idle_001
+		sound = ARM_idle_002
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "KRB_infantry_positive_combat"
+	sounds = {
+		sound = ARM_positive_001
+		sound = ARM_positive_002
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "KRB_infantry_retreat"
+	sounds = {
+		sound = ARM_retreat_001
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+# =========================================================================
+# AUDIO ASSETS - ARMENIA (ARM)
+# =========================================================================
+
+sound = {
+	name = "ARM_idle_001"
+	file = "ARM/arm_idle_001.wav"
+}
+sound = {
+	name = "ARM_idle_002"
+	file = "ARM/arm_idle_002.wav"
+}
+sound = {
+	name = "ARM_positive_001"
+	file = "ARM/arm_positive_001.wav"
+}
+sound = {
+	name = "ARM_positive_002"
+	file = "ARM/arm_positive_002.wav"
+}
+sound = {
+	name = "ARM_retreat_001"
+	file = "ARM/arm_retreat_001.wav"
+}

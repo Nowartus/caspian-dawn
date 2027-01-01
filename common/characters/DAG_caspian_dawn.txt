@@ -1,0 +1,15 @@
+characters = {
+	DAG_Heydar_Bammate = {
+		name = DAG_Heydar_Bammate
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/DAG/portrait_DAG_heydar_bammate.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { DAG_statesman_of_the_mountains }
+			expire = "1965.1.1.1"
+		}
+	}
+}

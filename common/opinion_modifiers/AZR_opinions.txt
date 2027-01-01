@@ -1,0 +1,15 @@
+opinion_modifiers = {
+	AZR_berlin_partnership = {
+		value = 50
+	}
+
+	AZR_axis_goodwill = {
+		value = 25
+	}
+
+	AZR_soviet_break = {
+		value = -50
+		decay = 0.5
+		trade = no
+	}
+}

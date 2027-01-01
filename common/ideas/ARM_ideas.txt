@@ -1,0 +1,141 @@
+ideas = {
+	country = {
+
+		# =====================================================================
+		# ARMENIA STARTING & NATIONAL FOCUS SPIRITS
+		# =====================================================================
+
+		ARM_soviet_support = {
+			picture = arm_soviet_support
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription = 0.10
+				production_factory_max_efficiency_factor = 0.10
+			}
+			targeted_modifier = {
+				tag = AZR
+				defense_bonus_against = 0.10
+			}
+		}
+
+		ARM_armenian_revanchism = {
+			picture = FRA_scw_intervention_republicans_focus
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				recruitable_population_factor = 0.07
+				army_attack_factor = 0.10
+				army_defence_factor = 0.20
+				justify_war_goal_time = -0.10
+			}
+		}
+
+		ARM_call_to_arms = {
+			picture = generic_manpower_bonus
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				recruitable_population_factor = 0.10
+				weekly_manpower = 250
+				army_core_defence_factor = 0.05
+			}
+		}
+
+		ARM_anti_turkish_propaganda = {
+			picture = generic_oppression
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = TUR
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.15
+			}
+			modifier = {
+				war_support_factor = 0.10
+			}
+		}
+
+		ARM_unite_the_caucasus = {
+			picture = chi_war_of_resistance3
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				recruitable_population_factor = 0.10
+				army_attack_factor = 0.15
+				army_defence_factor = 0.10
+				army_speed_factor = 0.05
+			}
+		}
+
+		ARM_ethnic_clashes = {
+			picture = generic_disjointed_gov
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.30
+				war_support_factor = -0.40
+				recruitable_population_factor = -0.15
+			}
+		}
+
+		ARM_ethnic_clashes_2 = {
+			picture = generic_disjointed_gov
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.20
+				war_support_factor = -0.30
+				recruitable_population_factor = -0.10
+			}
+		}
+
+		ARM_ethnic_clashes_3 = {
+			picture = generic_disjointed_gov
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.20
+			}
+		}
+
+		ARM_ethnic_clashes_4 = {
+			picture = generic_disjointed_gov
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = -0.10
+			}
+		}
+
+		# =====================================================================
+		# GREECE ALLIANCE EVENT SPIRITS (ARM_event.2 / ARM_event.3)
+		# =====================================================================
+
+		GRE_awoken_revanchism = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = TUR
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.10
+			}
+			modifier = {
+				war_support_factor = 0.15
+				conscription_factor = 0.05
+			}
+		}
+	}
+}

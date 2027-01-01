@@ -1,0 +1,138 @@
+ideas = {
+	country = {
+		AZR_foreign_intel_idea = {
+			picture = generic_spy_intel
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 1
+				subversive_activites_upkeep = -0.10
+				send_volunteer_size = 1
+			}
+		}
+
+		AZR_foreign_intel_no_lar = {
+			picture = generic_spy_intel
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				subversive_activites_upkeep = -0.10
+				send_volunteer_size = 1
+			}
+		}
+
+		AZR_greater_azerbaijan_spirit = {
+			picture = generic_morale_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+
+		ARM_transcaucasian_unrest = {
+			picture = azr_intel_arm_unrest
+			allowed = { original_tag = ARM }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.15
+				stability_weekly = -0.005
+				war_support_factor = -0.10
+			}
+		}
+
+		SWC_struggle_for_independence = {
+			picture = azr_intel_swc_struggle
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ARM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
+
+		PER_northern_democratic_unrest = {
+			picture = azr_intel_per_unrest
+			allowed = { original_tag = PER }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.15
+				stability_weekly = -0.005
+				political_power_factor = -0.10
+			}
+		}
+
+		TBZ_democratic_liberation_war = {
+			picture = azr_intel_tbz_war
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.15
+				surrender_limit = 0.15
+			}
+			targeted_modifier = {
+				tag = PER
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
+
+		TBZ_baku_air_umbrella = {
+			picture = generic_air_bonus
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.10
+				enemy_army_bonus_air_superiority_factor = -0.25
+				supply_consumption_factor = -0.10
+			}
+		}
+
+		TBZ_milli_meclis_spirit = {
+			picture = generic_democratic_drift_bonus
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.10
+				stability_factor = 0.10
+				democratic_drift = 0.05
+			}
+		}
+
+		TBZ_fedaian_high_command_spirit = {
+			picture = azr_intel_swc_struggle
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.10
+				army_morale_factor = 0.10
+				conscription = 0.025
+			}
+		}
+
+		TBZ_tabriz_industrial_revival = {
+			picture = generic_production_bonus
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				industrial_capacity_factory = 0.10
+				consumer_goods_factor = -0.05
+			}
+		}
+	}
+}

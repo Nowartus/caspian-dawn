@@ -1,0 +1,130 @@
+capital = 2292
+
+oob = "AZR_1936"
+
+set_research_slots = 2
+
+add_ideas = {
+	AZR_Political_Crisis
+	AZR_bureaucratic_corruption
+	AZR_economic_dependency
+	AZR_outdated_infrastructure
+	AZR_shortage_labor
+	AZR_soviet_hegemony
+	AZR_terrorist_insurgency
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+}
+
+if = {
+	limit = {
+		has_dlc = "By Blood Alone"
+	}
+	set_technology = {
+		iw_small_airframe = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+		}
+	}
+}
+
+# Country Leaders
+recruit_character = AZR_Nasib_YusifBayli
+promote_character = AZR_Nasib_YusifBayli
+recruit_character = fatali_khoski_AZR
+recruit_character = AZR_Mehmed_Emin_Resulzade
+recruit_character = AZR_Mirjafar_Bagirov
+recruit_character = AZR_Ayna_Sultanova
+recruit_character = AZR_abdurrahman_fatalibayli
+recruit_character = coun_leader_AZR
+recruit_character = AZR_Qara_Bey_Qarabeyov
+recruit_character = AZR_Yusif_Mammadaliyev
+recruit_character = AZR_Alimardan_Topchubashov
+recruit_character = AZR_Mirza_Bala_Mammadzade
+recruit_character = AZR_Mustafa_Topchubashov
+recruit_character = AZR_Uzeyir_Hajibeyov
+
+# Military Commanders
+recruit_character = hazi_aslanov_AZR
+recruit_character = samad_mehmandarov_AZR
+recruit_character = eliaga_sixlinski_AZR
+recruit_character = nuru_pasha_AZR
+recruit_character = huseyn_naxchivanski_AZR
+recruit_character = xosrov_sultanov_AZR
+recruit_character = ibrahim_usubov_AZR
+recruit_character = esed_talishkhanov_AZR
+recruit_character = eliyar_hashimbeyov_AZR
+recruit_character = teymur_novruzov_AZR
+recruit_character = heyder_emioglu_AZR
+recruit_character = hebib_selimov_AZR
+recruit_character = firudin_vezirov_AZR
+recruit_character = ebdulhemid_qaytabasi_AZR
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	communism = 45
+	democratic = 35
+	neutrality = 19
+	fascism = 1
+}
+
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	create_operative_leader = {
+		name = "Mixaylo"
+		GFX = GFX_operative_mixaylo_AZR
+		traits = { operative_commando operative_demolition_expert }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { AZR }
+	}
+	create_operative_leader = {
+		name = "Haydar Aliyev"
+		GFX = GFX_operative_haydar_aliyev_AZR
+		traits = { operative_master_interrogator operative_infiltrator }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { AZR }
+	}
+	create_operative_leader = {
+		name = "Ahmadiyya Jabrayilov"
+		GFX = GFX_operative_ehmediyye_cebrayilov_AZR
+		traits = { operative_commando operative_escape_artist }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { AZR }
+	}
+}
+
+recruit_character = AZR_ferrux_aga_qayibov
+
+recruit_character = AZR_leyla_mammadbeyova
+
+recruit_character = AZR_israfil_mammadov
+
+recruit_character = AZR_qazanfar_aliyev
+
+recruit_character = AZR_khidir_mustafayev
+
+set_naval_oob = "AZR_1936_naval"
+
+recruit_character = AZR_mikayil_mushfig

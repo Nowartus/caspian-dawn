@@ -1,0 +1,84 @@
+AZR_quru_qosunlari_organization = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_mio_azr_quru_qosunlari
+	allowed = {
+		original_tag = AZR
+	}
+	visible = {
+		always = yes
+	}
+}
+
+AZR_hhm_hhq_organization = {
+	include = generic_general_aircraft_organization
+	icon = GFX_idea_mio_azr_hhm_hhq
+	allowed = {
+		original_tag = AZR
+	}
+	visible = {
+		always = yes
+	}
+	equipment_type = {
+		mio_cat_eq_all_small_plane
+		mio_cat_eq_all_medium_plane
+		mio_cat_eq_all_large_plane
+	}
+	add_trait = {
+		token = AZR_mio_trait_cas_doctrine
+		name = AZR_mio_trait_cas_doctrine
+		icon = GFX_generic_mio_department_icon_plane_cas_line_efficiency
+		special_trait_background = yes
+		position = { x = 1 y = 0 }
+		equipment_bonus = {
+			air_ground_attack = 0.08
+			reliability = 0.05
+		}
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+	}
+}
+
+AZR_hdq_organization = {
+	include = generic_escort_ship_organization
+	icon = GFX_idea_mio_azr_hdq
+	allowed = {
+		original_tag = AZR
+	}
+	visible = {
+		always = yes
+	}
+}
+
+AZR_khazar_organization = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_mio_azr_khazar
+	allowed = {
+		original_tag = AZR
+	}
+	visible = {
+		always = yes
+	}
+}
+
+AZR_zirehli_qosunlari_organization = {
+	include = generic_tank_organization
+	icon = GFX_idea_mio_azr_zirehli
+	allowed = {
+		original_tag = AZR
+	}
+	visible = {
+		always = yes
+	}
+}
+
+AZR_artileriya_qosunlari_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_mio_azr_artileriya
+	allowed = {
+		original_tag = AZR
+	}
+	visible = {
+		always = yes
+	}
+}

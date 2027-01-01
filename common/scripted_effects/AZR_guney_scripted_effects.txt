@@ -1,0 +1,294 @@
+AZR_spawn_tbz_uprising_army_effect = {
+	TBZ = {
+		# 1. Core & transfer core South Azerbaijan provinces
+		1040 = { add_core_of = TBZ }
+		1025 = { add_core_of = TBZ }
+		1107 = { add_core_of = TBZ }
+		2919 = { add_core_of = TBZ }
+		transfer_state = 1040
+		transfer_state = 1025
+		transfer_state = 1107
+		transfer_state = 2919
+
+		# Bonus provinces if Baku infiltrated Western & Caspian Guney cells beforehand!
+		if = {
+			limit = { AZR = { has_country_flag = AZR_guney_urmia_cell_ready } }
+			1024 = { add_core_of = TBZ }
+			2546 = { add_core_of = TBZ }
+			2547 = { add_core_of = TBZ }
+			transfer_state = 1024
+			transfer_state = 2546
+			transfer_state = 2547
+		}
+		if = {
+			limit = { AZR = { has_country_flag = AZR_guney_talesh_cell_ready } }
+			2354 = { add_core_of = TBZ }
+			transfer_state = 2354
+		}
+
+		set_capital = { state = 1040 }
+
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = yes
+		}
+		set_popularities = {
+			democratic = 72
+			communism = 18
+			neutrality = 8
+			fascism = 2
+		}
+		promote_character = TBZ_Seyid_Jafar_Pishavari
+		add_ideas = TBZ_democratic_liberation_war
+
+		# 2. Guarantee templates exist even if TBZ existed or had templates wiped
+		if = {
+			limit = { NOT = { has_template = "Fedai Piyada Diviziyasi" } }
+			division_template = {
+				name = "Fedai Piyada Diviziyasi"
+				is_locked = no
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					artillery_brigade = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					artillery = { x = 0 y = 1 }
+					recon = { x = 0 y = 2 }
+				}
+			}
+		}
+		if = {
+			limit = { NOT = { has_template = "Qizilbas Dag-Atli Briqadasi" } }
+			division_template = {
+				name = "Qizilbas Dag-Atli Briqadasi"
+				is_locked = no
+				regiments = {
+					mountaineers = { x = 0 y = 0 }
+					mountaineers = { x = 0 y = 1 }
+					mountaineers = { x = 0 y = 2 }
+					cavalry = { x = 1 y = 0 }
+					cavalry = { x = 1 y = 1 }
+					cavalry = { x = 1 y = 2 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+					artillery = { x = 0 y = 1 }
+				}
+			}
+		}
+		if = {
+			limit = { NOT = { has_template = "Tebriz Milli Qvardiyasi" } }
+			division_template = {
+				name = "Tebriz Milli Qvardiyasi"
+				is_locked = no
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+		}
+
+		# 3. Base weapons stockpile & manpower
+		add_manpower = 45000
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 4500 producer = AZR }
+		add_equipment_to_stockpile = { type = support_equipment amount = 350 producer = AZR }
+		add_equipment_to_stockpile = { type = artillery_equipment amount = 180 producer = AZR }
+
+		# 4. Spawn Base Liberation Army (8 Divisions across Tabriz, Ardabil, Zanjan, Parsabad)
+		1040 = {
+			create_unit = {
+				division = "name = \"1-ci Tebriz Fedai Diviziyasi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.35 start_equipment_factor = 1.0"
+				owner = TBZ
+				prioritize_location = 9030
+			}
+			create_unit = {
+				division = "name = \"2-ci Tebriz Fedai Diviziyasi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.35 start_equipment_factor = 1.0"
+				owner = TBZ
+				prioritize_location = 9030
+			}
+			create_unit = {
+				division = "name = \"Qaradag Dag-Atli Briqadasi\" division_template = \"Qizilbas Dag-Atli Briqadasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+				owner = TBZ
+				prioritize_location = 19198
+			}
+			create_unit = {
+				division = "name = \"Merage Milli Qvardiyasi\" division_template = \"Tebriz Milli Qvardiyasi\" start_experience_factor = 0.30 start_equipment_factor = 1.0"
+				owner = TBZ
+				prioritize_location = 6956
+			}
+		}
+		1025 = {
+			create_unit = {
+				division = "name = \"Erdebil Fedai Diviziyasi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.35 start_equipment_factor = 1.0"
+				owner = TBZ
+				prioritize_location = 15366
+			}
+			create_unit = {
+				division = "name = \"Savalan Dag-Atli Briqadasi\" division_template = \"Qizilbas Dag-Atli Briqadasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+				owner = TBZ
+				prioritize_location = 15366
+			}
+		}
+		1107 = {
+			create_unit = {
+				division = "name = \"Zencan Mudafie Diviziyasi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.35 start_equipment_factor = 1.0"
+				owner = TBZ
+				prioritize_location = 18895
+			}
+		}
+		2919 = {
+			create_unit = {
+				division = "name = \"Mugan-Parsabad Konulluleri\" division_template = \"Tebriz Milli Qvardiyasi\" start_experience_factor = 0.30 start_equipment_factor = 1.0"
+				owner = TBZ
+				prioritize_location = 15319
+			}
+		}
+
+		# 5. Bonus Army & Stockpile from Baku's Pre-War Secret Armory (AZR_guney_arms_level 1..5)
+		if = {
+			limit = { AZR = { check_variable = { AZR_guney_arms_level > 0 } } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = AZR }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 60 producer = AZR }
+			1107 = {
+				create_unit = {
+					division = "name = \"2-ci Zencan Zirehli-Topcu Fedaileri\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.45 start_equipment_factor = 1.0"
+					owner = TBZ
+					prioritize_location = 18895
+				}
+			}
+		}
+		if = {
+			limit = { AZR = { check_variable = { AZR_guney_arms_level > 1 } } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = AZR }
+			add_equipment_to_stockpile = { type = support_equipment amount = 150 producer = AZR }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 80 producer = AZR }
+			1040 = {
+				create_unit = {
+					division = "name = \"3-cu Tebriz Hucum Diviziyasi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.50 start_equipment_factor = 1.0"
+					owner = TBZ
+					prioritize_location = 9030
+				}
+				create_unit = {
+					division = "name = \"Araz Fedai Suvari Briqadasi\" division_template = \"Qizilbas Dag-Atli Briqadasi\" start_experience_factor = 0.50 start_equipment_factor = 1.0"
+					owner = TBZ
+					prioritize_location = 9030
+				}
+			}
+		}
+		if = {
+			limit = { AZR = { check_variable = { AZR_guney_arms_level > 2 } } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2500 producer = AZR }
+			add_equipment_to_stockpile = { type = support_equipment amount = 200 producer = AZR }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 120 producer = AZR }
+			1025 = {
+				create_unit = {
+					division = "name = \"2-ci Erdebil Zerbe Diviziyasi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.55 start_equipment_factor = 1.0"
+					owner = TBZ
+					prioritize_location = 15366
+				}
+			}
+			1107 = {
+				create_unit = {
+					division = "name = \"Qezvin Cebhesi Fedai Briqadasi\" division_template = \"Qizilbas Dag-Atli Briqadasi\" start_experience_factor = 0.55 start_equipment_factor = 1.0"
+					owner = TBZ
+					prioritize_location = 18895
+				}
+			}
+		}
+		if = {
+			limit = { AZR = { has_country_flag = AZR_guney_urmia_cell_ready } }
+			1024 = {
+				create_unit = {
+					division = "name = \"Urmiya Azadliq Diviziyasi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+					owner = TBZ
+					prioritize_location = 18944
+				}
+			}
+			2546 = {
+				create_unit = {
+					division = "name = \"Xoy-Salmas Serhed Qvardiyasi\" division_template = \"Tebriz Milli Qvardiyasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+					owner = TBZ
+					prioritize_location = 19189
+				}
+			}
+		}
+		if = {
+			limit = { AZR = { has_country_flag = AZR_guney_talesh_cell_ready } }
+			2354 = {
+				create_unit = {
+					division = "name = \"Astara-Talis Dag Briqadasi\" division_template = \"Qizilbas Dag-Atli Briqadasi\" start_experience_factor = 0.40 start_equipment_factor = 1.0"
+					owner = TBZ
+				}
+			}
+		}
+
+		# 6. Declare War of Liberation on Iran
+		if = {
+			limit = {
+				country_exists = PER
+				NOT = { has_war_with = PER }
+			}
+			declare_war_on = {
+				target = PER
+				type = annex_everything
+			}
+		}
+	}
+
+	# Give AZR diplomatic & volunteer access to TBZ immediately
+	AZR = {
+		set_rule = { can_send_volunteers = yes }
+		give_guarantee = TBZ
+		TBZ = { give_military_access = AZR }
+	}
+}
+
+SWC_spawn_uprising_army_effect = {
+	SWC = {
+		if = {
+			limit = { NOT = { has_template = "Cenub-Qerbi Qafqaz Milli Diviziyasi" } }
+			division_template = {
+				name = "Cenub-Qerbi Qafqaz Milli Diviziyasi"
+				is_locked = no
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					artillery = { x = 0 y = 1 }
+				}
+			}
+		}
+		add_manpower = 25000
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 2500 producer = AZR }
+		add_equipment_to_stockpile = { type = support_equipment amount = 150 producer = AZR }
+		add_equipment_to_stockpile = { type = artillery_equipment amount = 80 producer = AZR }
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"1-ci Qars-Irevan Milli Diviziyasi\" division_template = \"Cenub-Qerbi Qafqaz Milli Diviziyasi\" start_experience_factor = 0.35 start_equipment_factor = 1.0"
+				owner = SWC
+				count = 3
+			}
+		}
+	}
+}

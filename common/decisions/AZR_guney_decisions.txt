@@ -1,0 +1,621 @@
+AZR_guney_uprising_category = {
+
+	# =========================================================================
+	# TEHRAN COUNTER-INSURGENCY MISSION (MAKES UPRISING CHALLENGING)
+	# =========================================================================
+	AZR_iranian_gendarmerie_crackdown_mission = {
+		icon = generic_oppression
+		days_mission_timeout = 55
+		is_good = no
+		fire_only_once = no
+
+		activation = {
+			original_tag = AZR
+			has_government = communism
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+			country_exists = PER
+			NOT = { has_war_with = PER }
+			check_variable = { AZR_guney_unrest > 14 }
+		}
+
+		available = {
+			has_country_flag = AZR_guney_crackdown_foiled
+		}
+
+		cancel_trigger = {
+			OR = {
+				has_country_flag = AZR_guney_uprising_fired
+				NOT = { country_exists = PER }
+				has_war_with = PER
+			}
+		}
+
+		complete_effect = {
+			clr_country_flag = AZR_guney_crackdown_foiled
+			add_political_power = 15
+		}
+
+		timeout_effect = {
+			if = {
+				limit = { check_variable = { AZR_tehran_alert > 59 } }
+				subtract_from_variable = { AZR_guney_unrest = 15 }
+				clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+				country_event = { id = azr_guney.10 }
+			}
+			else = {
+				subtract_from_variable = { AZR_guney_unrest = 8 }
+				clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+				country_event = { id = azr_guney.10 }
+			}
+		}
+	}
+
+	# =========================================================================
+	# PHASE 1: UNDERGROUND PREPARATION, SMUGGLING & BORDER CLASHES
+	# =========================================================================
+
+	AZR_guney_build_fedaian_armory = {
+		icon = generic_prepare_civil_war
+		cost = 45
+		days_re_enable = 45
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+			check_variable = { AZR_guney_arms_level < 3 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_guney_op_cooldown }
+			}
+			command_power > 14.9
+			has_equipment = { infantry_equipment > 999 }
+			has_equipment = { support_equipment > 74 }
+			has_equipment = { artillery_equipment > 34 }
+		}
+
+		ai_will_do = { factor = 40 }
+
+		complete_effect = {
+			add_command_power = -15
+			set_country_flag = { flag = AZR_guney_op_cooldown value = 1 days = 25 }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = -1000 }
+			add_equipment_to_stockpile = { type = support_equipment amount = -75 }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = -35 }
+			add_to_variable = { AZR_guney_arms_level = 1 }
+			add_to_variable = { AZR_guney_unrest = 8 }
+			add_to_variable = { AZR_tehran_alert = 15 }
+			clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+			custom_effect_tooltip = AZR_GUNEY_ARMORY_UP_TT
+			if = {
+				limit = {
+					check_variable = { AZR_guney_unrest > 79 }
+					check_variable = { AZR_guney_arms_level > 0 }
+				}
+				set_country_flag = AZR_guney_uprising_fired
+				country_event = { id = azr_guney.1 days = 1 }
+			}
+			else = {
+				country_event = { id = azr_guney.3 days = 3 }
+			}
+		}
+	}
+
+	AZR_guney_radio_tabriz = {
+		icon = generic_propaganda
+		cost = 35
+		days_re_enable = 45
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_guney_op_cooldown }
+			}
+		}
+
+		ai_will_do = { factor = 15 }
+
+		complete_effect = {
+			set_country_flag = { flag = AZR_guney_op_cooldown value = 1 days = 20 }
+			add_to_variable = { AZR_guney_unrest = 10 }
+			add_to_variable = { AZR_tehran_alert = 10 }
+			clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+			if = {
+				limit = {
+					check_variable = { AZR_guney_unrest > 79 }
+					check_variable = { AZR_guney_arms_level > 0 }
+				}
+				set_country_flag = AZR_guney_uprising_fired
+				country_event = { id = azr_guney.1 days = 1 }
+			}
+			else_if = {
+				limit = { NOT = { has_border_war = yes } }
+				country_event = { id = azr_guney.2 days = 4 }
+			}
+		}
+	}
+
+	AZR_guney_organize_firqa_committees = {
+		icon = generic_political_discourse
+		cost = 50
+		days_re_enable = 50
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_guney_op_cooldown }
+			}
+		}
+
+		ai_will_do = { factor = 20 }
+
+		complete_effect = {
+			set_country_flag = { flag = AZR_guney_op_cooldown value = 1 days = 25 }
+			add_to_variable = { AZR_guney_unrest = 14 }
+			add_to_variable = { AZR_tehran_alert = 12 }
+			clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+			if = {
+				limit = { country_exists = PER }
+				PER = { add_stability = -0.03 }
+			}
+			if = {
+				limit = {
+					check_variable = { AZR_guney_unrest > 79 }
+					check_variable = { AZR_guney_arms_level > 0 }
+				}
+				set_country_flag = AZR_guney_uprising_fired
+				country_event = { id = azr_guney.1 days = 1 }
+			}
+			else_if = {
+				limit = { NOT = { has_border_war = yes } }
+				country_event = { id = azr_guney.4 days = 4 }
+			}
+		}
+	}
+
+	AZR_guney_general_strike_tabriz = {
+		icon = generic_industry
+		cost = 55
+		days_re_enable = 55
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_guney_op_cooldown }
+			}
+			check_variable = { AZR_guney_unrest > 19 }
+		}
+
+		ai_will_do = { factor = 20 }
+
+		complete_effect = {
+			set_country_flag = { flag = AZR_guney_op_cooldown value = 1 days = 28 }
+			add_to_variable = { AZR_guney_unrest = 15 }
+			add_to_variable = { AZR_tehran_alert = 18 }
+			clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+			if = {
+				limit = { country_exists = PER }
+				PER = {
+					add_stability = -0.04
+					add_war_support = -0.03
+				}
+			}
+			if = {
+				limit = {
+					check_variable = { AZR_guney_unrest > 79 }
+					check_variable = { AZR_guney_arms_level > 0 }
+				}
+				set_country_flag = AZR_guney_uprising_fired
+				country_event = { id = azr_guney.1 days = 1 }
+			}
+			else_if = {
+				limit = { NOT = { has_border_war = yes } }
+				country_event = { id = azr_guney.2 days = 3 }
+			}
+		}
+	}
+
+	AZR_guney_sabotage_iran_rail = {
+		icon = generic_military_deal
+		cost = 50
+		days_re_enable = 55
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_guney_op_cooldown }
+			}
+			command_power > 14.9
+			has_equipment = { support_equipment > 49 }
+		}
+
+		ai_will_do = { factor = 15 }
+
+		complete_effect = {
+			add_command_power = -15
+			add_equipment_to_stockpile = { type = support_equipment amount = -50 }
+			set_country_flag = { flag = AZR_guney_op_cooldown value = 1 days = 25 }
+			add_to_variable = { AZR_guney_unrest = 14 }
+			add_to_variable = { AZR_tehran_alert = 15 }
+			clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+			if = {
+				limit = { country_exists = PER }
+				1040 = {
+					damage_building = { type = infrastructure damage = 1 }
+				}
+				1107 = {
+					damage_building = { type = infrastructure damage = 1 }
+				}
+			}
+			if = {
+				limit = {
+					check_variable = { AZR_guney_unrest > 79 }
+					check_variable = { AZR_guney_arms_level > 0 }
+				}
+				set_country_flag = AZR_guney_uprising_fired
+				country_event = { id = azr_guney.1 days = 1 }
+			}
+			else_if = {
+				limit = { NOT = { has_border_war = yes } }
+				country_event = { id = azr_guney.3 days = 3 }
+			}
+		}
+	}
+
+	AZR_guney_infiltrate_urmia_khoy_salmas = {
+		icon = generic_nationalism
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+			NOT = { has_country_flag = AZR_guney_urmia_cell_ready }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_guney_op_cooldown }
+			}
+			command_power > 19.9
+			has_equipment = { infantry_equipment > 599 }
+			check_variable = { AZR_guney_unrest > 29 }
+		}
+
+		ai_will_do = { factor = 30 }
+
+		complete_effect = {
+			add_command_power = -20
+			add_equipment_to_stockpile = { type = infantry_equipment amount = -600 }
+			set_country_flag = { flag = AZR_guney_op_cooldown value = 1 days = 25 }
+			set_country_flag = AZR_guney_urmia_cell_ready
+			add_to_variable = { AZR_guney_unrest = 12 }
+			add_to_variable = { AZR_tehran_alert = 15 }
+			clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+			custom_effect_tooltip = AZR_GUNEY_URMIA_CELL_TT
+			if = {
+				limit = { NOT = { has_border_war = yes } }
+				country_event = { id = azr_guney.2 days = 3 }
+			}
+		}
+	}
+
+	AZR_guney_infiltrate_astara_talesh = {
+		icon = generic_nationalism
+		cost = 45
+		fire_only_once = yes
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+			NOT = { has_country_flag = AZR_guney_talesh_cell_ready }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NO_COOLDOWN_TT
+				NOT = { has_country_flag = AZR_guney_op_cooldown }
+			}
+			command_power > 14.9
+			has_equipment = { infantry_equipment > 399 }
+			check_variable = { AZR_guney_unrest > 19 }
+		}
+
+		ai_will_do = { factor = 25 }
+
+		complete_effect = {
+			add_command_power = -15
+			add_equipment_to_stockpile = { type = infantry_equipment amount = -400 }
+			set_country_flag = { flag = AZR_guney_op_cooldown value = 1 days = 20 }
+			set_country_flag = AZR_guney_talesh_cell_ready
+			add_to_variable = { AZR_guney_unrest = 10 }
+			add_to_variable = { AZR_tehran_alert = 10 }
+			clamp_variable = { var = AZR_guney_unrest min = 0 max = 100 }
+			clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+			custom_effect_tooltip = AZR_GUNEY_TALESH_CELL_TT
+			if = {
+				limit = { NOT = { has_border_war = yes } }
+				country_event = { id = azr_guney.4 days = 3 }
+			}
+		}
+	}
+
+	AZR_guney_bribe_gendarmerie_officers = {
+		icon = generic_intelligence_exchange
+		cost = 40
+		days_re_enable = 35
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+			OR = {
+				check_variable = { AZR_tehran_alert > 15 }
+				has_active_mission = AZR_iranian_gendarmerie_crackdown_mission
+			}
+		}
+
+		available = {
+			command_power > 9.9
+		}
+
+		ai_will_do = { factor = 35 }
+
+		complete_effect = {
+			add_command_power = -10
+			subtract_from_variable = { AZR_tehran_alert = 25 }
+			clamp_variable = { var = AZR_tehran_alert min = 0 max = 100 }
+			if = {
+				limit = { has_active_mission = AZR_iranian_gendarmerie_crackdown_mission }
+				set_country_flag = AZR_guney_crackdown_foiled
+			}
+			custom_effect_tooltip = AZR_GUNEY_FOIL_CRACKDOWN_TT
+		}
+	}
+
+	AZR_guney_launch_uprising = {
+		icon = generic_ignite_civil_war
+		cost = 25
+		fire_only_once = yes
+
+		visible = {
+			NOT = { has_country_flag = AZR_guney_uprising_fired }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NEED_80_UNREST_TT
+				check_variable = { AZR_guney_unrest > 79 }
+			}
+			custom_trigger_tooltip = {
+				tooltip = AZR_GUNEY_NEED_ARMORY_TT
+				check_variable = { AZR_guney_arms_level > 0 }
+			}
+		}
+
+		ai_will_do = { factor = 200 }
+
+		complete_effect = {
+			set_country_flag = AZR_guney_uprising_fired
+			country_event = { id = azr_guney.1 }
+		}
+	}
+
+	# =========================================================================
+	# PHASE 2: WARTIME ARMS CONVOYS & MILITARY INTERVENTION FOR TBZ
+	# =========================================================================
+
+	AZR_guney_send_rifles_tbz = {
+		icon = generic_military_deal
+		cost = 25
+		days_re_enable = 25
+
+		visible = {
+			country_exists = TBZ
+			TBZ = { has_war_with = PER }
+		}
+
+		available = {
+			has_equipment = { infantry_equipment > 1199 }
+			has_equipment = { support_equipment > 99 }
+		}
+
+		ai_will_do = { factor = 50 }
+
+		complete_effect = {
+			send_equipment = { equipment = infantry_equipment amount = 1200 target = TBZ }
+			send_equipment = { equipment = support_equipment amount = 100 target = TBZ }
+			TBZ = { add_war_support = 0.03 }
+		}
+	}
+
+	AZR_guney_send_artillery_tbz = {
+		icon = generic_artillery
+		cost = 35
+		days_re_enable = 35
+
+		visible = {
+			country_exists = TBZ
+			TBZ = { has_war_with = PER }
+		}
+
+		available = {
+			has_equipment = { artillery_equipment > 59 }
+			command_power > 9.9
+		}
+
+		ai_will_do = { factor = 40 }
+
+		complete_effect = {
+			add_command_power = -10
+			send_equipment = { equipment = artillery_equipment amount = 60 target = TBZ }
+			TBZ = {
+				if = {
+					limit = { controls_state = 1040 }
+					1040 = {
+						create_unit = {
+							division = "name = \"Baki Topcu-Fedai Alayi\" division_template = \"Fedai Piyada Diviziyasi\" start_experience_factor = 0.45 start_equipment_factor = 1.0"
+							owner = TBZ
+							prioritize_location = 9030
+						}
+					}
+				}
+			}
+		}
+	}
+
+	AZR_guney_send_volunteers_tbz = {
+		icon = generic_prepare_civil_war
+		cost = 45
+		days_re_enable = 50
+
+		visible = {
+			country_exists = TBZ
+			TBZ = { has_war_with = PER }
+		}
+
+		available = {
+			has_manpower > 5000
+			command_power > 19.9
+			has_equipment = { infantry_equipment > 799 }
+		}
+
+		ai_will_do = { factor = 45 }
+
+		complete_effect = {
+			add_manpower = -5000
+			add_command_power = -20
+			add_equipment_to_stockpile = { type = infantry_equipment amount = -800 }
+			TBZ = {
+				add_manpower = 5000
+				if = {
+					limit = { controls_state = 1040 }
+					1040 = {
+						create_unit = {
+							division = "name = \"Baki Qizil Qvardiya Konulluleri\" division_template = \"Qizilbas Dag-Atli Briqadasi\" start_experience_factor = 0.55 start_equipment_factor = 1.0"
+							owner = TBZ
+							prioritize_location = 9030
+							count = 2
+						}
+					}
+				}
+			}
+		}
+	}
+
+	AZR_guney_air_and_fuel_corridor_tbz = {
+		icon = generic_air
+		cost = 35
+		days_re_enable = 60
+
+		visible = {
+			country_exists = TBZ
+			TBZ = { has_war_with = PER }
+		}
+
+		available = {
+			has_fuel > 15000
+		}
+
+		ai_will_do = { factor = 25 }
+
+		complete_effect = {
+			add_fuel = -15000
+			TBZ = {
+				add_fuel = 25000
+				air_experience = 25
+				add_timed_idea = {
+					idea = TBZ_baku_air_umbrella
+					days = 90
+				}
+			}
+		}
+	}
+
+	AZR_guney_enforce_tehran_ceasefire = {
+		icon = generic_form_nation
+		cost = 50
+		fire_only_once = yes
+
+		visible = {
+			country_exists = TBZ
+			TBZ = { has_war_with = PER }
+		}
+
+		available = {
+			TBZ = {
+				controls_state = 1040
+				controls_state = 1025
+				controls_state = 1107
+				controls_state = 2919
+			}
+			OR = {
+				PER = { surrender_progress > 0.18 }
+				PER = { has_stability < 0.35 }
+				TBZ = { controls_state = 1125 }
+				TBZ = { controls_state = 1069 }
+				TBZ = { controls_state = 1155 }
+			}
+		}
+
+		ai_will_do = { factor = 200 }
+
+		complete_effect = {
+			country_event = { id = azr_guney.8 }
+		}
+	}
+
+	# =========================================================================
+	# PHASE 3: POST-WAR PROTECTION & ALL-AZERBAIJAN UNIFICATION
+	# =========================================================================
+
+	AZR_guney_unify_two_azerbaijans = {
+		icon = generic_form_nation
+		cost = 100
+		fire_only_once = yes
+
+		visible = {
+			country_exists = TBZ
+			TBZ = { NOT = { has_war_with = PER } }
+		}
+
+		available = {
+			is_subject = no
+			has_war = no
+			TBZ = {
+				has_war = no
+				OR = {
+					is_subject = no
+					is_subject_of = AZR
+				}
+			}
+		}
+
+		ai_will_do = { factor = 200 }
+
+		complete_effect = {
+			set_country_flag = AZR_guney_fully_unified
+			country_event = { id = azr_guney.9 }
+		}
+	}
+}

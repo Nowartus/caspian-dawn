@@ -1,0 +1,813 @@
+characters = {
+
+	# =========================================================================
+	# COUNTRY LEADERS
+	# =========================================================================
+
+	AZR_Nasib_YusifBayli = {
+		name = AZR_Nasib_YusifBayli
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/Nasib_YusifBayli_AZR_Leader.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { conservative_grandee }
+			expire = "1965.1.1.1"
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = AZR_nasib_yusifbayli_adv
+			allowed = { original_tag = AZR }
+			modifier = {
+				political_power_gain = 0.05
+				war_support_factor = -0.05
+			}
+			traits = { silent_workhorse }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_Mehmed_Emin_Resulzade = {
+		name = AZR_Mehmed_Emin_Resulzade
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/muhammed_emin_rasulzade_AZR_Leader.dds"
+				small = "GFX_idea_adv_azr_rasulzade"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AZR_rasulzade_advisor
+			allowed = { original_tag = AZR }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = -0.03
+			}
+			traits = { democratic_reformer }
+			ai_will_do = { factor = 2 }
+		}
+	}
+
+	fatali_khoski_AZR = {
+		name = fatali_khoski_AZR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/fatali_khoski_AZR_Leader.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = AZR_fatali_khoski_adv
+			allowed = { original_tag = AZR }
+			modifier = {
+				production_speed_industrial_complex_factor = 0.05
+			}
+			traits = { captain_of_industry }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_Mirjafar_Bagirov = {
+		name = AZR_Mirjafar_Bagirov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/Mirjafar_bagirov_AZR_Leader.dds"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { loyal_dog_of_moscow }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	AZR_Ayna_Sultanova = {
+		name = AZR_Ayna_Sultanova
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/azr_ayna_sultanova_Leader.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	AZR_abdurrahman_fatalibayli = {
+		name = AZR_abdurrahman_fatalibayli
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/abdurrahman_fatalibayli_AZR_Leader.dds"
+			}
+			army = {
+				large = "gfx/leaders/AZR/abdurrahman_fatalibayli_AZR.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+		field_marshal = {
+			traits = { infantry_leader }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+
+	coun_leader_AZR = {
+		name = coun_leader_AZR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/coun_leader_AZR.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	AZR_Qara_Bey_Qarabeyov = {
+		name = AZR_Qara_Bey_Qarabeyov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/qara_bey_qarabeyov_AZR_Leader.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	AZR_Yusif_Mammadaliyev = {
+		name = AZR_Yusif_Mammadaliyev
+		portraits = {
+			civilian = {
+				small = "GFX_idea_adv_azr_yusif"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = AZR_Yusif_Mammadaliyev_theorist
+			ledger = civilian
+			allowed = {
+				original_tag = AZR
+			}
+			visible = {
+				has_country_flag = AZR_chose_legalism_flag
+			}
+			available = {
+				has_completed_focus = AZR_path_of_legalism
+			}
+			research_bonus = {
+				synth_resources = 0.07
+				industry = 0.05
+			}
+			modifier = {
+				research_speed_factor = 0.05
+				consumer_goods_factor = 0.02
+			}
+			traits = { }
+		}
+	}
+
+	AZR_Alimardan_Topchubashov = {
+		name = AZR_Alimardan_Topchubashov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/alimardan_topchubashov_AZR.dds"
+				small = "GFX_idea_adv_azr_alimardan"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AZR_alimardan_topchubashov_advisor
+			allowed = { original_tag = AZR }
+			modifier = {
+				trade_opinion_factor = 0.15
+			}
+			traits = { silent_workhorse }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_Mirza_Bala_Mammadzade = {
+		name = AZR_Mirza_Bala_Mammadzade
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/mirza_bala_mammadzade_AZR.dds"
+				small = "GFX_idea_adv_azr_mirza_bala"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AZR_mirza_bala_advisor
+			allowed = { original_tag = AZR }
+			modifier = {
+				drift_defence_factor = 0.10
+				stability_factor = -0.03
+			}
+			traits = { ideological_crusader }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_Mustafa_Topchubashov = {
+		name = AZR_Mustafa_Topchubashov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/mustafa_topchubashov_AZR.dds"
+				small = "GFX_idea_adv_azr_mustafa"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AZR_mustafa_topchubashov_advisor
+			allowed = { original_tag = AZR }
+			modifier = {
+				monthly_population = 0.05
+			}
+			traits = { popular_figurehead }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_Uzeyir_Hajibeyov = {
+		name = AZR_Uzeyir_Hajibeyov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/uzeyir_hajibeyov_AZR.dds"
+				small = "GFX_idea_adv_azr_uzeyir"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AZR_uzeyir_hajibeyov_advisor
+			allowed = { original_tag = AZR }
+			modifier = {
+				war_support_factor = 0.03
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_Enver_Pasha = {
+		name = AZR_Enver_Pasha
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/enver_pasha_AZR.dds"
+			}
+			army = {
+				large = "gfx/leaders/AZR/enver_pasha_AZR.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+		field_marshal = {
+			traits = { brilliant_strategist offensive_doctrine }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+
+	# =========================================================================
+	# FIELD MARSHALS & CORPS COMMANDERS
+	# =========================================================================
+
+	hazi_aslanov_AZR = {
+		name = hazi_aslanov_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/hazi_aslanov_AZR.dds"
+				small = "GFX_idea_adv_azr_aslanov"
+			}
+		}
+		field_marshal = {
+			traits = { panzer_leader armor_officer }
+			skill = 7
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = army_chief
+			idea_token = AZR_hazi_aslanov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { army_chief_offensive_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	samad_mehmandarov_AZR = {
+		name = samad_mehmandarov_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/samad_mehmandarov_AZR.dds"
+				small = "GFX_idea_adv_azr_mehmandarov"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard infantry_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = army_chief
+			idea_token = AZR_samad_mehmandarov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { army_chief_defensive_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	eliaga_sixlinski_AZR = {
+		name = eliaga_sixlinski_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/eliaga_sixlinski_AZR.dds"
+				small = "GFX_idea_adv_azr_sixlinski"
+			}
+		}
+		corps_commander = {
+			traits = { bearer_of_artillery }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+			advisor = {
+			slot = high_command
+			idea_token = AZR_eliaga_sixlinski_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { army_artillery_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	nuru_pasha_AZR = {
+		name = nuru_pasha_AZR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/nuru_pasha_AZR.dds"
+			}
+			army = {
+				large = "gfx/leaders/AZR/nuru_pasha_AZR.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+		corps_commander = {
+			traits = { brilliant_strategist }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	huseyn_naxchivanski_AZR = {
+		name = huseyn_naxchivanski_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/huseyn_naxchivanski_AZR.dds"
+				small = "GFX_idea_adv_azr_naxchivanski"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_leader harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = high_command
+			idea_token = AZR_huseyn_naxchivanski_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { army_cavalry_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	xosrov_sultanov_AZR = {
+		name = xosrov_sultanov_AZR
+		portraits = {
+			civilian = {
+				small = "GFX_idea_adv_azr_sixlinski"
+			}
+			army = {
+				large = "gfx/leaders/AZR/xosrov_sultanov_AZR.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = AZR_xosrov_sultanov_adv
+			allowed = { original_tag = AZR }
+			modifier = {
+				conscription_factor = 0.03
+				stability_factor = -0.05
+			}
+			traits = { war_industrialist }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	ibrahim_usubov_AZR = {
+		name = ibrahim_usubov_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/ibrahim_usubov_AZR.dds"
+				small = "GFX_idea_adv_azr_usubov"
+			}
+		}
+		corps_commander = {
+			traits = { brave }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+			advisor = {
+			slot = high_command
+			idea_token = AZR_ibrahim_usubov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { army_infantry_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	esed_talishkhanov_AZR = {
+		name = esed_talishkhanov_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/esed_talishkhanov_AZR.dds"
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader armor_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = theorist
+			idea_token = AZR_esed_talishkhanov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { mobile_warfare_expert }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	eliyar_hashimbeyov_AZR = {
+		name = eliyar_hashimbeyov_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/eliyar_hashimbeyov_AZR.dds"
+				small = "GFX_idea_adv_azr_hashimbeyov"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+			advisor = {
+			slot = high_command
+			idea_token = AZR_eliyar_hashimbeyov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			available = {
+				has_government = fascism
+			}
+			traits = { army_regrouping_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	teymur_novruzov_AZR = {
+		name = teymur_novruzov_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/teymur_novruzov_AZR.dds"
+				small = "GFX_idea_adv_azr_novruzov"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+			advisor = {
+			slot = high_command
+			idea_token = AZR_teymur_novruzov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			available = {
+				has_government = fascism
+			}
+			traits = { army_entrenchment_1 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	heyder_emioglu_AZR = {
+		name = heyder_emioglu_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/heyder_emioglu_AZR.dds"
+				small = "GFX_idea_adv_azr_emioglu"
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+			advisor = {
+			slot = air_chief
+			idea_token = AZR_heyder_emioglu_adv
+			ledger = air
+			allowed = { original_tag = AZR }
+			traits = { air_chief_reform_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	hebib_selimov_AZR = {
+		name = hebib_selimov_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/hebib_selimov_AZR.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+			advisor = {
+			slot = theorist
+			idea_token = AZR_hebib_selimov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { military_theorist }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	firudin_vezirov_AZR = {
+		name = firudin_vezirov_AZR
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/firudin_vezirov_AZR.dds"
+				small = "GFX_idea_adv_azr_vezirov"
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = high_command
+			idea_token = AZR_firudin_vezirov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { army_logistics_1 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	ebdulhemid_qaytabasi_AZR = {
+		name = ebdulhemid_qaytabasi_AZR
+		portraits = {
+			civilian = {
+				small = "GFX_idea_adv_azr_mustafa"
+			}
+			army = {
+				large = "gfx/leaders/AZR/ebdulhemid_qaytabasi_AZR.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = AZR_ebdulhemid_qaytabasi_adv
+			allowed = { original_tag = AZR }
+			modifier = {
+				industrial_capacity_factory = 0.03
+				consumer_goods_factor = 0.02
+			}
+			traits = { armaments_organizer }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_ferrux_aga_qayibov = {
+		name = AZR_ferrux_aga_qayibov
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/ferrux_qayibov_AZR.dds"
+				small = "GFX_idea_adv_azr_qayibov"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = AZR_ferrux_aga_qayibov_adv
+			ledger = air
+			allowed = { original_tag = AZR }
+			traits = { air_chief_all_weather_2 }
+			modifier = {
+				air_detection = 0.05
+			}
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_leyla_mammadbeyova = {
+		name = AZR_leyla_mammadbeyova
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/leyla_mammadbeyova_AZR.dds"
+				small = "GFX_idea_adv_azr_leyla"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = AZR_leyla_mammadbeyova_adv
+			ledger = air
+			allowed = { original_tag = AZR }
+			traits = { air_chief_ground_support_2 }
+			modifier = {
+				air_cas_efficiency = 0.15
+			}
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_israfil_mammadov = {
+		name = AZR_israfil_mammadov
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/israfil_mammadov_AZR.dds"
+				small = "GFX_idea_adv_azr_israfil"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = AZR_israfil_mammadov_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { army_armored_2 }
+			modifier = {
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.15
+			}
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_qazanfar_aliyev = {
+		name = AZR_qazanfar_aliyev
+		portraits = {
+			navy = {
+				large = "gfx/leaders/AZR/qazanfar_aliyev_AZR.dds"
+				small = "GFX_idea_adv_azr_qazanfar"
+			}
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = AZR_qazanfar_aliyev_adv
+			ledger = navy
+			allowed = { original_tag = AZR }
+			traits = { navy_chief_decisive_battle_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_khidir_mustafayev = {
+		name = AZR_khidir_mustafayev
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/khidir_mustafayev_AZR.dds"
+				small = "GFX_idea_adv_azr_khidir"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = AZR_khidir_mustafayev_adv
+			ledger = army
+			allowed = { original_tag = AZR }
+			traits = { army_infantry_2 }
+			modifier = {
+				max_dig_in_factor = 0.05
+			}
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	AZR_mikayil_mushfig = {
+		name = AZR_mikayil_mushfig
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/mikayil_mushfig_AZR.dds"
+				small = "GFX_idea_adv_azr_mushfig"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AZR_mikayil_mushfig_adv
+			allowed = { original_tag = AZR }
+			traits = { popular_figurehead }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+			}
+			ai_will_do = { factor = 1 }
+		}
+	}
+}

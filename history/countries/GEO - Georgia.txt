@@ -1,0 +1,100 @@
+capital = 2290 # Tbilisi, Georgia
+
+oob = "GEO_1936"
+
+set_research_slots = 2
+set_stability = 0.58
+set_war_support = 0.45
+set_convoys = 20
+
+add_ideas = {
+	GEO_fragile_menshevik_coalition
+	GEO_shadow_of_the_red_army
+	GEO_chiatura_manganese_monopoly
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_mountaineers = 1
+	gw_artillery = 1
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "By Blood Alone" }
+	}
+	set_technology = {
+		early_fighter = 1
+	}
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+	}
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "Man the Guns" }
+	}
+	set_technology = {
+		early_destroyer = 1
+		early_submarine = 1
+		transport = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		early_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		mtg_transport = 1
+		basic_battery = 1
+		basic_torpedo = 1
+	}
+}
+
+# Country Leaders
+recruit_character = GEO_Noe_Zhordania
+promote_character = GEO_Noe_Zhordania
+recruit_character = GEO_George_Bagration_Mukhrani
+recruit_character = GEO_Kakutsa_Cholokashvili
+recruit_character = GEO_Kandid_Charkviani
+recruit_character = GEO_Lavrentiy_Beria
+recruit_character = GEO_Shalva_Maglakelidze
+
+# Military Commanders
+recruit_character = GEO_Giorgi_Kvinitadze
+recruit_character = GEO_Konstantine_Leselidze
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	communism = 45
+	democratic = 35
+	neutrality = 19
+	fascism = 1
+}

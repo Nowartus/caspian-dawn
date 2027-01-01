@@ -1,0 +1,187 @@
+category = {
+	name = "Voices"
+	soundeffects = {
+		AZR_infantry_idle
+		AZR_infantry_neutral_combat
+		AZR_infantry_positive_combat
+		AZR_infantry_retreat
+		AZR_infantry_move_out
+	}
+}
+
+# =========================================================================
+# SOUND EFFECTS - AZERBAIJAN (AZR)
+# =========================================================================
+
+soundeffect = {
+	name = "AZR_infantry_idle"
+	sounds = {
+		sound = azr_idle_001
+		sound = azr_idle_002
+		sound = azr_idle_003
+		sound = azr_idle_004
+		sound = azr_idle_005
+		sound = azr_idle_006
+		sound = azr_idle_007
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "AZR_infantry_neutral_combat"
+	sounds = {
+		sound = azr_neutral_1
+		sound = azr_neutral_2
+		sound = azr_neutral_3
+		sound = azr_neutral_4
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "AZR_infantry_positive_combat"
+	sounds = {
+		sound = azr_positive_001
+		sound = azr_positive_002
+		sound = azr_positive_003
+		sound = azr_positive_004
+		sound = azr_positive_005
+		sound = azr_positive_006
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "AZR_infantry_retreat"
+	sounds = {
+		sound = azr_retreat_001
+		sound = azr_retreat_002
+		sound = azr_retreat_003
+		sound = azr_retreat_004
+		sound = azr_retreat_005
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "AZR_infantry_move_out"
+	sounds = {
+		sound = azr_positive_001
+		sound = azr_positive_002
+		sound = azr_positive_003
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.70
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+# =========================================================================
+# AUDIO ASSETS - AZERBAIJAN (AZR)
+# =========================================================================
+
+sound = {
+	name = "azr_idle_001"
+	file = "azr/azr_idle_001.wav"
+}
+sound = {
+	name = "azr_idle_002"
+	file = "azr/azr_idle_002.wav"
+}
+sound = {
+	name = "azr_idle_003"
+	file = "azr/azr_idle_003.wav"
+}
+sound = {
+	name = "azr_idle_004"
+	file = "azr/azr_idle_004.wav"
+}
+sound = {
+	name = "azr_idle_005"
+	file = "azr/azr_idle_005.wav"
+}
+sound = {
+	name = "azr_idle_006"
+	file = "azr/azr_idle_006.wav"
+}
+sound = {
+	name = "azr_idle_007"
+	file = "azr/azr_idle_007.wav"
+}
+sound = {
+	name = "azr_neutral_1"
+	file = "azr/azr_neutral_1.wav"
+}
+sound = {
+	name = "azr_neutral_2"
+	file = "azr/azr_neutral_2.wav"
+}
+sound = {
+	name = "azr_neutral_3"
+	file = "azr/azr_neutral_3.wav"
+}
+sound = {
+	name = "azr_neutral_4"
+	file = "azr/azr_neutral_4.wav"
+}
+sound = {
+	name = "azr_positive_001"
+	file = "azr/azr_positive_001.wav"
+}
+sound = {
+	name = "azr_positive_002"
+	file = "azr/azr_positive_002.wav"
+}
+sound = {
+	name = "azr_positive_003"
+	file = "azr/azr_positive_003.wav"
+}
+sound = {
+	name = "azr_positive_004"
+	file = "azr/azr_positive_004.wav"
+}
+sound = {
+	name = "azr_positive_005"
+	file = "azr/azr_positive_005.wav"
+}
+sound = {
+	name = "azr_positive_006"
+	file = "azr/azr_positive_006.wav"
+}
+sound = {
+	name = "azr_retreat_001"
+	file = "azr/azr_retreat_001.wav"
+}
+sound = {
+	name = "azr_retreat_002"
+	file = "azr/azr_retreat_002.wav"
+}
+sound = {
+	name = "azr_retreat_003"
+	file = "azr/azr_retreat_003.wav"
+}
+sound = {
+	name = "azr_retreat_004"
+	file = "azr/azr_retreat_004.wav"
+}
+sound = {
+	name = "azr_retreat_005"
+	file = "azr/azr_retreat_005.wav"
+}

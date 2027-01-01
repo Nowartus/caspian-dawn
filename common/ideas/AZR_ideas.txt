@@ -1,0 +1,864 @@
+ideas = {
+	country = {
+
+		# =====================================================================
+		# STARTING NATIONAL SPIRITS & REFORM STAGES
+		# =====================================================================
+
+		AZR_Political_Crisis = {
+			picture = azr_political_crisis
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.20
+				political_power_factor = -0.15
+			}
+		}
+
+		AZR_bureaucratic_corruption = {
+			picture = AST_liberty_loans
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.15
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = -0.10
+				production_factory_max_efficiency_factor = -0.10
+				supply_consumption_factor = 0.10
+			}
+		}
+
+		AZR_bureaucratic_corruption_2 = {
+			picture = AST_liberty_loans
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.05
+				consumer_goods_factor = 0.02
+				production_speed_buildings_factor = -0.05
+				production_factory_max_efficiency_factor = -0.10
+				supply_consumption_factor = 0.10
+			}
+		}
+
+		AZR_economic_dependency = {
+			picture = GER_economy_of_conquest
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.20
+				trade_laws_cost_factor = 0.20
+				political_power_cost = 0.25
+			}
+		}
+
+		AZR_outdated_infrastructure = {
+			picture = generic_build_infrastructure
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_infrastructure_factor = -0.15
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		AZR_shortage_labor = {
+			picture = ARG_construction_guilds
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.10
+				research_speed_factor = -0.05
+			}
+		}
+
+		AZR_shortage_labor_2 = {
+			picture = ARG_construction_guilds
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.05
+				research_speed_factor = -0.05
+			}
+		}
+
+		AZR_soviet_hegemony = {
+			picture = CHI_lend_lease_soviet
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				communism_drift = 0.05
+				political_power_gain = -0.15
+				war_support_factor = -0.10
+			}
+		}
+
+		AZR_soviet_hegemony_2 = {
+			picture = CHI_lend_lease_soviet
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				communism_drift = 0.05
+			}
+		}
+
+		AZR_terrorist_insurgency = {
+			picture = AZR_arm_win_azer
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.15
+				recruitable_population_factor = -0.005
+				resistance_target = 0.10
+			}
+		}
+
+		AZR_dashnak_border_defeat = {
+			picture = generic_disjointed_gov
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_weekly = -0.005
+			}
+		}
+
+		AZR_iron_fist_caucasus = {
+			picture = generic_communism_drift_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				recruitable_population_factor = 0.05
+				resistance_target = -0.15
+			}
+		}
+
+		# =====================================================================
+		# INDUSTRY & RESEARCH SPIRITS
+		# =====================================================================
+
+		AZR_Agrarian_Sufficiency = {
+			picture = generic_agrarian_reform
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				conscription = 0.05
+			}
+		}
+
+		AZR_ammunition_reserve = {
+			picture = vickers_armstrong_eng
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.10
+			}
+		}
+
+		AZR_cheap_regional_energy = {
+			picture = por_hydroelectric_power
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+
+		AZR_chemical_industry = {
+			picture = man_five_year_plan_industry
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.03
+			}
+		}
+
+		AZR_mass_production = {
+			picture = generic_infantry_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				industrial_capacity_factory = -0.10
+				supply_consumption_factor = 0.20
+			}
+		}
+
+		AZR_standard_production = {
+			picture = generic_license_production
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.10
+				production_factory_efficiency_gain_factor = 0.10
+				industrial_capacity_factory = -0.05
+			}
+		}
+
+		AZR_quality_production_idea = {
+			picture = generic_license_production
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_factory_max_efficiency_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.10
+			}
+		}
+
+		AZR_mining_effiency_idea = {
+			picture = generic_fuel_reserves
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.10
+			}
+		}
+
+		AZR_resource_scarcity = {
+			picture = ARG_resource_extration_focus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_lack_of_resource_penalty_factor = -0.20
+			}
+		}
+
+		AZR_scientific_potential = {
+			picture = generic_research_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.07
+			}
+		}
+
+		AZR_scientific_potential_2 = {
+			picture = generic_research_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.10
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		AZR_Synthetic_Research = {
+			picture = generic_energy_concern
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_synthetic_refinery_factor = 0.15
+			}
+		}
+
+		# =====================================================================
+		# COMMUNIST PATH SPIRITS
+		# =====================================================================
+
+		AZR_party_alliance = {
+			picture = azr_communist_party
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.05
+				consumer_goods_factor = -0.03
+				political_power_factor = 0.10
+			}
+		}
+
+		AZR_party_alliance_2 = {
+			picture = azr_communist_party
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				local_resources_factor = 0.15
+				production_speed_buildings_factor = 0.10
+				communism_drift = 0.10
+			}
+		}
+
+		AZR_independent_red_army_spirit = {
+			picture = azr_communist_increase
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_bunker_factor = 0.20
+				production_speed_coastal_bunker_factor = 0.20
+				max_dig_in = 0.20
+				army_org = 5.0
+			}
+		}
+
+		AZR_industrial_decree_buff = {
+			picture = generic_production_bonus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_speed_buildings_factor = 0.15
+				line_change_production_efficiency_factor = 0.20
+				consumer_goods_factor = -0.05
+			}
+		}
+
+		AZR_totalitarian_nkvd_terror = {
+			picture = generic_purge
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.20
+				trade_laws_cost_factor = 0.20
+			}
+		}
+
+		AZR_strict_labor_discipline = {
+			picture = jean_de_laborde
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.20
+				trade_laws_cost_factor = 0.20
+				recruitable_population = -0.003
+			}
+		}
+
+		# =====================================================================
+		# FASCIST PATH SPIRITS
+		# =====================================================================
+
+		AZR_bureaucratic_corruption_reduced = {
+			picture = ARG_political_corruption_modifier
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.075
+				consumer_goods_expected_value = 0.02
+				production_speed_buildings_factor = -0.05
+				production_factory_max_efficiency_factor = -0.05
+				supply_consumption_factor = 0.05
+			}
+		}
+
+		AZR_nationalist_awakening = {
+			picture = FRA_scw_intervention_nationalists_focus
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.10
+			}
+		}
+
+		AZR_fascist_economy_1 = {
+			picture = GER_economy_of_conquest
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_expected_value = -0.03
+				production_speed_arms_factory_factor = 0.10
+			}
+		}
+
+		AZR_fascist_economy_2 = {
+			picture = GER_economy_of_conquest
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_expected_value = -0.05
+				production_speed_arms_factory_factor = 0.15
+				local_resources_factor = 0.10
+			}
+		}
+
+		AZR_fascist_economy_3 = {
+			picture = GER_economy_of_conquest
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_expected_value = -0.08
+				production_speed_arms_factory_factor = 0.20
+				local_resources_factor = 0.10
+				production_factory_max_efficiency_factor = 0.10
+				production_factory_efficiency_gain_factor = 0.10
+			}
+		}
+
+		AZR_joint_luftwaffe = {
+			picture = man_five_year_plan_air
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_air_base_factor = 0.15
+			}
+		}
+
+		AZR_guderian_lessons = {
+			picture = generic_acquire_tanks
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.15
+			}
+		}
+
+		AZR_resistance_superpowers = {
+			picture = PER_azerbaijan_resistance_idea
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = SOV
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ENG
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = FRA
+				defense_bonus_against = 0.05
+			}
+		}
+
+		AZR_baku_oil_deal = {
+			picture = generic_refining_concern_1
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.10
+				consumer_goods_expected_value = -0.05
+			}
+		}
+
+		AZR_abbas_bey_atamalibeyov = {
+			picture = azr_atamalibeyov_abbas
+			allowed = { original_tag = AZR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.10
+				production_speed_arms_factory_factor = 0.15
+			}
+		}
+
+		# =====================================================================
+		# NON-ALIGNED / PASHAS & ITTIHAD PATH SPIRITS
+		# =====================================================================
+
+		AZR_political_crisis_unformed_cabinet = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.15
+				stability_factor = -0.20
+				consumer_goods_factor = 0.15
+				supply_consumption_factor = 0.15
+				production_speed_buildings_factor = -0.10
+				production_factory_max_efficiency_factor = -0.10
+			}
+		}
+
+		AZR_bureaucratic_corruption_ittihad_lite = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.05
+				consumer_goods_factor = 0.02
+				production_speed_buildings_factor = -0.10
+				production_factory_max_efficiency_factor = -0.10
+				supply_consumption_factor = 0.10
+			}
+		}
+
+		AZR_lifted_emergency_regime = {
+			picture = generic_economic_increase
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.10
+			}
+		}
+
+		AZR_pashas_economy = {
+			picture = azr_non_increase_idea
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_factory = 0.10
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.10
+			}
+		}
+
+		AZR_prosperous_pashas_economy = {
+			picture = generic_economic_increase
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.15
+				consumer_goods_factor = -0.08
+				production_speed_buildings_factor = 0.15
+				stability_weekly = 0.002
+				political_power_gain = 0.20
+			}
+		}
+
+		AZR_legacy_of_army_of_islam = {
+			picture = generic_manpower_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.10
+				army_morale_factor = 0.10
+				conscription_factor = 0.03
+			}
+		}
+
+		AZR_legacy_of_army_of_islam_turan = {
+			picture = generic_manpower_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.10
+				army_morale_factor = 0.10
+				conscription_factor = 0.03
+				justify_war_goal_time = -0.25
+				army_attack_factor = 0.05
+				attrition = -0.10
+			}
+		}
+
+		AZR_teskilat_i_mahsusa_idea = {
+			picture = generic_secret_police
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 1
+				agency_upgrade_time = -0.20
+				subversive_activites_upkeep = -0.25
+				enemy_operative_detection_chance_factor = 0.30
+			}
+		}
+
+		AZR_pan_turkic_youth_enlightenment = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.05
+				war_support_factor = 0.10
+				neutrality_drift = 0.10
+				research_speed_factor = 0.05
+			}
+		}
+
+		AZR_prussian_ottoman_discipline = {
+			picture = generic_war_preparation
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.15
+				max_planning = 0.10
+				army_org_factor = 0.05
+			}
+		}
+
+		# =====================================================================
+		# DEMOCRATIC, ALLIES & TRANSCAUCASIA PATH SPIRITS
+		# =====================================================================
+
+		AZR_return_to_traditions_idea = {
+			picture = generic_democratic_drift_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				fascism_drift = -0.10
+				communism_drift = -0.10
+				political_power_cost = -0.10
+			}
+		}
+
+		AZR_bureaucratic_corruption_half = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.07
+				consumer_goods_factor = 0.02
+				production_speed_buildings_factor = -0.05
+				production_factory_max_efficiency_factor = -0.05
+				supply_consumption_factor = 0.05
+			}
+		}
+
+		AZR_baku_ankara_fuel_pact_idea = {
+			picture = generic_goods_red_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor_from_states = 0.05
+			}
+		}
+
+		AZR_turkish_military_standardization = {
+			picture = focus_generic_befriend_turkey
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+			}
+			modifier = {
+				army_attack_factor = 0.05
+				supply_consumption_factor = -0.10
+			}
+		}
+
+		AZR_joint_turkic_academy_idea = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+
+		AZR_turan_brothers_defense = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				army_core_defence_factor = 0.10
+			}
+		}
+
+		AZR_bulwark_against_bolshevism = {
+			picture = anti_soviet_pact
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+			modifier = {
+				communism_drift = -0.05
+				drift_defence_factor = 0.25
+			}
+		}
+
+		AZR_baku_london_oil_concession_idea = {
+			picture = generic_goods_red_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_oil_factor = 0.10
+				trade_opinion_factor = 0.15
+			}
+		}
+
+		AZR_british_military_mission_idea = {
+			picture = generic_manpower_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				planning_speed = 0.10
+			}
+		}
+
+		AZR_caucasian_air_shield_idea = {
+			picture = generic_air_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				static_anti_air_damage_factor = 0.15
+				air_intercept_efficiency = 0.10
+			}
+		}
+
+		AZR_defend_transcaucasia_idea = {
+			picture = generic_fortify_city
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.10
+				mobilization_speed = 0.10
+			}
+		}
+
+		AZR_daglar_oglu_idea = {
+			picture = generic_war_preparation
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.10
+				acclimatization_cold_climate_gain_factor = 0.15
+			}
+		}
+
+		AZR_caucasian_general_staff_idea = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				max_planning = 0.10
+				army_leader_start_level = 1
+			}
+		}
+
+		# =====================================================================
+		# ECONOMIC INVESTMENT DECISION & EVENT SPIRITS
+		# =====================================================================
+
+		AZR_public_works_output_buff = {
+			picture = generic_build_infrastructure
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+		AZR_munitions_efficiency_buff = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+
+		AZR_technical_schools_research_buff = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+			}
+		}
+
+		AZR_french_engineering_aid = {
+			picture = generic_build_infrastructure
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+			}
+		}
+
+		AZR_fra_construction_boost = {
+			picture = generic_build_infrastructure
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+			}
+		}
+
+		USA_azerbaijan_oil_concession = {
+			picture = generic_goods_red_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.02
+				trade_opinion_factor = 0.10
+			}
+		}
+
+		AZR_usa_investment_return = {
+			picture = generic_goods_red_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+			}
+		}
+	}
+}

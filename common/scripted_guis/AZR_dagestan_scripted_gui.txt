@@ -1,0 +1,15 @@
+scripted_gui = {
+	AZR_dagestan_liberation_decision_ui = {
+		context_type = decision_category
+		window_name = "azr_dagestan_liberation_decision_ui_window"
+
+		properties = {
+			dag_unrest_bar = {
+				frame = AZR_dagestan_unrest
+			}
+			dag_alert_bar = {
+				frame = AZR_nkvd_alert
+			}
+		}
+	}
+}

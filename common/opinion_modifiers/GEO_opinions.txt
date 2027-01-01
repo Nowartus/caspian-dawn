@@ -1,0 +1,23 @@
+opinion_modifiers = {
+	GEO_baku_batumi_accord = {
+		value = 50
+	}
+
+	GEO_tbilisi_peace_mediation = {
+		value = 40
+	}
+
+	GEO_caucasian_brotherhood = {
+		value = 60
+	}
+
+	GEO_german_military_mission = {
+		value = 40
+	}
+
+	GEO_rejected_ultimatum = {
+		value = -50
+		decay = 0.5
+		trade = no
+	}
+}

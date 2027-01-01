@@ -1,0 +1,47 @@
+add_namespace = azr_dagestan
+
+# 1. Proclamation of the Democratic Republic of Dagestan under Heydar Bammate
+country_event = {
+	id = azr_dagestan.1
+	title = azr_dagestan.1.t
+	desc = azr_dagestan.1.d
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dagestan.1.a
+		add_political_power = 50
+		add_war_support = 0.05
+	}
+}
+
+# 2. Heydar Bammate & Dagestan Liberation Council Opens in Baku
+country_event = {
+	id = azr_dagestan.2
+	title = azr_dagestan.2.t
+	desc = azr_dagestan.2.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dagestan.2.a
+		add_political_power = 25
+	}
+}
+
+# 10. Soviet NKVD Sweeps Dagestani Villages
+country_event = {
+	id = azr_dagestan.10
+	title = azr_dagestan.10.t
+	desc = azr_dagestan.10.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dagestan.10.a
+		add_war_support = -0.02
+	}
+}

@@ -1,0 +1,15 @@
+characters = {
+	SWC_Ibrahim_Bey_Jahangirzade = {
+		name = SWC_Ibrahim_Bey_Jahangirzade
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SWC/jahangirzade_SWC_Leader.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+	}
+}

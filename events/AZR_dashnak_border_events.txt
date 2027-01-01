@@ -1,0 +1,128 @@
+add_namespace = azr_dashnak
+
+# Nakhchivan Border Conflict (1023 vs 1014)
+country_event = {
+	id = azr_dashnak.1
+	title = azr_dashnak.1.t
+	desc = azr_dashnak.1.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dashnak.1.a
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 1014
+				num_provinces = 2
+			}
+			defender = {
+				state = 1023
+				num_provinces = 2
+				on_win = azr_dashnak.3
+				on_lose = azr_dashnak.4
+				on_cancel = azr_dashnak.5
+			}
+		}
+	}
+}
+
+# Karabakh Border Conflict (997 vs 1019)
+country_event = {
+	id = azr_dashnak.2
+	title = azr_dashnak.2.t
+	desc = azr_dashnak.2.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dashnak.2.a
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 1019
+				num_provinces = 2
+			}
+			defender = {
+				state = 997
+				num_provinces = 2
+				on_win = azr_dashnak.3
+				on_lose = azr_dashnak.4
+				on_cancel = azr_dashnak.5
+			}
+		}
+	}
+}
+
+# Azerbaijan Won Border Conflict - Nothing happens
+country_event = {
+	id = azr_dashnak.3
+	title = azr_dashnak.3.t
+	desc = azr_dashnak.3.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dashnak.3.a
+	}
+}
+
+# Azerbaijan Lost Border Conflict - -1% stability
+country_event = {
+	id = azr_dashnak.4
+	title = azr_dashnak.4.t
+	desc = azr_dashnak.4.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dashnak.4.a
+		add_stability = -0.01
+	}
+}
+
+# Border Conflict Cancelled
+country_event = {
+	id = azr_dashnak.5
+	title = azr_dashnak.5.t
+	desc = azr_dashnak.5.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dashnak.5.a
+	}
+}
+
+# Qazax-Tovuz Border Conflict (936 vs 961)
+country_event = {
+	id = azr_dashnak.6
+	title = azr_dashnak.6.t
+	desc = azr_dashnak.6.d
+	picture = GFX_report_event_soldiers_marching
+
+	is_triggered_only = yes
+
+	option = {
+		name = azr_dashnak.6.a
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 961
+				num_provinces = 2
+			}
+			defender = {
+				state = 936
+				num_provinces = 2
+				on_win = azr_dashnak.3
+				on_lose = azr_dashnak.4
+				on_cancel = azr_dashnak.5
+			}
+		}
+	}
+}

@@ -1,0 +1,148 @@
+AZR_safavid_ideological_balance = {
+	initial_value = 0.0
+	left_side = AZR_bop_legalism_side
+	right_side = AZR_bop_mysticism_side
+	decision_category = AZR_safavid_bop_category
+
+	range = {
+		id = AZR_bop_balanced_crown
+		min = -0.10
+		max = 0.10
+		modifier = {
+			research_speed_factor = 0.02
+			army_attack_factor = 0.03
+			army_defence_factor = 0.03
+			recruitable_population_factor = 0.005
+		}
+	}
+
+	# Left Side: LEGALISM (-100% to -10%)
+	side = {
+		id = AZR_bop_legalism_side
+		icon = GFX_bop_AZR_legalism_side
+
+		range = {
+			id = AZR_bop_codified_order
+			min = -0.30
+			max = -0.10
+			modifier = {
+				research_speed_factor = 0.05
+				production_speed_radar_station_factor = 0.10
+				production_speed_anti_air_building_factor = 0.10
+			}
+		}
+
+		range = {
+			id = AZR_bop_juridical_ascendancy
+			min = -0.60
+			max = -0.30
+			modifier = {
+				research_speed_factor = 0.10
+				army_armor_attack_factor = 0.08
+				army_armor_defence_factor = 0.08
+				air_superiority_efficiency = 0.08
+				air_mission_efficiency = 0.08
+				production_speed_radar_station_factor = 0.20
+				production_speed_anti_air_building_factor = 0.20
+			}
+		}
+
+		range = {
+			id = AZR_bop_high_legalist_dominance
+			min = -0.85
+			max = -0.60
+			modifier = {
+				research_speed_factor = 0.15
+				army_armor_attack_factor = 0.12
+				army_armor_defence_factor = 0.12
+				air_attack_factor = 0.12
+				air_defence_factor = 0.12
+				production_speed_radar_station_factor = 0.30
+				production_speed_anti_air_building_factor = 0.30
+			}
+		}
+
+		range = {
+			id = AZR_bop_supreme_law_technocracy
+			min = -1.0
+			max = -0.85
+			modifier = {
+				research_speed_factor = 0.25
+				army_armor_attack_factor = 0.20
+				army_armor_defence_factor = 0.20
+				air_superiority_efficiency = 0.15
+				air_attack_factor = 0.15
+				air_agility_factor = 0.15
+				production_speed_radar_station_factor = 0.50
+				production_speed_anti_air_building_factor = 0.50
+				political_power_gain = 0.15
+				stability_factor = 0.10
+			}
+		}
+	}
+
+	# Right Side: MYSTICISM (+10% to +100%)
+	side = {
+		id = AZR_bop_mysticism_side
+		icon = GFX_bop_AZR_mysticism_side
+
+		range = {
+			id = AZR_bop_awakenings_of_tariqa
+			min = 0.10
+			max = 0.30
+			modifier = {
+				recruitable_population_factor = 0.015
+				dig_in_speed_factor = 0.10
+				max_dig_in_factor = 0.10
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+				research_speed_factor = -0.05
+			}
+		}
+
+		range = {
+			id = AZR_bop_qizilbash_zealousness
+			min = 0.30
+			max = 0.60
+			modifier = {
+				recruitable_population_factor = 0.03
+				max_dig_in_factor = 0.20
+				dig_in_speed_factor = 0.15
+				army_infantry_attack_factor = 0.10
+				army_infantry_defence_factor = 0.10
+				research_speed_factor = -0.10
+			}
+		}
+
+		range = {
+			id = AZR_bop_radical_sufi_surge
+			min = 0.60
+			max = 0.85
+			modifier = {
+				recruitable_population_factor = 0.05
+				max_dig_in_factor = 0.30
+				dig_in_speed_factor = 0.25
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.15
+				army_org_regain = 0.10
+				research_speed_factor = -0.15
+				stability_factor = -0.05
+			}
+		}
+
+		range = {
+			id = AZR_bop_radical_qizilbash_apotheosis
+			min = 0.85
+			max = 1.0
+			modifier = {
+				recruitable_population_factor = 0.08
+				max_dig_in_factor = 0.45
+				dig_in_speed_factor = 0.35
+				army_infantry_attack_factor = 0.20
+				army_infantry_defence_factor = 0.20
+				army_org_regain = 0.15
+				research_speed_factor = -0.25
+			}
+		}
+	}
+}

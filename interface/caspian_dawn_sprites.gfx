@@ -1,0 +1,633 @@
+spriteTypes = {
+
+	# =====================================================================
+	# NATIONAL SPIRIT (IDEA) ICONS
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_idea_arm_soviet_support"
+		texturefile = "gfx/interface/ideas/arm_soviet_support.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_AZR_arm_win_azer"
+		texturefile = "gfx/interface/ideas/AZR_arm_win_azer.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_atamalibeyov_abbas"
+		texturefile = "gfx/interface/ideas/azr_atamalibeyov_abbas.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_ban_soviet"
+		texturefile = "gfx/interface/ideas/azr_ban_soviet.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_communist_increase"
+		texturefile = "gfx/interface/ideas/azr_communist_increase.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_communist_party"
+		texturefile = "gfx/interface/ideas/idea_azr_communist_party.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_AZR_idea_liberty_loans"
+		texturefile = "gfx/interface/ideas/AZR_idea_liberty_loans.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_non_increase_idea"
+		texturefile = "gfx/interface/ideas/azr_non_increase_idea.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_political_crisis"
+		texturefile = "gfx/interface/ideas/azr_political_crisis.dds"
+	}
+
+	# =====================================================================
+	# EVENT PICTURES
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_news_event_azr_caspian_cake"
+		texturefile = "gfx/event_pictures/azr_caspian_cake.dds"
+	}
+
+	spriteType = {
+		name = "GFX_news_event_azr_fascist"
+		texturefile = "gfx/event_pictures/news_event_azr_fascist.dds"
+	}
+
+	spriteType = {
+		name = "GFX_news_event_azr_mammad_school"
+		texturefile = "gfx/event_pictures/azr_mammad_school.dds"
+	}
+
+	spriteType = {
+		name = "GFX_news_event_azr_pasha_swords"
+		texturefile = "gfx/event_pictures/azr_pasha_swords.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_azr_kremlin_handshake"
+		texturefile = "gfx/event_pictures/azr_kremlin_handshake.dds"
+	}
+
+	# =====================================================================
+	# COUNTRY-SPECIFIC IDEOLOGY ICONS (AZERBAIJAN FASCISM)
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_ideology_AZR_fascism_group"
+		texturefile = "gfx/interface/ideologies/azr_legion.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_AZR_nazism"
+		texturefile = "gfx/interface/ideologies/azr_legion.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_AZR_fascism_fascism_group"
+		texturefile = "gfx/interface/ideologies/azr_legion.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_AZR_fascism_nazism"
+		texturefile = "gfx/interface/ideologies/azr_legion.dds"
+	}
+
+	# =====================================================================
+	# LEADER PORTRAIT SPRITES
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_fatali_khoski_AZR"
+		texturefile = "gfx/leaders/AZR/fatali_khoski_AZR_Leader.dds"
+	}
+
+	spriteType = {
+		name = "GFX_qara_bey_qarabeyov_AZR"
+		texturefile = "gfx/leaders/AZR/qara_bey_qarabeyov_AZR_Leader.dds"
+	}
+
+	spriteType = {
+		name = "GFX_alimardan_topchubashov_AZR"
+		texturefile = "gfx/leaders/AZR/alimardan_topchubashov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_mirza_bala_mammadzade_AZR"
+		texturefile = "gfx/leaders/AZR/mirza_bala_mammadzade_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_mustafa_topchubashov_AZR"
+		texturefile = "gfx/leaders/AZR/mustafa_topchubashov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_uzeyir_hajibeyov_AZR"
+		texturefile = "gfx/leaders/AZR/uzeyir_hajibeyov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_xosrov_sultanov_AZR"
+		texturefile = "gfx/leaders/AZR/xosrov_sultanov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_teymur_novruzov_AZR"
+		texturefile = "gfx/leaders/AZR/teymur_novruzov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_samad_mehmandarov_AZR"
+		texturefile = "gfx/leaders/AZR/samad_mehmandarov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_nuru_pasha_AZR"
+		texturefile = "gfx/leaders/AZR/nuru_pasha_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_enver_pasha_AZR"
+		texturefile = "gfx/leaders/AZR/enver_pasha_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ibrahim_usubov_AZR"
+		texturefile = "gfx/leaders/AZR/ibrahim_usubov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_heyder_emioglu_AZR"
+		texturefile = "gfx/leaders/AZR/heyder_emioglu_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_huseyn_naxchivanski_AZR"
+		texturefile = "gfx/leaders/AZR/huseyn_naxchivanski_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_hebib_selimov_AZR"
+		texturefile = "gfx/leaders/AZR/hebib_selimov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_firudin_vezirov_AZR"
+		texturefile = "gfx/leaders/AZR/firudin_vezirov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_esed_talishkhanov_AZR"
+		texturefile = "gfx/leaders/AZR/esed_talishkhanov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_eliyar_hashimbeyov_AZR"
+		texturefile = "gfx/leaders/AZR/eliyar_hashimbeyov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_eliaga_sixlinski_AZR"
+		texturefile = "gfx/leaders/AZR/eliaga_sixlinski_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ebdulhemid_qaytabasi_AZR"
+		texturefile = "gfx/leaders/AZR/ebdulhemid_qaytabasi_AZR.dds"
+	}
+
+	# =====================================================================
+	# ARMENIA (ARM) HISTORICAL PORTRAIT SPRITES
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_portrait_ARM_hovhannes_kajaznuni"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_hovhannes_kajaznuni.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ARM_alexander_khatisian"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_alexander_khatisian.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ARM_khoren_i"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_khoren_i.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ARM_grigor_harutyunyan"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_grigor_harutyunyan.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ARM_aghasi_khanjian"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_aghasi_khanjian.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ARM_drastamat_kanayan"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_drastamat_kanayan.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ARM_ivan_bagramyan"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_ivan_bagramyan.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ARM_garegin_nzhdeh"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_garegin_nzhdeh.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ARM_hamazasp_babadzhanyan"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_hamazasp_babadzhanyan.dds"
+	}
+
+	# =====================================================================
+	# GEORGIA (GEO) HISTORICAL PORTRAIT SPRITES
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_portrait_GEO_noe_zhordania"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_noe_zhordania.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_GEO_george_bagration_mukhrani"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_george_bagration_mukhrani.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_GEO_kakutsa_cholokashvili"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_kakutsa_cholokashvili.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_GEO_kandid_charkviani"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_kandid_charkviani.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_GEO_lavrentiy_beria"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_lavrentiy_beria.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_GEO_shalva_maglakelidze"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_shalva_maglakelidze.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_GEO_giorgi_kvinitadze"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_giorgi_kvinitadze.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_GEO_konstantine_leselidze"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_konstantine_leselidze.dds"
+	}
+
+	# =====================================================================
+	# SAFAVID IDEA & BALANCE OF POWER SPRITES
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_idea_azr_saf_red_caps"
+		texturefile = "gfx/interface/ideas/azr_saf_red_caps.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_saf_vanguard_shah"
+		texturefile = "gfx/interface/ideas/azr_saf_vanguard_shah.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_saf_rebuilt_dynasty"
+		texturefile = "gfx/interface/ideas/azr_saf_rebuilt_dynasty.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_saf_persian_unrest"
+		texturefile = "gfx/interface/ideas/azr_saf_persian_unrest.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_saf_dunyavi"
+		texturefile = "gfx/interface/ideas/azr_saf_dunyavi.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_saf_ahl_al_bayt"
+		texturefile = "gfx/interface/ideas/azr_saf_ahl_al_bayt.dds"
+	}
+
+	spriteType = {
+		name = "GFX_bop_AZR_legalism_side"
+		texturefile = "gfx/interface/bop/bop_AZR_legalism_side.dds"
+	}
+
+	spriteType = {
+		name = "GFX_bop_AZR_mysticism_side"
+		texturefile = "gfx/interface/bop/bop_AZR_mysticism_side.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ABK_nestor_lakoba"
+		texturefile = "gfx/leaders/ABK/portrait_ABK_nestor_lakoba.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ABK_alexander_shervashidze"
+		texturefile = "gfx/leaders/ABK/portrait_ABK_alexander_shervashidze.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ABK_samson_chanba"
+		texturefile = "gfx/leaders/ABK/portrait_ABK_samson_chanba.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_geo_fragile_coalition"
+		texturefile = "gfx/interface/ideas/geo_fragile_coalition.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_azr_safavid_mobilization"
+		texturefile = "gfx/event_pictures/azr_safavid_mobilization.dds"
+	}
+
+	spriteType = {
+		name = "GFX_news_event_azr_safavid_jihad_news"
+		texturefile = "gfx/event_pictures/azr_safavid_jihad_news.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_azneft"
+		texturefile = "gfx/interface/ideas/azr_azneft.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_baku_steel"
+		texturefile = "gfx/interface/ideas/azr_baku_steel.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_ganja_arsenal"
+		texturefile = "gfx/interface/ideas/azr_ganja_arsenal.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_baku_aviation"
+		texturefile = "gfx/interface/ideas/azr_baku_aviation.dds"
+	}
+
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_azr"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_azr.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_operative_mixaylo_AZR"
+		texturefile = "gfx/leaders/AZR/operative_mixaylo_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_operative_haydar_aliyev_AZR"
+		texturefile = "gfx/leaders/AZR/operative_haydar_aliyev_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_rasulzade"
+		texturefile = "gfx/interface/ideas/adv_azr_rasulzade.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_alimardan"
+		texturefile = "gfx/interface/ideas/adv_azr_alimardan.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_mirza_bala"
+		texturefile = "gfx/interface/ideas/adv_azr_mirza_bala.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_mustafa"
+		texturefile = "gfx/interface/ideas/adv_azr_mustafa.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_uzeyir"
+		texturefile = "gfx/interface/ideas/adv_azr_uzeyir.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_abk_nestor"
+		texturefile = "gfx/interface/ideas/adv_abk_nestor.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_abk_samson"
+		texturefile = "gfx/interface/ideas/adv_abk_samson.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_yusif"
+		texturefile = "gfx/interface/ideas/adv_azr_yusif.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_sixlinski"
+		texturefile = "gfx/interface/ideas/adv_azr_sixlinski.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_naxchivanski"
+		texturefile = "gfx/interface/ideas/adv_azr_naxchivanski.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_usubov"
+		texturefile = "gfx/interface/ideas/adv_azr_usubov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_vezirov"
+		texturefile = "gfx/interface/ideas/adv_azr_vezirov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_hashimbeyov"
+		texturefile = "gfx/interface/ideas/adv_azr_hashimbeyov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_novruzov"
+		texturefile = "gfx/interface/ideas/adv_azr_novruzov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_mehmandarov"
+		texturefile = "gfx/interface/ideas/adv_azr_mehmandarov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_aslanov"
+		texturefile = "gfx/interface/ideas/adv_azr_aslanov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_mio_azr_quru_qosunlari"
+		texturefile = "gfx/interface/ideas/mio_azr_quru_qosunlari.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_mio_azr_hhm_hhq"
+		texturefile = "gfx/interface/ideas/mio_azr_hhm_hhq.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_mio_azr_hdq"
+		texturefile = "gfx/interface/ideas/mio_azr_hdq.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_mio_azr_khazar"
+		texturefile = "gfx/interface/ideas/mio_azr_khazar.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_mio_azr_zirehli"
+		texturefile = "gfx/interface/ideas/mio_azr_zirehli.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_mio_azr_artileriya"
+		texturefile = "gfx/interface/ideas/mio_azr_artileriya.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_qayibov"
+		texturefile = "gfx/interface/ideas/adv_azr_qayibov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_leyla"
+		texturefile = "gfx/interface/ideas/adv_azr_leyla.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_israfil"
+		texturefile = "gfx/interface/ideas/adv_azr_israfil.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_qazanfar"
+		texturefile = "gfx/interface/ideas/adv_azr_qazanfar.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_khidir"
+		texturefile = "gfx/interface/ideas/adv_azr_khidir.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_emioglu"
+		texturefile = "gfx/interface/ideas/adv_azr_emioglu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_adv_azr_mushfig"
+		texturefile = "gfx/interface/ideas/adv_azr_mushfig.dds"
+	}
+
+	spriteType = {
+		name = "GFX_operative_ehmediyye_cebrayilov_AZR"
+		texturefile = "gfx/leaders/AZR/operative_ehmediyye_cebrayilov_AZR.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_intel_arm_unrest"
+		texturefile = "gfx/interface/ideas/azr_intel_arm_unrest.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_intel_swc_struggle"
+		texturefile = "gfx/interface/ideas/azr_intel_swc_struggle.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_intel_per_unrest"
+		texturefile = "gfx/interface/ideas/azr_intel_per_unrest.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_azr_intel_tbz_war"
+		texturefile = "gfx/interface/ideas/azr_intel_tbz_war.dds"
+	}
+
+	# =====================================================================
+	# SOUTH AZERBAIJAN (21 AZER) UPRISING COMMAND DASHBOARD
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_guney_dashboard_bg"
+		texturefile = "gfx/interface/decisions/guney_dashboard_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_guney_pishavari_card"
+		texturefile = "gfx/interface/decisions/guney_pishavari_card.dds"
+	}
+
+	# =====================================================================
+	# DAGESTAN (DAG) LIBERATION DASHBOARD & LEADER PORTRAIT
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_portrait_DAG_heydar_bammate"
+		texturefile = "gfx/leaders/DAG/portrait_DAG_heydar_bammate.dds"
+	}
+
+	spriteType = {
+		name = "GFX_dagestan_bammate_card"
+		texturefile = "gfx/interface/decisions/dagestan_bammate_card.dds"
+	}
+
+	progressbartype = {
+		name = "GFX_guney_unrest_progressbar"
+		color = { 0.8 0.2 0.15 }
+		colortwo = { 0.1 0.1 0.1 }
+		textureFile1 = "gfx/interface/decisions/guney_bar_unrest.dds"
+		textureFile2 = "gfx/interface/decisions/guney_bar_bg.dds"
+		size = { x = 320 y = 20 }
+		effectFile = "gfx/FX/progress.lua"
+		horizontal = yes
+		steps = 100
+	}
+
+	progressbartype = {
+		name = "GFX_guney_alert_progressbar"
+		color = { 0.85 0.6 0.15 }
+		colortwo = { 0.1 0.1 0.1 }
+		textureFile1 = "gfx/interface/decisions/guney_bar_alert.dds"
+		textureFile2 = "gfx/interface/decisions/guney_bar_bg.dds"
+		size = { x = 320 y = 20 }
+		effectFile = "gfx/FX/progress.lua"
+		horizontal = yes
+		steps = 100
+	}
+}

@@ -1,0 +1,72 @@
+GEO_INF_01 = {
+	name = "Infantry Divisions"
+
+	for_countries = { GEO }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "%d. Georgian Rifle Division"
+
+	ordered = {
+		1 = { "%dst Georgian Rifle Division" }
+		2 = { "%dnd Georgian Rifle Division" }
+		3 = { "%drd Georgian Rifle Division" }
+		4 = { "%dth Georgian Rifle Division" }
+		5 = { "%dth Georgian Rifle Division" }
+		6 = { "%dth Georgian Rifle Division" }
+		7 = { "%dth Georgian Rifle Division" }
+		8 = { "%dth Georgian Rifle Division" }
+		9 = { "%dth Georgian Rifle Division" }
+		10 = { "%dth Georgian Rifle Division" }
+		11 = { "%dth Georgian Rifle Division" }
+		12 = { "%dth Georgian Rifle Division" }
+		13 = { "%dth Georgian Rifle Division" }
+		14 = { "%dth Georgian Rifle Division" }
+		15 = { "%dth Georgian Rifle Division" }
+	}
+}
+
+GEO_MNT_01 = {
+	name = "Mountain Divisions"
+
+	for_countries = { GEO }
+
+	can_use = { always = yes }
+
+	division_types = { "mountaineers" }
+
+	fallback_name = "%d. Georgian Mountain Division"
+
+	ordered = {
+		1 = { "%dst Georgian Mountain Division" }
+		2 = { "%dnd Georgian Mountain Division" }
+		3 = { "%drd Georgian Mountain Division" }
+		4 = { "%dth Georgian Mountain Division" }
+		5 = { "%dth Georgian Mountain Division" }
+		6 = { "%dth Georgian Mountain Division" }
+		7 = { "%dth Georgian Mountain Division" }
+		8 = { "%dth Georgian Mountain Division" }
+	}
+}
+
+GEO_CAV_01 = {
+	name = "Cavalry Divisions"
+
+	for_countries = { GEO }
+
+	can_use = { always = yes }
+
+	division_types = { "cavalry" }
+
+	fallback_name = "%d. Georgian Cavalry Division"
+
+	ordered = {
+		1 = { "%dst Georgian Cavalry Division" }
+		2 = { "%dnd Georgian Cavalry Division" }
+		3 = { "%drd Georgian Cavalry Division" }
+		4 = { "%dth Georgian Cavalry Division" }
+		5 = { "%dth Georgian Cavalry Division" }
+	}
+}

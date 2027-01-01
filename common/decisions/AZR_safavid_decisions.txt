@@ -1,0 +1,243 @@
+AZR_safavid_restoration_category = {
+
+	AZR_form_the_safavid_empire = {
+		icon = generic_form_nation
+		fire_only_once = yes
+
+		available = {
+			has_political_power > 599
+			NOT = { has_country_flag = AZR_safavid_empire_formed_flag }
+			is_subject = no
+			controls_state = 2292
+			controls_state = 2265
+			controls_state = 2290
+			all_state = {
+				OR = {
+					NOT = { is_core_of = PER }
+					is_controlled_by = ROOT
+				}
+			}
+		}
+
+		visible = {
+			has_completed_focus = AZR_march_for_safavid_restoration
+			NOT = { has_country_flag = AZR_safavid_empire_formed_flag }
+		}
+
+		ai_will_do = { factor = 100 }
+
+		complete_effect = {
+			add_political_power = -600
+			set_country_flag = AZR_safavid_empire_formed_flag
+			set_cosmetic_tag = AZR_SAFAVID
+			add_ideas = AZR_rebuilt_safavid_dynasty
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = AZR
+						is_core_of = ARM
+						is_core_of = GEO
+						is_core_of = ABK
+						is_core_of = PER
+					}
+				}
+				add_core_of = ROOT
+			}
+		}
+	}
+}
+
+AZR_persian_state_management_category = {
+
+	AZR_persian_unrest_escalation_mission = {
+		icon = faction_tur_kurdish
+		days_mission_timeout = 90
+		fire_only_once = yes
+		is_good = no
+		activation = {
+			has_idea = AZR_persian_unrest
+		}
+		available = {
+			NOT = { has_idea = AZR_persian_unrest }
+		}
+		cancel_trigger = {
+			NOT = { has_idea = AZR_persian_unrest }
+		}
+		timeout_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					OR = {
+						is_core_of = PER
+					}
+				}
+				add_resistance = 10
+				add_compliance = -5
+			}
+			country_event = { id = azr_safavid.8 days = 1 }
+		}
+	}
+
+	AZR_counter_rebels_persian = {
+		icon = faction_tur_kurdish
+		available = {
+			NOT = { has_country_flag = AZR_recently_targeted_persian_flag }
+			command_power > 14.9
+			any_controlled_state = {
+				OR = { is_core_of = PER }
+			}
+		}
+		cost = 0
+		complete_effect = {
+			add_command_power = -15
+			set_country_flag = {
+				flag = AZR_recently_targeted_persian_flag
+				value = 1
+				days = 30
+			}
+			random_list = {
+				60 = {
+					random_owned_controlled_state = {
+						limit = { OR = { is_core_of = PER } }
+						add_compliance = 10
+						add_resistance = -15
+					}
+					country_event = { id = azr_safavid.7 days = 1 }
+				}
+				40 = {
+					add_stability = -0.05
+					random_owned_controlled_state = {
+						limit = { OR = { is_core_of = PER } }
+						add_compliance = -5
+						add_resistance = 10
+					}
+					country_event = { id = azr_safavid.8 days = 1 }
+				}
+			}
+		}
+	}
+
+	AZR_suppress_clerical_agitation = {
+		icon = generic_oppression
+		days_re_enable = 45
+		available = {
+			command_power > 24.9
+		}
+		cost = 0
+		complete_effect = {
+			add_command_power = -25
+			every_controlled_state = {
+				limit = { OR = { is_core_of = PER } }
+				add_resistance = -10
+				add_compliance = 5
+			}
+		}
+	}
+
+	AZR_enforce_baku_integration = {
+		icon = generic_political_discourse
+		days_re_enable = 60
+		available = {
+			command_power > 19.9
+			has_political_power > 24
+		}
+		cost = 25
+		complete_effect = {
+			add_command_power = -20
+			every_controlled_state = {
+				limit = { OR = { is_core_of = PER } }
+				add_compliance = 8
+				add_resistance = -8
+			}
+		}
+	}
+}
+
+AZR_safavid_bop_category = {
+
+	# --- LEGALISM (LEFT) ---
+	AZR_bop_codify_ardabil_edicts = {
+		icon = generic_political_discourse
+		cost = 50
+		days_re_enable = 60
+		complete_effect = {
+			add_power_balance_value = { id = AZR_safavid_ideological_balance value = -0.15 }
+			add_stability = 0.05
+		}
+	}
+
+	AZR_bop_high_divan_clerks = {
+		icon = generic_industry
+		cost = 65
+		days_re_enable = 90
+		available = { command_power > 19.9 }
+		complete_effect = {
+			add_command_power = -20
+			add_power_balance_value = { id = AZR_safavid_ideological_balance value = -0.20 }
+		}
+	}
+
+	AZR_bop_tabriz_observatory = {
+		icon = generic_research
+		cost = 75
+		days_re_enable = 90
+		complete_effect = {
+			add_power_balance_value = { id = AZR_safavid_ideological_balance value = -0.20 }
+		}
+	}
+
+	AZR_bop_purge_frontier_begs = {
+		icon = generic_military
+		cost = 60
+		days_re_enable = 75
+		available = { command_power > 24.9 }
+		complete_effect = {
+			add_command_power = -25
+			add_power_balance_value = { id = AZR_safavid_ideological_balance value = -0.25 }
+			add_stability = 0.08
+		}
+	}
+
+	# --- MYSTICISM (RIGHT) ---
+	AZR_bop_kindle_qizilbash_flame = {
+		icon = generic_military
+		cost = 50
+		days_re_enable = 60
+		complete_effect = {
+			add_power_balance_value = { id = AZR_safavid_ideological_balance value = 0.15 }
+			add_war_support = 0.08
+		}
+	}
+
+	AZR_bop_summon_dervishes = {
+		icon = generic_political_discourse
+		cost = 60
+		days_re_enable = 75
+		available = { command_power > 19.9 }
+		complete_effect = {
+			add_command_power = -20
+			add_power_balance_value = { id = AZR_safavid_ideological_balance value = 0.20 }
+		}
+	}
+
+	AZR_bop_vow_fedai_vanguard = {
+		icon = generic_military
+		cost = 70
+		days_re_enable = 90
+		available = { command_power > 29.9 }
+		complete_effect = {
+			add_command_power = -30
+			add_power_balance_value = { id = AZR_safavid_ideological_balance value = 0.20 }
+		}
+	}
+
+	AZR_bop_ecstasy_shah_ismail = {
+		icon = generic_nationalism
+		cost = 80
+		days_re_enable = 90
+		available = { command_power > 24.9 }
+		complete_effect = {
+			add_command_power = -25
+			add_power_balance_value = { id = AZR_safavid_ideological_balance value = 0.25 }
+		}
+	}
+}

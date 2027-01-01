@@ -1,0 +1,208 @@
+characters = {
+
+	# =========================================================================
+	# COUNTRY LEADERS
+	# =========================================================================
+
+	GEO_Noe_Zhordania = {
+		name = GEO_Noe_Zhordania
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GEO/portrait_GEO_noe_zhordania.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = { GEO_patriarch_of_social_democracy }
+			expire = "1965.1.1.1"
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = GEO_noe_zhordania_adv
+			allowed = { original_tag = GEO }
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.05
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	GEO_George_Bagration_Mukhrani = {
+		name = GEO_George_Bagration_Mukhrani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GEO/portrait_GEO_george_bagration_mukhrani.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GEO_bagrationi_adv
+			allowed = { original_tag = GEO }
+			modifier = {
+				consumer_goods_factor = -0.05
+				war_support_factor = 0.05
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	GEO_Kakutsa_Cholokashvili = {
+		name = GEO_Kakutsa_Cholokashvili
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GEO/portrait_GEO_kakutsa_cholokashvili.dds"
+			}
+			army = {
+				large = "gfx/leaders/GEO/portrait_GEO_kakutsa_cholokashvili.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+		corps_commander = {
+			traits = { trait_mountaineer cavalry_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	GEO_Kandid_Charkviani = {
+		name = GEO_Kandid_Charkviani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GEO/portrait_GEO_kandid_charkviani.dds"
+			}
+		}
+	}
+
+	GEO_Lavrentiy_Beria = {
+		name = GEO_Lavrentiy_Beria
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GEO/portrait_GEO_lavrentiy_beria.dds"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { GEO_caucasian_apparatchik }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	GEO_Shalva_Maglakelidze = {
+		name = GEO_Shalva_Maglakelidze
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GEO/portrait_GEO_shalva_maglakelidze.dds"
+			}
+			army = {
+				large = "gfx/leaders/GEO/portrait_GEO_shalva_maglakelidze.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { GEO_legion_general }
+			expire = "1965.1.1.1"
+		}
+		corps_commander = {
+			traits = { career_officer infantry_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+			advisor = {
+			slot = high_command
+			idea_token = GEO_maglakelidze_adv
+			ledger = army
+			allowed = { original_tag = GEO }
+			modifier = {
+				conscription_factor = 0.05
+				army_infantry_defence_factor = 0.08
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	# =========================================================================
+	# FIELD MARSHALS & CORPS COMMANDERS
+	# =========================================================================
+
+	GEO_Giorgi_Kvinitadze = {
+		name = GEO_Giorgi_Kvinitadze
+		portraits = {
+			army = {
+				large = "gfx/leaders/GEO/portrait_GEO_giorgi_kvinitadze.dds"
+			}
+		}
+		field_marshal = {
+			traits = { old_guard brilliant_strategist defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = army_chief
+			idea_token = GEO_kvinitadze_adv
+			ledger = army
+			allowed = { original_tag = GEO }
+			modifier = {
+				army_org_factor = 0.08
+				army_defence_factor = 0.08
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	GEO_Konstantine_Leselidze = {
+		name = GEO_Konstantine_Leselidze
+		portraits = {
+			army = {
+				large = "gfx/leaders/GEO/portrait_GEO_konstantine_leselidze.dds"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_leader trait_mountaineer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+			advisor = {
+			slot = high_command
+			idea_token = GEO_leselidze_adv
+			ledger = army
+			allowed = { original_tag = GEO }
+			modifier = {
+				army_attack_factor = 0.08
+				army_infantry_attack_factor = 0.08
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	# Kept for vanilla WUW_Hungary.txt event compatibility
+	GEO_ioseb_jughashvili = {
+		name = GEO_ioseb_jughashvili
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_Europe_Generic_3"
+			}
+		}
+	}
+}

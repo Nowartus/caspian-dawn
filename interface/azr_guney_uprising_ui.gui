@@ -1,0 +1,108 @@
+guiTypes = {
+	containerWindowType = {
+		name = "azr_guney_uprising_decision_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 504 height = 286 }
+
+		iconType = {
+			name = "guney_dashboard_bg"
+			spriteType = "GFX_guney_dashboard_bg"
+			position = { x = 4 y = 4 }
+			pdx_tooltip = "AZR_GUNEY_DASHBOARD_TT"
+		}
+
+		instantTextBoxType = {
+			name = "guney_header_title"
+			position = { x = 14 y = 12 }
+			font = "hoi_18mbs"
+			text = "AZR_GUNEY_HEADER_TITLE"
+			format = center
+			maxWidth = 476
+			maxHeight = 24
+		}
+
+		iconType = {
+			name = "pishavari_portrait_card"
+			spriteType = "GFX_guney_pishavari_card"
+			position = { x = 20 y = 54 }
+			pdx_tooltip = "AZR_GUNEY_PISHAVARI_TT"
+		}
+
+		instantTextBoxType = {
+			name = "unrest_label_text"
+			position = { x = 150 y = 54 }
+			font = "hoi_16mbs"
+			text = "AZR_GUNEY_UNREST_LABEL"
+			format = left
+			maxWidth = 324
+			maxHeight = 20
+			pdx_tooltip = "AZR_GUNEY_UNREST_TT"
+		}
+
+		iconType = {
+			name = "unrest_bar"
+			spriteType = "GFX_guney_unrest_progressbar"
+			position = { x = 150 y = 74 }
+			pdx_tooltip = "AZR_GUNEY_UNREST_TT"
+		}
+
+		instantTextBoxType = {
+			name = "alert_label_text"
+			position = { x = 150 y = 102 }
+			font = "hoi_16mbs"
+			text = "AZR_GUNEY_ALERT_LABEL"
+			format = left
+			maxWidth = 324
+			maxHeight = 20
+			pdx_tooltip = "AZR_GUNEY_ALERT_TT"
+		}
+
+		iconType = {
+			name = "alert_bar"
+			spriteType = "GFX_guney_alert_progressbar"
+			position = { x = 150 y = 122 }
+			pdx_tooltip = "AZR_GUNEY_ALERT_TT"
+		}
+
+		instantTextBoxType = {
+			name = "armory_status_text"
+			position = { x = 150 y = 150 }
+			font = "hoi_16mbs"
+			text = "AZR_GUNEY_ARMORY_STATUS"
+			format = left
+			maxWidth = 324
+			maxHeight = 22
+			pdx_tooltip = "AZR_GUNEY_ARMORY_TT"
+		}
+
+		instantTextBoxType = {
+			name = "phase_status_text"
+			position = { x = 150 y = 174 }
+			font = "hoi_16mbs"
+			text = "AZR_GUNEY_PHASE_STATUS"
+			format = left
+			maxWidth = 324
+			maxHeight = 22
+		}
+
+		instantTextBoxType = {
+			name = "cells_row_1"
+			position = { x = 22 y = 215 }
+			font = "hoi_16mbs"
+			text = "AZR_GUNEY_CELLS_ROW_1"
+			format = left
+			maxWidth = 460
+			maxHeight = 22
+		}
+
+		instantTextBoxType = {
+			name = "cells_row_2"
+			position = { x = 22 y = 240 }
+			font = "hoi_16mbs"
+			text = "AZR_GUNEY_CELLS_ROW_2"
+			format = left
+			maxWidth = 460
+			maxHeight = 22
+		}
+	}
+}

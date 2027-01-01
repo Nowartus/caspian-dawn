@@ -1,0 +1,11 @@
+AZR_dashnak_border_category = {
+	icon = border_conflicts
+	allowed = {
+		original_tag = AZR
+	}
+	visible = {
+		has_idea = AZR_terrorist_insurgency
+		country_exists = ARM
+		NOT = { has_war_with = ARM }
+	}
+}

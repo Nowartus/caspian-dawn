@@ -1,0 +1,131 @@
+leader_traits = {
+	loyal_dog_of_moscow = {
+		random = no
+		modifier = {
+			political_power_gain = 0.25
+			stability_factor = 0.10
+			consumer_goods_factor = 0.10
+			industrial_capacity_factory = -0.10
+			production_factory_max_efficiency_factor = -0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ARM_architect_of_the_first_republic = {
+		random = no
+		modifier = {
+			stability_factor = 0.05
+			political_power_gain = 0.10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ARM_veteran_diplomat = {
+		random = no
+		modifier = {
+			improve_relations_maintain_cost_factor = -0.50
+			trade_opinion_factor = 0.25
+			political_power_gain = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ARM_catholicos_of_all_armenians = {
+		random = no
+		modifier = {
+			stability_factor = 0.10
+			political_power_gain = 0.10
+			neutrality_drift = 0.02
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ARM_party_industrializer = {
+		random = no
+		modifier = {
+			production_speed_buildings_factor = 0.05
+			stability_factor = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ARM_fedayi_commander = {
+		random = no
+		modifier = {
+			war_support_factor = 0.10
+			army_core_attack_factor = 0.05
+			army_core_defence_factor = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	GEO_patriarch_of_social_democracy = {
+		random = no
+		modifier = {
+			stability_factor = 0.10
+			democratic_drift = 0.02
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	GEO_bagrationi_pretender = {
+		random = no
+		modifier = {
+			stability_factor = 0.05
+			war_support_factor = 0.05
+			political_power_gain = 0.10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	GEO_caucasian_apparatchik = {
+		random = no
+		modifier = {
+			industrial_capacity_factory = 0.05
+			political_power_gain = 0.10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	GEO_legion_general = {
+		random = no
+		modifier = {
+			war_support_factor = 0.10
+			conscription_factor = 0.10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	DAG_statesman_of_the_mountains = {
+		random = no
+		modifier = {
+			stability_factor = 0.10
+			political_power_gain = 0.10
+			democratic_drift = 0.05
+			army_core_defence_factor = 0.10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

@@ -1,0 +1,37 @@
+﻿l_english:
+ # =========================================================================
+ # VANILLA COUNTRY & PARTY NAME OVERRIDES (CAUCASUS)
+ # =========================================================================
+ AZR_fascism:0 "Azerbaijan Legions"
+ AZR_fascism_DEF:0 "the Azerbaijan Legions"
+ AZR_fascism_ADJ:0 "Azerbaijani"
+ AZR_neutrality:0 "Azerbaijan Republic"
+ AZR_neutrality_DEF:0 "the Azerbaijan Republic"
+ AZR_neutrality_ADJ:0 "Azerbaijani"
+ AZR_PASHA:0 "Pashas of Azerbaijan"
+ AZR_PASHA_DEF:0 "the Pashas of Azerbaijan"
+ AZR_PASHA_ADJ:0 "Azerbaijani"
+ AZR_fascism_party:0 "AL"
+ AZR_fascism_party_long:0 "Azerbaijan Legions"
+
+ ARM_democratic_party:0 "ARF"
+ ARM_democratic_party_long:0 "Armenian Revolutionary Federation"
+ ARM_neutrality_party:0 "AND"
+ ARM_neutrality_party_long:0 "Armenian National Delegation"
+ ARM_communism_party:0 "CPA"
+ ARM_communism_party_long:0 "Communist Party of Armenia"
+ ARM_fascism_party:0 "Tseghakron"
+ ARM_fascism_party_long:0 "Tseghakron Movement"
+
+ GEO_democratic_party:0 "SDPG"
+ GEO_democratic_party_long:0 "Social Democratic Party of Georgia"
+ GEO_neutrality_party:0 "Bagrationi"
+ GEO_neutrality_party_long:0 "Royal House of Bagrationi"
+ GEO_communism_party:0 "CPG"
+ GEO_communism_party_long:0 "Communist Party of Georgia"
+ GEO_fascism_party:0 "Tetri Giorgi"
+ GEO_fascism_party_long:0 "Tetri Giorgi"
+
+ VICTORY_POINTS_7318:0 "Xankendi"
+ VICTORY_POINTS_16734:0 "Shusha"
+ VICTORY_POINTS_19223:0 "Gorus"

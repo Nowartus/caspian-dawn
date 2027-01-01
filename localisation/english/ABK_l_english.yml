@@ -1,0 +1,37 @@
+﻿l_english:
+ # =========================================================================
+ # ABKHAZIA (ABK) CHARACTERS, IDEAS & FOCUSES
+ # =========================================================================
+ abkhazia_focus:0 "Abkhazian National Focus"
+ ABK_Alexander_Shervashidze:0 "Alexander Shervashidze"
+ ABK_Nestor_Lakoba:0 "Nestor Lakoba"
+ ABK_Samson_Chanba:0 "Samson Chanba"
+ ABK_Vasily_Lakoba:0 "Vasily Lakoba"
+
+ ABK_black_sea_coastal_autonomy:0 "Black Sea Autonomy"
+ ABK_black_sea_coastal_autonomy_desc:0 "Perched between the Black Sea coast and the high Caucasus, Abkhazia guards its autonomy through local solidarity and rugged terrain."
+ ABK_mountain_bastion:0 "Mountain Bastion of Apsny"
+ ABK_mountain_bastion_desc:0 "Fortified ridges and prepared trenches make every pass into Abkhazia costly to assault."
+ ABK_sukhumi_trade_hub:0 "Sukhumi Subtropical Trade"
+ ABK_sukhumi_trade_hub_desc:0 "Expanding tea, citrus, and timber exports through Sukhumi port steadily strengthens the local economy."
+ ABK_soviet_protection:0 "Soviet Military & Economic Support"
+ ABK_soviet_protection_desc:0 "Backchannel aid, equipment shipments, and defensive guarantees from Moscow greatly strengthen Abkhazia's garrison against Georgian ambitions."
+
+ ABK_the_sukhumi_council:0 "The Sukhumi Council"
+ ABK_the_sukhumi_council_desc:0 "Local leaders gather in Sukhumi to chart the survival of an independent Abkhazia amid turbulent Caucasian politics."
+ ABK_negotiate_with_tbilisi:0 "Negotiate with Tbilisi"
+ ABK_negotiate_with_tbilisi_desc:0 "Seeking diplomatic understanding with Georgia may preserve peace along the Enguri River."
+ ABK_seek_moscow_guarantees:0 "Seek Moscow Guarantees"
+ ABK_seek_moscow_guarantees_desc:0 "Diplomatic outreach to the north offers deterrence against regional neighbors."
+ ABK_armed_neutrality_apsny:0 "Armed Neutrality"
+ ABK_armed_neutrality_apsny_desc:0 "Abkhazia will answer to no capital, defending its ridges with its own forces."
+ ABK_fortify_the_enguri_line:0 "Fortify the Enguri Line"
+ ABK_fortify_the_enguri_line_desc:0 "Concrete bunkers and coastal batteries protect Sukhumi and our southern frontier."
+ ABK_develop_sukhumi_port:0 "Develop Sukhumi Port"
+ ABK_develop_sukhumi_port_desc:0 "Expanding harbor capacity and local industry anchors Abkhazia's economy."
+ ABK_expand_subtropical_exports:0 "Expand Subtropical Exports"
+ ABK_expand_subtropical_exports_desc:0 "Growing agricultural exports bring vital revenue to the treasury."
+ ABK_abkhazian_mountain_militia:0 "Abkhazian Mountain Militia"
+ ABK_abkhazian_mountain_militia_desc:0 "Local arms workshops and mountain training prepare our defenders for alpine combat."
+ ABK_black_sea_research_station:0 "Black Sea Research Station"
+ ABK_black_sea_research_station_desc:0 "A dedicated technical institute in Sukhumi expands Abkhazia's scientific capacity."

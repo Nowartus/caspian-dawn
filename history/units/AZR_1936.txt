@@ -1,0 +1,131 @@
+##### Division Templates #####
+
+division_template = {
+	name = "Piyada Diviziyasi"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Atli Diviziya"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+	}
+}
+
+##### OOB #####
+
+units = {
+	division = {
+		name = "1-ci Piyada Diviziyasi"
+		location = 15263
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+
+	division = {
+		name = "2-ci Piyada Diviziyasi"
+		location = 15288
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+
+	division = {
+		name = "3-cu Piyada Diviziyasi"
+		location = 16593
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+
+	division = {
+		name = "4-cu Piyada Diviziyasi"
+		location = 19219
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+
+	division = {
+		name = "5-ci Piyada Diviziyasi"
+		location = 22
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+
+	division = {
+		name = "6-ci Piyada Diviziyasi"
+		location = 1240
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+
+	division = {
+		name = "7-ci Piyada Diviziyasi"
+		location = 7001
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+
+	division = {
+		name = "8-ci Piyada Diviziyasi"
+		location = 15221
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+
+	division = {
+		name = "9-cu Atli Diviziya"
+		location = 15268
+		division_template = "Atli Diviziya"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Naxçıvan Müdafiə Diviziyası"
+		location = 22
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2-ci Naxçıvan Diviziyası"
+		location = 22
+		division_template = "Piyada Diviziyasi"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+}
+
+instant_effect = {
+	add_equipment_to_stockpile = {
+		type = infantry_equipment_1
+		amount = 4000
+		producer = AZR
+	}
+	add_equipment_to_stockpile = {
+		type = support_equipment_1
+		amount = 200
+		producer = AZR
+	}
+}

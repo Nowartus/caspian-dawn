@@ -1,0 +1,87 @@
+characters = {
+	ABK_Alexander_Shervashidze = {
+		name = ABK_Alexander_Shervashidze
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ABK/portrait_ABK_alexander_shervashidze.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	ABK_Nestor_Lakoba = {
+		name = ABK_Nestor_Lakoba
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ABK/portrait_ABK_nestor_lakoba.dds"
+				small = "GFX_idea_adv_abk_nestor"
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ABK_nestor_lakoba_adv
+			allowed = { original_tag = ABK }
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.10
+			}
+			traits = { }
+			ai_will_do = { factor = 2 }
+		}
+	}
+
+	ABK_Samson_Chanba = {
+		name = ABK_Samson_Chanba
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ABK/portrait_ABK_samson_chanba.dds"
+				small = "GFX_idea_adv_abk_samson"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ABK_samson_chanba_adv
+			allowed = { original_tag = ABK }
+			modifier = {
+				research_speed_factor = 0.05
+				consumer_goods_factor = -0.05
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	ABK_Vasily_Lakoba = {
+		name = ABK_Vasily_Lakoba
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Europe_Generic_land_2"
+				small = "GFX_Portrait_Europe_Generic_land_2"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = ABK_vasily_lakoba_adv
+			ledger = army
+			allowed = { original_tag = ABK }
+			modifier = {
+				army_core_defence_factor = 0.10
+				army_org_factor = 0.08
+			}
+			traits = { }
+			ai_will_do = { factor = 1 }
+		}
+	}
+}

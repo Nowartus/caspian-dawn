@@ -1,0 +1,12 @@
+units = {
+	fleet = {
+		name = "Xezar Donanmasi"
+		naval_base = 18947
+		task_force = {
+			name = "Baki Sualti Qayiqlari"
+			location = 18947
+			ship = { name = "S-1 Baki" definition = submarine equipment = { submarine_1 = { amount = 1 owner = AZR } } }
+			ship = { name = "S-2 Xezar" definition = submarine equipment = { submarine_1 = { amount = 1 owner = AZR } } }
+		}
+	}
+}

@@ -1,0 +1,43 @@
+AZR_safavid_restoration_category = {
+	icon = generic_formable_nations
+	picture = GFX_decision_cat_generic_industry
+
+	allowed = {
+		original_tag = AZR
+	}
+
+	visible = {
+		has_completed_focus = AZR_march_for_safavid_restoration
+	}
+}
+
+AZR_persian_state_management_category = {
+	priority = 6
+	icon = tur_unifying_the_country
+	visible_when_empty = yes
+
+	on_map_area = {
+		target_array = controlled_states
+		name = AZR_persian_state_management_map_name
+		zoom = 150
+	}
+
+	allowed = {
+		original_tag = AZR
+	}
+
+	visible = {
+		has_idea = AZR_persian_unrest
+	}
+}
+
+AZR_safavid_bop_category = {
+	priority = 8
+	icon = generic_political_discourse
+	allowed = {
+		original_tag = AZR
+	}
+	visible = {
+		has_completed_focus = AZR_safavid_ideological_balance
+	}
+}

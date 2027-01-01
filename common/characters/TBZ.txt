@@ -1,0 +1,131 @@
+characters = {
+	TBZ_Seyid_Jafar_Pishavari = {
+		name = TBZ_Seyid_Jafar_Pishavari
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TBZ/pishavari_TBZ_Leader.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { champion_of_guney_democracy }
+			expire = "1965.1.1.1"
+		}
+	}
+
+	TBZ_Jafar_Kavian = {
+		name = TBZ_Jafar_Kavian
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/firudin_vezirov_AZR.dds"
+				small = "GFX_idea_adv_azr_vezirov"
+			}
+		}
+		field_marshal = {
+			traits = { inspirational_leader defensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = TBZ_jafar_kavian_adv
+			ledger = army
+			allowed = { original_tag = TBZ }
+			traits = { army_chief_offensive_2 }
+			ai_will_do = { factor = 5 }
+		}
+	}
+
+	TBZ_Ghulam_Yahya_Daneshian = {
+		name = TBZ_Ghulam_Yahya_Daneshian
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/khidir_mustafayev_AZR.dds"
+				small = "GFX_idea_adv_azr_khidir"
+			}
+		}
+		corps_commander = {
+			traits = { commando trait_mountaineer infantry_leader }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = TBZ_daneshian_adv
+			ledger = army
+			allowed = { original_tag = TBZ }
+			traits = { army_infantry_2 }
+			ai_will_do = { factor = 5 }
+		}
+	}
+
+	TBZ_Mahmud_Panahian = {
+		name = TBZ_Mahmud_Panahian
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZR/israfil_mammadov_AZR.dds"
+				small = "GFX_idea_adv_azr_israfil"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = theorist
+			idea_token = TBZ_panahian_adv
+			ledger = army
+			allowed = { original_tag = TBZ }
+			traits = { military_theorist }
+			ai_will_do = { factor = 3 }
+		}
+	}
+
+	TBZ_Firudin_Ibrahimi = {
+		name = TBZ_Firudin_Ibrahimi
+		portraits = {
+			civilian = {
+				small = "GFX_idea_adv_azr_mirza_bala"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TBZ_firudin_ibrahimi_adv
+			allowed = { original_tag = TBZ }
+			traits = { democratic_reformer }
+			modifier = {
+				stability_factor = 0.05
+			}
+			ai_will_do = { factor = 5 }
+		}
+	}
+
+	TBZ_Mohammad_Biriya = {
+		name = TBZ_Mohammad_Biriya
+		portraits = {
+			civilian = {
+				small = "GFX_idea_adv_azr_mushfig"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TBZ_mohammad_biriya_adv
+			allowed = { original_tag = TBZ }
+			traits = { popular_figurehead }
+			modifier = {
+				war_support_factor = 0.05
+			}
+			ai_will_do = { factor = 5 }
+		}
+	}
+}

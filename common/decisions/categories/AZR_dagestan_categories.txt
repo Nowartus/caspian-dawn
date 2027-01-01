@@ -1,0 +1,20 @@
+AZR_dagestan_liberation_category = {
+	priority = 94
+	icon = border_conflicts
+	scripted_gui = AZR_dagestan_liberation_decision_ui
+	visible_when_empty = yes
+
+	allowed = {
+		original_tag = AZR
+	}
+
+	visible = {
+		has_government = democratic
+		OR = {
+			has_completed_focus = AZR_daglar_oglu
+			has_completed_focus = AZR_liberate_north_caucasian_mountaineers
+			has_country_flag = AZR_dagestan_movement_unlocked
+		}
+		NOT = { has_country_flag = AZR_dagestan_fully_secured }
+	}
+}

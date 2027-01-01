@@ -1,0 +1,114 @@
+﻿l_english:
+ # =========================================================================
+ # DAGESTAN (DAG) CHARACTER, TRAIT, IDEAS & COSMETIC TAG
+ # =========================================================================
+ DAG_Heydar_Bammate:0 "Heydar Bammate"
+ DAG_statesman_of_the_mountains:0 "Statesman of the Mountains"
+
+ DAG_MOUNTAIN_REPUBLIC:0 "Democratic Republic of Dagestan"
+ DAG_MOUNTAIN_REPUBLIC_DEF:0 "the Democratic Republic of Dagestan"
+ DAG_MOUNTAIN_REPUBLIC_ADJ:0 "Dagestani"
+
+ DAG_mountain_liberation_war:0 "Mountain Liberation Struggle"
+ DAG_mountain_liberation_war_desc:0 "The mountaineers of Dagestan have risen behind Heydar Bammate to reclaim their homeland and forge a free democratic republic."
+ DAG_caucasian_brotherhood_idea:0 "Caucasian Brotherhood"
+ DAG_caucasian_brotherhood_idea_desc:0 "Bound in alliance with Democratic Azerbaijan, Dagestan enjoys renewed stability, shared commerce, and resolute mountain defense."
+
+ # =========================================================================
+ # FOCUS TOOLTIPS
+ # =========================================================================
+ AZR_DAGESTAN_PANEL_UNLOCKED_TT:0 "Unlocks the §YDagestan Liberation Council§! decision category, allowing Azerbaijan to organize, arm, and proclaim a free §YDemocratic Republic of Dagestan§! led by §YHeydar Bammate§!."
+
+ # =========================================================================
+ # DECISION CATEGORY & DASHBOARD GUI
+ # =========================================================================
+ AZR_dagestan_liberation_category:0 "Dagestan Liberation Council"
+ AZR_dagestan_liberation_category_desc:0 "Working alongside Dagestani emigre statesman Heydar Bammate, Baku coordinates underground committees, arms smuggling, and diplomatic recognition to establish a free Democratic Republic of Dagestan in the North Caucasus."
+
+ AZR_DAGESTAN_HEADER_TITLE:0 "§YDAGESTAN LIBERATION COUNCIL§!"
+ AZR_DAGESTAN_DASHBOARD_TT:0 "Track underground readiness in Dagestan, Soviet NKVD surveillance, arms stockpiles, and regional resistance cells."
+ AZR_DAGESTAN_BAMMATE_TT:0 "§YHeydar Bammate (1890-1965)§!\nKumyk-Dagestani statesman and former Foreign Minister of the Mountainous Republic of the Northern Caucasus, designated leader of a free Democratic Republic of Dagestan."
+
+ AZR_DAGESTAN_UNREST_LABEL:0 "§GLiberation Readiness:§! [?AZR_dagestan_unrest|0]%"
+ AZR_DAGESTAN_UNREST_TT:0 "When readiness reaches §Y80%§! (with at least §YLevel 1 Armory§!), or if Azerbaijan controls §YMakhachkala (1028)§! or §YDerbent (2296)§!, the new Dagestani government can be proclaimed."
+ AZR_DAGESTAN_ALERT_LABEL:0 "§RNKVD Vigilance:§! [?AZR_nkvd_alert|0]%"
+ AZR_DAGESTAN_ALERT_TT:0 "High NKVD vigilance makes Soviet counter-insurgency sweeps hit harder during the underground phase."
+ AZR_DAGESTAN_ARMORY_STATUS:0 "Secret Armory: [GetDagestanArmoryTier]"
+ AZR_DAGESTAN_ARMORY_TT:0 "Higher armory levels grant extra divisions, rifles, support equipment, and artillery when the Dagestani government is proclaimed."
+ AZR_DAGESTAN_PHASE_STATUS:0 "Status: [GetDagestanPhaseText]"
+
+ AZR_DAGESTAN_PHASE_UNDERGROUND:0 "§YUnderground Preparation§!"
+ AZR_DAGESTAN_PHASE_READY:0 "§GReady for Proclamation§!"
+ AZR_DAGESTAN_PHASE_WAR:0 "§RWar of Independence§!"
+ AZR_DAGESTAN_PHASE_VICTORY:0 "§GFree Republic Secured§!"
+
+ AZR_DAGESTAN_ARMORY_LVL_0:0 "§RNone (Level 0/3)§!"
+ AZR_DAGESTAN_ARMORY_LVL_1:0 "§YLevel 1/3 (+1 Div)§!"
+ AZR_DAGESTAN_ARMORY_LVL_2:0 "§GLevel 2/3 (+2 Divs)§!"
+ AZR_DAGESTAN_ARMORY_LVL_3:0 "§GLevel 3/3 (+3 Divs & Guard)§!"
+
+ AZR_DAGESTAN_CELLS_ROW_1:0 "Derbent Cell: [GetDagestanDerbentStatus]"
+ AZR_DAGESTAN_CELLS_ROW_2:0 "Avar Highlands Cell: [GetDagestanAvarStatus]"
+ AZR_DAGESTAN_CELL_READY:0 "§GREADY§!"
+ AZR_DAGESTAN_CELL_LOCKED:0 "§RInactive§!"
+
+ # =========================================================================
+ # DECISIONS & MISSIONS
+ # =========================================================================
+ AZR_nkvd_mountain_sweep_mission:0 "NKVD Mountain Sweep"
+ AZR_nkvd_mountain_sweep_mission_desc:0 "Soviet security forces are combing Dagestani villages for underground organizers and weapon caches. Bribe border guards or act quickly before unrest drops."
+
+ AZR_dag_smuggle_mountain_arms:0 "Smuggle Arms Across the Samur"
+ AZR_dag_smuggle_mountain_arms_desc:0 "Ship rifles, field artillery, and support gear to secret Dagestani caches so the new republic rises with a well-equipped army."
+ AZR_DAG_NO_COOLDOWN_TT:0 "No other covert Dagestan operation is currently in progress."
+ AZR_DAG_ARMORY_UP_TT:0 "Increases the §YSecret Armory Level§! (+1), granting bonus divisions and equipment when Dagestan is proclaimed."
+
+ AZR_dag_samur_radio_broadcasts:0 "Samur Radio Broadcasts"
+ AZR_dag_samur_radio_broadcasts_desc:0 "Broadcast Heydar Bammate's speeches across the border to rally the peoples of Dagestan toward democratic self-rule."
+
+ AZR_dag_organize_bammate_committees:0 "Organize National Committees"
+ AZR_dag_organize_bammate_committees_desc:0 "Form clandestine civil councils across Makhachkala, Buynaksk, and Khasavyurt loyal to the democratic provisional government."
+
+ AZR_dag_infiltrate_derbent_cell:0 "Activate the Derbent Cell"
+ AZR_dag_infiltrate_derbent_cell_desc:0 "Link Baku's border officers with local patriots in Derbent and Magaramkent to secure the southern coastal gateway."
+ AZR_DAG_DERBENT_CELL_TT:0 "When Dagestan is proclaimed, §YDerbent (2296)§! and §YMagaramkent (2297)§! join immediately with §G2 bonus divisions§!."
+
+ AZR_dag_infiltrate_avar_highlands:0 "Mobilize the Avar Highlands"
+ AZR_dag_infiltrate_avar_highlands_desc:0 "Forge ties with mountain leaders in Avar, Akhty, and Kaytagsky to defend the high Caucasian passes."
+ AZR_DAG_AVAR_CELL_TT:0 "When Dagestan is proclaimed, §YAvar (784)§!, §YAkhty (2298)§!, and §YKaytagsky (2402)§! join immediately with §G2 bonus mountaineer divisions§!."
+
+ AZR_dag_bribe_nkvd_border_guards:0 "Bribe NKVD Border Guards"
+ AZR_dag_bribe_nkvd_border_guards_desc:0 "Redirect funds to corrupt Soviet checkpoints, slashing NKVD vigilance and halting the active mountain sweep."
+
+ AZR_dag_proclaim_dagestan_government:0 "Proclaim the Democratic Republic of Dagestan"
+ AZR_dag_proclaim_dagestan_government_desc:0 "Establish a free Dagestani provisional government in Makhachkala headed by Heydar Bammate and backed by an organized national army."
+
+ AZR_dag_send_rifle_convoy:0 "Send Rifle & Support Convoy to Dagestan"
+ AZR_dag_send_rifle_convoy_desc:0 "Deliver 1,500 rifles and 100 support kits through the Samur corridor to keep Dagestani divisions in the fight."
+
+ AZR_dag_send_artillery_convoy:0 "Send Artillery & AT Convoy to Dagestan"
+ AZR_dag_send_artillery_convoy_desc:0 "Supply heavy field guns and anti-tank batteries to reinforce Dagestan's mountain defenses."
+
+ AZR_dag_send_caucasian_volunteers:0 "Dispatch Caucasian Mountaineer Volunteers"
+ AZR_dag_send_caucasian_volunteers_desc:0 "Send two seasoned volunteer mountain brigades from Baku to stand alongside Dagestan's defenders."
+
+ AZR_dag_join_dagestan_war:0 "Enter the War for Dagestan"
+ AZR_dag_join_dagestan_war_desc:0 "Bring Dagestan into our alliance and commit Azerbaijan's full armed forces directly against the Soviet Union."
+
+ AZR_dag_cement_transcaucasian_mountain_pact:0 "Ratify the Transcaucasian-Dagestan Pact"
+ AZR_dag_cement_transcaucasian_mountain_pact_desc:0 "Formalize a lasting alliance between Azerbaijan and the free Democratic Republic of Dagestan under Heydar Bammate."
+
+ # =========================================================================
+ # EVENTS
+ # =========================================================================
+ azr_dagestan.1.t:0 "Democratic Republic of Dagestan Proclaimed!"
+ azr_dagestan.1.d:0 "In Makhachkala, delegates from across the mountains and coastal plains have raised the banner of a free Democratic Republic of Dagestan under the leadership of veteran statesman Heydar Bammate. Armed units formed with Baku's backing now stand ready to defend the new republic."
+ azr_dagestan.1.a:0 "Long live free Dagestan!"
+
+ azr_dagestan.2.t:0 "Heydar Bammate Arrives in Baku"
+ azr_dagestan.2.d:0 "Following the call of the Daglar Oglu movement, Heydar Bammate - former Foreign Minister of the Mountainous Republic of the Northern Caucasus - has convened the Dagestan Liberation Council in Baku to prepare a democratic provisional government for his homeland."
+ azr_dagestan.2.a:0 "Prepare the Samur corridor."
+
+ azr_dagestan.10.t:0 "Soviet NKVD Sweeps Dagestani Villages"
+ azr_dagestan.10.d:0 "Soviet NKVD detachments have raided suspected safe houses across Dagestan, arresting several local couriers and setting back our underground preparations."
+ azr_dagestan.10.a:0 "We must stay vigilant."

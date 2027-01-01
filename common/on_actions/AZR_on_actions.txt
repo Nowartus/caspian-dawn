@@ -1,0 +1,36 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = SOV
+				}
+				SOV = {
+					if = { limit = { NOT = { country_exists = AZR } } release = AZR }
+					if = { limit = { NOT = { country_exists = ARM } } release = ARM }
+					if = { limit = { NOT = { country_exists = GEO } } release = GEO }
+					if = { limit = { NOT = { country_exists = ABK } } release = ABK }
+				}
+			}
+		}
+	}
+
+	on_government_change = {
+		effect = {
+			if = {
+				limit = {
+					tag = AZR
+					has_government = fascism
+				}
+				set_cosmetic_tag = AZR_fascism
+			}
+			else_if = {
+				limit = {
+					tag = AZR
+					has_cosmetic_tag = AZR_fascism
+				}
+				drop_cosmetic_tag = yes
+			}
+		}
+	}
+}

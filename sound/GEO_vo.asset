@@ -1,0 +1,126 @@
+category = {
+	name = "Voices"
+	soundeffects = {
+		GEO_infantry_idle
+		GEO_infantry_neutral_combat
+		GEO_infantry_positive_combat
+		GEO_infantry_retreat
+		GEO_infantry_move_out
+	}
+}
+
+# =========================================================================
+# SOUND EFFECTS - GEORGIA (GEO)
+# =========================================================================
+
+soundeffect = {
+	name = "GEO_infantry_idle"
+	sounds = {
+		sound = GEO_Idle_001
+		sound = GEO_Idle_002
+		sound = GEO_Idle_003
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.45
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "GEO_infantry_neutral_combat"
+	sounds = {
+		sound = GEO_Neutral_001
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.45
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "GEO_infantry_positive_combat"
+	sounds = {
+		sound = GEO_Positive_001
+		sound = GEO_Positive_002
+		sound = GEO_Positive_003
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.45
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "GEO_infantry_retreat"
+	sounds = {
+		sound = GEO_Retreat_001
+		sound = GEO_Retreat_002
+		sound = GEO_Retreat_003
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.45
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = {
+	name = "GEO_infantry_move_out"
+	sounds = {
+		sound = GEO_Positive_001
+		sound = GEO_Positive_002
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.45
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+# =========================================================================
+# AUDIO ASSETS - GEORGIA (GEO)
+# =========================================================================
+
+sound = {
+	name = "GEO_Idle_001"
+	file = "GEO/GEO_Idle_001.wav"
+}
+sound = {
+	name = "GEO_Idle_002"
+	file = "GEO/GEO_Idle_002.wav"
+}
+sound = {
+	name = "GEO_Idle_003"
+	file = "GEO/GEO_Idle_003.wav"
+}
+sound = {
+	name = "GEO_Neutral_001"
+	file = "GEO/GEO_Neutral_001.wav"
+}
+sound = {
+	name = "GEO_Positive_001"
+	file = "GEO/GEO_Positive_001.wav"
+}
+sound = {
+	name = "GEO_Positive_002"
+	file = "GEO/GEO_Positive_002.wav"
+}
+sound = {
+	name = "GEO_Positive_003"
+	file = "GEO/GEO_Positive_003.wav"
+}
+sound = {
+	name = "GEO_Retreat_001"
+	file = "GEO/GEO_Retreat_001.wav"
+}
+sound = {
+	name = "GEO_Retreat_002"
+	file = "GEO/GEO_Retreat_002.wav"
+}
+sound = {
+	name = "GEO_Retreat_003"
+	file = "GEO/GEO_Retreat_003.wav"
+}

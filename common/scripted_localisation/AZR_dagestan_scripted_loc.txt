@@ -1,0 +1,74 @@
+defined_text = {
+	name = GetDagestanPhaseText
+	text = {
+		trigger = {
+			country_exists = DAG
+			DAG = { NOT = { has_war_with = SOV } }
+		}
+		localization_key = AZR_DAGESTAN_PHASE_VICTORY
+	}
+	text = {
+		trigger = {
+			country_exists = DAG
+			DAG = { has_war_with = SOV }
+		}
+		localization_key = AZR_DAGESTAN_PHASE_WAR
+	}
+	text = {
+		trigger = {
+			OR = {
+				controls_state = 1028
+				controls_state = 2296
+				AND = {
+					check_variable = { AZR_dagestan_unrest > 79 }
+					check_variable = { AZR_dagestan_arms_level > 0 }
+				}
+			}
+		}
+		localization_key = AZR_DAGESTAN_PHASE_READY
+	}
+	text = {
+		localization_key = AZR_DAGESTAN_PHASE_UNDERGROUND
+	}
+}
+
+defined_text = {
+	name = GetDagestanArmoryTier
+	text = {
+		trigger = { check_variable = { AZR_dagestan_arms_level > 2 } }
+		localization_key = AZR_DAGESTAN_ARMORY_LVL_3
+	}
+	text = {
+		trigger = { check_variable = { AZR_dagestan_arms_level > 1 } }
+		localization_key = AZR_DAGESTAN_ARMORY_LVL_2
+	}
+	text = {
+		trigger = { check_variable = { AZR_dagestan_arms_level > 0 } }
+		localization_key = AZR_DAGESTAN_ARMORY_LVL_1
+	}
+	text = {
+		localization_key = AZR_DAGESTAN_ARMORY_LVL_0
+	}
+}
+
+defined_text = {
+	name = GetDagestanDerbentStatus
+	text = {
+		trigger = { has_country_flag = AZR_dag_derbent_cell_ready }
+		localization_key = AZR_DAGESTAN_CELL_READY
+	}
+	text = {
+		localization_key = AZR_DAGESTAN_CELL_LOCKED
+	}
+}
+
+defined_text = {
+	name = GetDagestanAvarStatus
+	text = {
+		trigger = { has_country_flag = AZR_dag_avar_cell_ready }
+		localization_key = AZR_DAGESTAN_CELL_READY
+	}
+	text = {
+		localization_key = AZR_DAGESTAN_CELL_LOCKED
+	}
+}

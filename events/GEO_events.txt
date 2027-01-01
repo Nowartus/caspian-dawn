@@ -1,0 +1,662 @@
+add_namespace = geo_event
+
+# =========================================================================
+# 1. OPENING POLITICAL ASSEMBLY IN TBILISI (1936)
+# =========================================================================
+
+country_event = {
+	id = geo_event.1
+	title = geo_event.1.t
+	desc = geo_event.1.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.1.a
+		ai_chance = { factor = 45 }
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.10
+		}
+		add_stability = 0.05
+	}
+
+	option = {
+		name = geo_event.1.b
+		ai_chance = { factor = 20 }
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.12
+		}
+		add_political_power = 25
+	}
+
+	option = {
+		name = geo_event.1.c
+		ai_chance = { factor = 15 }
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.15
+		}
+		add_war_support = 0.05
+	}
+
+	option = {
+		name = geo_event.1.opt_d
+		ai_chance = { factor = 20 }
+		add_popularity = {
+			ideology = communism
+			popularity = 0.08
+		}
+		add_political_power = 25
+	}
+}
+
+# =========================================================================
+# 2. BAKU-BATUMI PIPELINE & TRANSIT ACCORD (GEO -> AZR)
+# =========================================================================
+
+country_event = {
+	id = geo_event.2
+	title = geo_event.2.t
+	desc = geo_event.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.2.a
+		ai_chance = {
+			factor = 90
+			modifier = {
+				factor = 0.2
+				has_war_with = GEO
+			}
+		}
+		add_ideas = GEO_baku_batumi_oil_corridor
+		2292 = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_opinion_modifier = {
+			target = GEO
+			modifier = GEO_baku_batumi_accord
+		}
+		GEO = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = GEO_baku_batumi_accord
+			}
+			country_event = { id = geo_event.3 days = 1 }
+		}
+		diplomatic_relation = {
+			country = GEO
+			relation = non_aggression_pact
+			active = yes
+		}
+	}
+
+	option = {
+		name = geo_event.2.b
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_government = democratic
+			}
+		}
+		add_political_power = 25
+		GEO = {
+			country_event = { id = geo_event.4 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.3
+	title = geo_event.3.t
+	desc = geo_event.3.d
+	picture = GFX_report_event_generic_factory
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.3.a
+		ai_chance = { factor = 100 }
+		add_political_power = 50
+		add_ideas = GEO_baku_batumi_oil_corridor
+		2290 = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+			add_resource = {
+				type = oil
+				amount = 14
+			}
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.4
+	title = geo_event.4.t
+	desc = geo_event.4.d
+	picture = GFX_report_event_hungary_refused
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.4.a
+		ai_chance = { factor = 100 }
+		add_political_power = 25
+		2290 = {
+			add_resource = {
+				type = oil
+				amount = 6
+			}
+		}
+	}
+}
+
+# =========================================================================
+# 3. TBILISI PEACE CONFERENCE & CAUCASIAN ENTENTE (GEO <-> AZR & ARM)
+# =========================================================================
+
+country_event = {
+	id = geo_event.5
+	title = geo_event.5.t
+	desc = geo_event.5.d
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.5.a
+		ai_chance = {
+			factor = 85
+			modifier = {
+				factor = 0.2
+				has_government = fascism
+			}
+		}
+		add_ideas = GEO_tbilisi_peace_accord_spirit
+		add_opinion_modifier = {
+			target = GEO
+			modifier = GEO_tbilisi_peace_mediation
+		}
+		GEO = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = GEO_tbilisi_peace_mediation
+			}
+			country_event = { id = geo_event.6 days = 1 }
+		}
+		diplomatic_relation = {
+			country = GEO
+			relation = non_aggression_pact
+			active = yes
+		}
+	}
+
+	option = {
+		name = geo_event.5.b
+		ai_chance = { factor = 15 }
+		add_political_power = 15
+	}
+}
+
+country_event = {
+	id = geo_event.6
+	title = geo_event.6.t
+	desc = geo_event.6.d
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.6.a
+		ai_chance = { factor = 100 }
+		add_political_power = 40
+		add_stability = 0.03
+		if = {
+			limit = { NOT = { has_idea = GEO_tbilisi_peace_accord_spirit } }
+			add_ideas = GEO_tbilisi_peace_accord_spirit
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.7
+	title = geo_event.7.t
+	desc = geo_event.7.d
+	picture = GFX_report_event_finnish_letter
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.7.a
+		ai_chance = {
+			factor = 85
+			modifier = {
+				factor = 0.2
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+		}
+		GEO = {
+			add_to_faction = ROOT
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = GEO_caucasian_brotherhood
+			}
+			country_event = { id = geo_event.8 days = 1 }
+		}
+		add_opinion_modifier = {
+			target = GEO
+			modifier = GEO_caucasian_brotherhood
+		}
+	}
+
+	option = {
+		name = geo_event.7.b
+		ai_chance = { factor = 15 }
+		GEO = {
+			country_event = { id = geo_event.9 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.8
+	title = geo_event.8.t
+	desc = geo_event.8.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.8.a
+		ai_chance = { factor = 100 }
+		add_political_power = 35
+		add_war_support = 0.03
+	}
+}
+
+country_event = {
+	id = geo_event.9
+	title = geo_event.9.t
+	desc = geo_event.9.d
+	picture = GFX_report_event_hungary_refused
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.9.a
+		ai_chance = { factor = 100 }
+		add_political_power = 15
+	}
+}
+
+# =========================================================================
+# 4. BAGRATIONI ROYAL RESTORATION & CROWN DIPLOMACY
+# =========================================================================
+
+country_event = {
+	id = geo_event.10
+	title = geo_event.10.t
+	desc = geo_event.10.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.10.a
+		ai_chance = { factor = 100 }
+		add_political_power = 50
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = geo_event.11
+	title = geo_event.11.t
+	desc = geo_event.11.d
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.11.a
+		ai_chance = { factor = 65 }
+		set_rule = { can_create_factions = yes }
+		if = {
+			limit = { is_in_faction = no }
+			create_faction = "Pact of Svetitskhoveli"
+		}
+		if = {
+			limit = {
+				country_exists = AZR
+				NOT = { has_war_with = AZR }
+				AZR = { is_in_faction = no }
+			}
+			AZR = { country_event = { id = geo_event.7 days = 1 } }
+		}
+		if = {
+			limit = {
+				country_exists = ARM
+				NOT = { has_war_with = ARM }
+				ARM = { is_in_faction = no }
+			}
+			ARM = { country_event = { id = geo_event.7 days = 1 } }
+		}
+	}
+
+	option = {
+		name = geo_event.11.b
+		ai_chance = { factor = 35 }
+		2292 = { add_claim_by = GEO }
+		2265 = { add_claim_by = GEO }
+		if = {
+			limit = {
+				country_exists = ARM
+				NOT = { is_in_faction_with = ARM }
+			}
+			create_wargoal = {
+				target = ARM
+				type = annex_everything
+			}
+		}
+		if = {
+			limit = {
+				country_exists = AZR
+				NOT = { is_in_faction_with = AZR }
+			}
+			create_wargoal = {
+				target = AZR
+				type = annex_everything
+			}
+		}
+	}
+}
+
+# =========================================================================
+# 5. TETRI GIORGI NATIONALISTS & ULTIMATUMS TO ARM / AZR
+# =========================================================================
+
+country_event = {
+	id = geo_event.12
+	title = geo_event.12.t
+	desc = geo_event.12.d
+	picture = GFX_report_event_generic_riot
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.12.a
+		ai_chance = { factor = 100 }
+		add_political_power = 50
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = geo_event.13
+	title = geo_event.13.t
+	desc = geo_event.13.d
+	picture = GFX_report_event_generic_ultimatum
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.13.a
+		ai_chance = { factor = 20 }
+		GEO = {
+			puppet = ARM
+			country_event = { id = geo_event.14 days = 1 }
+		}
+	}
+
+	option = {
+		name = geo_event.13.b
+		ai_chance = { factor = 80 }
+		add_war_support = 0.05
+		GEO = {
+			add_opinion_modifier = {
+				target = ARM
+				modifier = GEO_rejected_ultimatum
+			}
+			country_event = { id = geo_event.15 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.14
+	title = geo_event.14.t
+	desc = geo_event.14.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.14.a
+		ai_chance = { factor = 100 }
+		add_political_power = 50
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = geo_event.15
+	title = geo_event.15.t
+	desc = geo_event.15.d
+	picture = GFX_report_event_hungary_refused
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.15.a
+		ai_chance = { factor = 100 }
+		2265 = { add_claim_by = GEO }
+		create_wargoal = {
+			target = ARM
+			type = annex_everything
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.16
+	title = geo_event.16.t
+	desc = geo_event.16.d
+	picture = GFX_report_event_generic_ultimatum
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.16.a
+		trigger = {
+			has_government = fascism
+			is_in_faction = no
+		}
+		ai_chance = { factor = 95 }
+		add_ideas = GEO_baku_batumi_oil_corridor
+		GEO = {
+			set_rule = { can_create_factions = yes }
+			if = {
+				limit = { is_in_faction = no }
+				create_faction = "Caucasian Legionary Pact"
+			}
+			add_to_faction = AZR
+			add_ideas = GEO_baku_batumi_oil_corridor
+			country_event = { id = geo_event.8 days = 1 }
+		}
+	}
+
+	option = {
+		name = geo_event.16.b
+		ai_chance = { factor = 25 }
+		diplomatic_relation = {
+			country = GEO
+			relation = non_aggression_pact
+			active = yes
+		}
+		GEO = {
+			country_event = { id = geo_event.17 days = 1 }
+		}
+	}
+
+	option = {
+		name = geo_event.16.c
+		ai_chance = { factor = 75 }
+		add_war_support = 0.05
+		GEO = {
+			add_opinion_modifier = {
+				target = AZR
+				modifier = GEO_rejected_ultimatum
+			}
+			country_event = { id = geo_event.18 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.17
+	title = geo_event.17.t
+	desc = geo_event.17.d
+	picture = GFX_report_event_generic_factory
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.17.a
+		ai_chance = { factor = 100 }
+		add_political_power = 50
+		2290 = {
+			add_resource = {
+				type = oil
+				amount = 18
+			}
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.18
+	title = geo_event.18.t
+	desc = geo_event.18.d
+	picture = GFX_report_event_hungary_refused
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.18.a
+		ai_chance = { factor = 100 }
+		2292 = { add_claim_by = GEO }
+		create_wargoal = {
+			target = AZR
+			type = annex_everything
+		}
+	}
+}
+
+# =========================================================================
+# 6. TRANSCAUCASIAN SOCIALIST REUNIFICATION (GEO -> AZR & ARM)
+# =========================================================================
+
+country_event = {
+	id = geo_event.19
+	title = geo_event.19.t
+	desc = geo_event.19.d
+	picture = GFX_report_event_communist_leader
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.19.a
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 8
+				has_government = communism
+			}
+		}
+		if = {
+			limit = { is_ai = yes }
+			GEO = {
+				annex_country = {
+					target = ROOT
+					transfer_troops = yes
+				}
+			}
+		}
+		else = {
+			add_ideas = GEO_caucasian_common_market
+			GEO = {
+				set_rule = { can_create_factions = yes }
+				if = {
+					limit = { is_in_faction = no }
+					create_faction = "Transcaucasian Socialist Pact"
+				}
+				add_to_faction = ROOT
+				country_event = { id = geo_event.8 days = 1 }
+			}
+		}
+	}
+
+	option = {
+		name = geo_event.19.b
+		ai_chance = {
+			factor = 90
+			modifier = {
+				factor = 0.2
+				has_government = communism
+			}
+		}
+		GEO = {
+			country_event = { id = geo_event.20 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.20
+	title = geo_event.20.t
+	desc = geo_event.20.d
+	picture = GFX_report_event_hungary_refused
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.20.a
+		ai_chance = { factor = 100 }
+		create_wargoal = {
+			target = FROM
+			type = annex_everything
+		}
+	}
+}
+
+country_event = {
+	id = geo_event.21
+	title = geo_event.21.t
+	desc = geo_event.21.d
+	picture = GFX_report_event_communist_leader
+
+	is_triggered_only = yes
+
+	option = {
+		name = geo_event.21.a
+		ai_chance = { factor = 100 }
+		add_political_power = 50
+		add_stability = 0.05
+	}
+}
