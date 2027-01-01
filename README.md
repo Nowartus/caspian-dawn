@@ -4,7 +4,7 @@
 
 ## Compatibility
 - **Hearts of Iron IV:** `1.20.*`
-- **Required Dependency:** `Magna Europa: Reforged`
+- **Required Dependency:** [Magna Europa: Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=3809580289)
 
 ## Key Features
 - **Azerbaijan (`AZR`):**
@@ -21,7 +21,7 @@
   - Custom portraits, ideas, and **Alexander Shervashidze** as leader of Abkhazia.
 
 ## Installation
-1. Subscribe to and enable **Magna Europa: Reforged** in the Hearts of Iron IV launcher.
+1. Subscribe to and enable [Magna Europa: Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=3809580289) in the Hearts of Iron IV launcher.
 2. Place `caspian_dawn` and its `.mod` descriptor inside:
    `Documents/Paradox Interactive/Hearts of Iron IV/mod/`
 3. Enable both **Magna Europa: Reforged** and **Caspian Dawn** in the same playset.
