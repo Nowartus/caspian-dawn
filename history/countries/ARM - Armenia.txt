@@ -76,11 +76,10 @@ if = {
 }
 
 # Country Leaders
-recruit_character = ARM_Hovhannes_Kajaznuni
-promote_character = ARM_Hovhannes_Kajaznuni
 recruit_character = ARM_Khoren_I
 recruit_character = ARM_Alexander_Khatisian
 recruit_character = ARM_Aghasi_Khanjian
+promote_character = ARM_Aghasi_Khanjian
 recruit_character = ARM_Grigor_Harutyunyan
 recruit_character = ARM_Drastamat_Kanayan
 
@@ -90,7 +89,7 @@ recruit_character = ARM_Garegin_Nzhdeh
 recruit_character = ARM_Hamazasp_Babadzhanyan
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = communism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
